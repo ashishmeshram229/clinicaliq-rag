@@ -1,0 +1,24 @@
+{
+  "name": "enterprise-rag-platform",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Enterprise RAG Platform - hybrid search, semantic chunking, cross-encoder re-ranking, and citation grounding for enterprise document intelligence at scale.",
+  "workspaces": [
+    "packages/server",
+    "packages/web"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/server && npm run build --workspace=packages/web",
+    "dev:server": "npm run dev --workspace=packages/server",
+    "dev:web": "npm run dev --workspace=packages/web",
+    "eval": "npm run eval --workspace=packages/server",
+    "test": "npm run test --workspace=packages/server"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "overrides": {
+    "sharp": "^0.33.5"
+  },
+  "license": "MIT"
+}
