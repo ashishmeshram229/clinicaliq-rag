@@ -20,5 +20,13 @@
   "overrides": {
     "sharp": "^0.33.5"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashishmeshram229/enterprise-rag-platform.git"
+  },
+  "homepage": "https://github.com/ashishmeshram229/enterprise-rag-platform#readme",
+  "bugs": {
+    "url": "https://github.com/ashishmeshram229/enterprise-rag-platform/issues"
+  }
 }

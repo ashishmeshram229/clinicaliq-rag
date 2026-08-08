@@ -1,5 +1,8 @@
 # Enterprise RAG Platform
 
+[![CI](https://github.com/ashishmeshram229/enterprise-rag-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ashishmeshram229/enterprise-rag-platform/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Hybrid search, semantic chunking, cross-encoder re-ranking, and citation grounding for enterprise document intelligence — built end-to-end in TypeScript with local open-source models (no API keys required).
 
 ## What this is
@@ -132,6 +135,10 @@ VECTOR_STORE=memory npm run eval                                 # real models, 
 ```bash
 npm run test --workspace=packages/server
 ```
+
+## Known dependency vulnerabilities
+
+`npm audit` reports 7 vulnerabilities (1 critical, 5 high, 1 moderate), all transitive dependencies of `@xenova/transformers`'s ONNX runtime (`protobufjs`, `sharp`). The only automated fix (`npm audit fix --force`) downgrades `@xenova/transformers` to v1.4.2, a breaking change that removes the API this project relies on — that trade-off wasn't taken. These are upstream issues in the transformers.js dependency tree, not in this project's own code; revisit when `@xenova/transformers` (or its successor, `@huggingface/transformers`) ships a release with updated ONNX runtime dependencies.
 
 ## API
 

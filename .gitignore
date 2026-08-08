@@ -11,3 +11,4 @@ packages/server/models/
 packages/server/.qdrant_storage/
 qdrant_storage/
 *.tsbuildinfo
+packages/server/eval-data/results.json

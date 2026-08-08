@@ -19,8 +19,6 @@
     "express": "^4.19.2",
     "gray-matter": "^4.0.3",
     "pdf-parse": "^1.1.1",
-    "uuid": "^9.0.1",
-    "winston": "^3.13.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {
@@ -28,8 +26,11 @@
     "@types/express": "^4.17.21",
     "@types/node": "^20.14.2",
     "@types/pdf-parse": "^1.1.4",
-    "@types/uuid": "^9.0.8",
     "tsx": "^4.15.6",
     "typescript": "^5.4.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ashishmeshram229/enterprise-rag-platform.git"
   }
 }
