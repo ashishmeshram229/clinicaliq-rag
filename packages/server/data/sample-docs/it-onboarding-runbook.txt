@@ -1,0 +1,22 @@
+IT Onboarding and Equipment Runbook
+
+Section 1: New Hire Provisioning
+IT must provision a new hire's laptop, email account, and SSO access no later than 2 business days before their start date. The hiring manager submits the provisioning request through the IT service desk ticketing system at least 5 business days prior.
+
+Section 2: Standard Equipment
+Standard equipment for a new hire includes a laptop (14-inch, 16GB RAM minimum for engineering roles), a monitor, keyboard, mouse, and headset. Engineering roles receive an additional external monitor upon request.
+
+Section 3: Account Provisioning
+New accounts are provisioned with least-privilege access based on the employee's role template. Elevated access (admin rights, production system access) requires a separate access request approved by the employee's manager and the relevant system owner.
+
+Section 4: Software Licensing
+Standard software (email, chat, document editing, VPN client) is installed automatically. Role-specific software such as IDEs, design tools, or specialized engineering software must be requested via the software catalog and may require budget approval for paid licenses.
+
+Section 5: VPN and Remote Access
+Remote employees must connect through the corporate VPN when accessing internal systems. VPN credentials are tied to the employee's SSO identity and require MFA on every new device connection.
+
+Section 6: Offboarding
+On an employee's last day, IT disables all account access within 1 hour of the offboarding ticket being submitted by HR. Equipment must be returned within 10 business days; unreturned equipment after 30 days is escalated to the employee's manager and Finance.
+
+Section 7: Help Desk SLAs
+Standard help desk tickets are acknowledged within 4 business hours and resolved within 2 business days. Critical outages affecting multiple employees are acknowledged within 15 minutes per the incident response runbook.

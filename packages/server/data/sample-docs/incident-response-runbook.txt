@@ -1,0 +1,22 @@
+Production Incident Response Runbook
+
+Section 1: Severity Levels
+SEV1 incidents involve complete outage or data loss affecting all customers and require immediate all-hands response. SEV2 involves significant degradation affecting a subset of customers. SEV3 covers minor issues with workarounds available. SEV4 covers cosmetic or low-impact issues tracked for the next release.
+
+Section 2: On-Call Escalation
+The on-call engineer is paged automatically via the alerting system. SEV1 and SEV2 incidents must be acknowledged within 5 minutes; failure to acknowledge triggers automatic escalation to the secondary on-call engineer and then the engineering manager.
+
+Section 3: Incident Commander Role
+For SEV1 incidents, an Incident Commander (IC) is assigned to coordinate response, communication, and decision-making. The IC is not necessarily the person fixing the issue; their job is to keep the response organized and stakeholders informed.
+
+Section 4: Communication Cadence
+During a SEV1, status updates are posted to the incident channel and status page every 30 minutes until resolution. Customer-facing communication is drafted jointly by the IC and the Support/Communications lead.
+
+Section 5: Mitigation Before Root Cause
+The priority during an active incident is mitigation (rollback, feature flag disable, failover) over full root cause diagnosis. Root cause analysis happens in the postmortem phase once service is restored.
+
+Section 6: Postmortem Process
+A blameless postmortem is required for all SEV1 and SEV2 incidents within 5 business days of resolution. The postmortem document must include a timeline, root cause, customer impact, and action items with owners and due dates.
+
+Section 7: Rollback Procedure
+Any deployment suspected of causing an incident should be rolled back immediately using the deployment pipeline's one-click rollback, without waiting for full confirmation of causation, given rollback is low-risk relative to prolonged outage.

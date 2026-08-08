@@ -1,0 +1,25 @@
+Data Retention and Deletion Policy
+
+Section 1: Purpose
+This policy defines how long the company retains different categories of data and the process for secure deletion once retention periods expire, in support of privacy regulations including GDPR and CCPA.
+
+Section 2: Customer Data Retention
+Active customer account data is retained for the duration of the customer relationship plus 90 days after account closure, to support reactivation. Billing and transaction records are retained for 7 years to satisfy tax and audit requirements.
+
+Section 3: Employee Records Retention
+Employee personnel files are retained for 7 years after termination of employment. Payroll records are retained for 7 years per tax regulations. Recruiting data for candidates not hired is retained for 2 years, then deleted.
+
+Section 4: Log and Telemetry Data
+Application logs are retained for 90 days in hot storage and 1 year in cold archival storage for security investigation purposes. Logs older than 1 year are permanently deleted unless subject to legal hold.
+
+Section 5: Backup Retention
+Database backups are retained on a rolling 35-day window with weekly backups retained for 1 year. Backups are encrypted at rest and access is restricted to the infrastructure team.
+
+Section 6: Legal Hold
+Any data subject to a legal hold is exempt from standard deletion schedules until the hold is released by Legal. Legal holds are tracked in the compliance system and reviewed quarterly.
+
+Section 7: Data Subject Deletion Requests
+Under GDPR and CCPA, customers may request deletion of their personal data. Verified deletion requests are processed within 30 days, and confirmation is sent to the requester once deletion is complete across all production and backup systems, subject to legal retention exceptions such as billing records.
+
+Section 8: Secure Deletion Method
+Data marked for deletion is cryptographically erased and the underlying storage is scheduled for overwrite per NIST 800-88 guidelines within the applicable retention system.

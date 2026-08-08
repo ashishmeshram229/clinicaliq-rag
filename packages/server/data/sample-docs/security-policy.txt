@@ -1,0 +1,25 @@
+Information Security Policy
+
+Section 1: Scope
+This policy applies to all employees, contractors, and third parties with access to company systems, networks, or data, regardless of location or device ownership.
+
+Section 2: Password and Authentication Requirements
+All corporate accounts must use multi-factor authentication (MFA). Passwords must be at least 14 characters, unique per system, and rotated immediately upon suspected compromise. Shared accounts are prohibited except for designated service accounts approved by Security.
+
+Section 3: Data Classification
+Data is classified into four tiers: Public, Internal, Confidential, and Restricted. Restricted data includes customer PII, payment card data, and health records, and must be encrypted at rest using AES-256 and in transit using TLS 1.2 or higher.
+
+Section 4: Access Control
+Access to Confidential and Restricted data follows least-privilege principles and requires manager approval plus a documented business justification. Access reviews are conducted quarterly, and any access not re-certified within 30 days is automatically revoked.
+
+Section 5: Incident Response
+Suspected security incidents must be reported to the Security team within 1 hour of discovery via the incident hotline or security@company.internal. The Security team will classify the incident severity (SEV1-SEV4) within 4 hours and notify affected stakeholders per the incident response runbook.
+
+Section 6: Vendor and Third-Party Risk
+Any vendor with access to Confidential or Restricted data must complete a security assessment (SOC 2 Type II report or equivalent) before contract signature and annually thereafter. Vendors handling Restricted data require a signed Data Processing Agreement.
+
+Section 7: Device and Endpoint Security
+Company-issued laptops must run full-disk encryption, endpoint detection and response (EDR) software, and receive OS security patches within 14 days of release for critical vulnerabilities.
+
+Section 8: Acceptable Use
+Employees may not install unapproved software, disable security controls, or use personal cloud storage for company Confidential or Restricted data. Violations may result in disciplinary action up to and including termination.

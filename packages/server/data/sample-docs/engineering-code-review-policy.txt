@@ -1,0 +1,19 @@
+Engineering Code Review and Release Policy
+
+Section 1: Pull Request Requirements
+Every pull request requires at least one approval from a code owner before merging to the main branch. Pull requests touching authentication, billing, or data deletion code paths require two approvals, including one from a senior engineer.
+
+Section 2: Automated Checks
+All pull requests must pass linting, unit tests, and the security static analysis scan (SAST) before merge is allowed. A pull request with a failing SAST scan cannot be merged even with manual approval, except via a documented, time-boxed override approved by the engineering director.
+
+Section 3: Release Cadence
+Standard releases ship every Tuesday and Thursday via the automated deployment pipeline. Hotfixes for SEV1/SEV2 production incidents may be released outside this cadence following the incident response runbook's rollback procedure.
+
+Section 4: Feature Flags
+New user-facing functionality should be gated behind a feature flag so it can be disabled without a full rollback if it causes issues in production. Flags older than 90 days should be cleaned up as part of regular tech debt work.
+
+Section 5: Code Ownership
+Each service or module has a designated code owner team recorded in the CODEOWNERS file. Code owners are responsible for architectural consistency and for review turnaround within 1 business day for standard-priority pull requests.
+
+Section 6: Dependency Updates
+Dependency version bumps addressing a published CVE must be merged within 5 business days of the CVE being flagged by the vulnerability scanner, following the same PR review requirements as any other change.
