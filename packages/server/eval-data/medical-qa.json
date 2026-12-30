@@ -1,0 +1,123 @@
+[
+  {
+    "id": "dm-001",
+    "topic": "diabetes",
+    "question": "What is the first-line pharmacological treatment for type 2 diabetes mellitus?",
+    "expectedKeywords": ["metformin", "biguanide", "first-line", "HbA1c"],
+    "clinicalContext": "Newly diagnosed T2DM patient, no contraindications"
+  },
+  {
+    "id": "dm-002",
+    "topic": "diabetes",
+    "question": "How do GLP-1 receptor agonists compare to SGLT-2 inhibitors for type 2 diabetes?",
+    "expectedKeywords": ["GLP-1", "SGLT2", "cardiovascular", "weight loss", "HbA1c reduction"]
+  },
+  {
+    "id": "dm-003",
+    "topic": "diabetes",
+    "question": "What are the cardiovascular benefits of SGLT-2 inhibitors in diabetic patients?",
+    "expectedKeywords": ["SGLT-2", "empagliflozin", "dapagliflozin", "cardiovascular", "heart failure", "MACE"]
+  },
+  {
+    "id": "cv-001",
+    "topic": "cardiovascular",
+    "question": "What are the main modifiable risk factors for cardiovascular disease?",
+    "expectedKeywords": ["hypertension", "cholesterol", "smoking", "obesity", "diabetes", "physical activity"]
+  },
+  {
+    "id": "cv-002",
+    "topic": "cardiovascular",
+    "question": "What is the evidence for statins in primary prevention of cardiovascular events?",
+    "expectedKeywords": ["statin", "LDL", "primary prevention", "cardiovascular", "NNT", "risk reduction"]
+  },
+  {
+    "id": "cv-003",
+    "topic": "cardiovascular",
+    "question": "How effective is aspirin for secondary prevention after myocardial infarction?",
+    "expectedKeywords": ["aspirin", "antiplatelet", "myocardial infarction", "secondary prevention", "thrombosis"]
+  },
+  {
+    "id": "ca-001",
+    "topic": "cancer",
+    "question": "What is the mechanism of action of PD-1 checkpoint inhibitors in cancer?",
+    "expectedKeywords": ["PD-1", "PD-L1", "T cell", "immune checkpoint", "pembrolizumab", "nivolumab"]
+  },
+  {
+    "id": "ca-002",
+    "topic": "cancer",
+    "question": "What are the response rates of checkpoint inhibitors in non-small cell lung cancer?",
+    "expectedKeywords": ["NSCLC", "checkpoint inhibitor", "PD-L1", "overall survival", "response rate", "pembrolizumab"]
+  },
+  {
+    "id": "ca-003",
+    "topic": "cancer",
+    "question": "What are the common immune-related adverse events from checkpoint inhibitor therapy?",
+    "expectedKeywords": ["irAE", "immune-related", "colitis", "pneumonitis", "endocrinopathy", "toxicity"]
+  },
+  {
+    "id": "mh-001",
+    "topic": "mental_health",
+    "question": "Which antidepressants are most effective for major depressive disorder?",
+    "expectedKeywords": ["SSRI", "SNRI", "sertraline", "escitalopram", "remission", "response"]
+  },
+  {
+    "id": "mh-002",
+    "topic": "mental_health",
+    "question": "How effective is cognitive behavioral therapy compared to medication for depression?",
+    "expectedKeywords": ["CBT", "cognitive behavioral", "antidepressant", "psychotherapy", "efficacy", "relapse"]
+  },
+  {
+    "id": "mh-003",
+    "topic": "mental_health",
+    "question": "What is the evidence for ketamine in treatment-resistant depression?",
+    "expectedKeywords": ["ketamine", "esketamine", "treatment-resistant", "rapid", "NMDA", "antidepressant"]
+  },
+  {
+    "id": "id-001",
+    "topic": "infectious",
+    "question": "What antiviral treatments are effective for COVID-19?",
+    "expectedKeywords": ["remdesivir", "nirmatrelvir", "Paxlovid", "molnupiravir", "antivirals", "COVID-19"]
+  },
+  {
+    "id": "id-002",
+    "topic": "infectious",
+    "question": "How effective are COVID-19 mRNA vaccines at preventing severe disease?",
+    "expectedKeywords": ["mRNA", "BNT162b2", "mRNA-1273", "efficacy", "severe disease", "hospitalization"]
+  },
+  {
+    "id": "id-003",
+    "topic": "infectious",
+    "question": "What is the clinical presentation of post-acute sequelae of COVID-19 (Long COVID)?",
+    "expectedKeywords": ["long COVID", "PASC", "fatigue", "dyspnea", "brain fog", "symptoms"]
+  },
+  {
+    "id": "cv-004",
+    "topic": "cardiovascular",
+    "question": "What are the current guidelines for hypertension management?",
+    "expectedKeywords": ["hypertension", "blood pressure", "ACE inhibitor", "ARB", "thiazide", "target"]
+  },
+  {
+    "id": "dm-004",
+    "topic": "diabetes",
+    "question": "What are the glycemic targets for type 2 diabetes in elderly patients?",
+    "expectedKeywords": ["HbA1c", "elderly", "hypoglycemia", "individualized", "target", "frailty"]
+  },
+  {
+    "id": "ca-004",
+    "topic": "cancer",
+    "question": "What is the role of biomarkers in predicting checkpoint inhibitor response?",
+    "expectedKeywords": ["PD-L1", "tumor mutational burden", "TMB", "microsatellite", "biomarker", "predictive"]
+  },
+  {
+    "id": "mh-004",
+    "topic": "mental_health",
+    "question": "What pharmacological treatments are effective for generalized anxiety disorder?",
+    "expectedKeywords": ["SSRI", "SNRI", "buspirone", "benzodiazepine", "GAD", "anxiety"]
+  },
+  {
+    "id": "cv-005",
+    "topic": "cardiovascular",
+    "question": "What is the evidence for omega-3 fatty acids in cardiovascular disease prevention?",
+    "expectedKeywords": ["omega-3", "EPA", "DHA", "fish oil", "triglycerides", "cardiovascular", "REDUCE-IT"]
+  }
+]

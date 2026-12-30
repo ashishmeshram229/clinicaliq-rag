@@ -1,5 +1,5 @@
 /**
- * Core domain types shared across ingestion, search, rerank, and citation modules.
+ * Core domain types shared across ingestion, search, rerank, citation, and LLM modules.
  */
 
 export interface SourceDocument {
@@ -15,13 +15,10 @@ export interface Chunk {
   id: string;
   docId: string;
   docTitle: string;
-  /** Position of this chunk within the document, 0-indexed */
   chunkIndex: number;
   text: string;
-  /** Character offsets into the original document text, for citation grounding */
   startOffset: number;
   endOffset: number;
-  /** Optional page number for paginated formats like PDF */
   page?: number;
   metadata?: Record<string, unknown>;
 }
@@ -32,7 +29,6 @@ export interface EmbeddedChunk extends Chunk {
 
 export interface ScoredChunk extends Chunk {
   score: number;
-  /** Per-stage score breakdown for observability/debugging */
   scores?: {
     dense?: number;
     sparse?: number;
@@ -48,8 +44,18 @@ export interface Citation {
   page?: number;
   snippet: string;
   score: number;
-  /** Whether the citation's span was verified to lexically overlap the claim it supports */
   grounded: boolean;
+  metadata?: Record<string, unknown>;
+}
+
+export interface QueryTimings {
+  embedMs: number;
+  denseSearchMs: number;
+  sparseSearchMs: number;
+  fusionMs: number;
+  rerankMs: number;
+  llmMs?: number;
+  totalMs: number;
 }
 
 export interface QueryResult {
@@ -57,15 +63,23 @@ export interface QueryResult {
   answer: string;
   citations: Citation[];
   results: ScoredChunk[];
-  timings: {
-    embedMs: number;
-    denseSearchMs: number;
-    sparseSearchMs: number;
-    fusionMs: number;
-    rerankMs: number;
-    totalMs: number;
-  };
+  timings: QueryTimings;
   mode: "baseline" | "hybrid" | "hybrid+rerank";
+  llmGenerated?: boolean;
+  expandedQueries?: string[];
+}
+
+export type StreamEvent =
+  | { type: "status"; message: string }
+  | { type: "sources"; citations: Citation[]; results: ScoredChunk[]; timings: Partial<QueryTimings> }
+  | { type: "token"; text: string }
+  | { type: "done"; timings: QueryTimings; llmGenerated: boolean; expandedQueries?: string[] }
+  | { type: "error"; message: string };
+
+export interface MetadataFilter {
+  topic?: string;
+  yearFrom?: number;
+  yearTo?: number;
 }
 
 export interface EmbeddingProvider {

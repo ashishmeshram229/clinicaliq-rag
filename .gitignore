@@ -12,3 +12,6 @@ packages/server/.qdrant_storage/
 qdrant_storage/
 *.tsbuildinfo
 packages/server/eval-data/results.json
+__pycache__/
+*.pyc
+*.pyo

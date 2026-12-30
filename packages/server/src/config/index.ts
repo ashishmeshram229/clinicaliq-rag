@@ -2,6 +2,13 @@ export type EmbeddingProviderKind = "transformer" | "hashing";
 export type RerankProviderKind = "transformer" | "lexical";
 export type VectorStoreKind = "qdrant" | "memory";
 
+export interface LLMConfig {
+  apiKey: string;
+  model: string;
+  expandModel: string;
+  maxTokens: number;
+}
+
 export interface AppConfig {
   port: number;
   embeddingProvider: EmbeddingProviderKind;
@@ -20,6 +27,11 @@ export interface AppConfig {
     fusedTopK: number;
     finalTopK: number;
     rrfK: number;
+  };
+  llm: LLMConfig;
+  rateLimit: {
+    windowMs: number;
+    max: number;
   };
 }
 
@@ -56,6 +68,16 @@ export function loadConfig(): AppConfig {
       fusedTopK: envInt("FUSED_TOP_K", 20),
       finalTopK: envInt("FINAL_TOP_K", 5),
       rrfK: envInt("RRF_K", 60),
+    },
+    llm: {
+      apiKey: process.env.ANTHROPIC_API_KEY || "",
+      model: process.env.LLM_MODEL || "claude-sonnet-4-6",
+      expandModel: process.env.LLM_EXPAND_MODEL || "claude-haiku-4-5-20251001",
+      maxTokens: envInt("LLM_MAX_TOKENS", 1024),
+    },
+    rateLimit: {
+      windowMs: envInt("RATE_LIMIT_WINDOW_MS", 60_000),
+      max: envInt("RATE_LIMIT_MAX", 60),
     },
   };
 }

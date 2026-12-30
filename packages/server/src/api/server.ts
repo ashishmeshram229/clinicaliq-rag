@@ -1,10 +1,34 @@
-import express from "express";
+import express, { type Request, type Response, type NextFunction } from "express";
 import cors from "cors";
+import pino from "pino";
+import rateLimit from "express-rate-limit";
 import { loadConfig } from "../config/index.js";
 import { createEmbeddingProvider } from "../embeddings/index.js";
 import { createRerankProvider } from "../rerank/index.js";
 import { RagPipeline } from "../pipeline.js";
 import { createRouter } from "./routes.js";
+
+export const logger = pino({
+  level: process.env.LOG_LEVEL ?? "info",
+  transport:
+    process.env.NODE_ENV !== "production"
+      ? { target: "pino-pretty", options: { colorize: true } }
+      : undefined,
+});
+
+/** Structured request logging middleware using pino directly. */
+function requestLogger(req: Request, res: Response, next: NextFunction): void {
+  const start = performance.now();
+  res.on("finish", () => {
+    const ms = parseFloat((performance.now() - start).toFixed(1));
+    const level = res.statusCode >= 500 ? "error" : "info";
+    logger[level](
+      { method: req.method, url: req.url, status: res.statusCode, ms },
+      `${req.method} ${req.url} → ${res.statusCode} (${ms}ms)`
+    );
+  });
+  next();
+}
 
 async function main() {
   const config = loadConfig();
@@ -15,28 +39,46 @@ async function main() {
   const app = express();
   app.use(cors());
   app.use(express.json({ limit: "10mb" }));
+  app.use(requestLogger);
 
-  // Structured latency logging middleware for observability.
-  app.use((req, res, next) => {
-    const start = performance.now();
-    res.on("finish", () => {
-      const ms = (performance.now() - start).toFixed(1);
-      console.log(`${req.method} ${req.path} -> ${res.statusCode} (${ms}ms)`);
-    });
-    next();
+  // Rate limiting — applied before routes
+  app.use(
+    "/api",
+    rateLimit({
+      windowMs: config.rateLimit.windowMs,
+      max: config.rateLimit.max,
+      standardHeaders: true,
+      legacyHeaders: false,
+      message: { error: "Too many requests, please try again shortly." },
+    })
+  );
+
+  app.use("/api", createRouter(pipeline, config));
+
+  const server = app.listen(config.port, () => {
+    logger.info(
+      {
+        port: config.port,
+        embeddingProvider: embedder.name,
+        rerankProvider: reranker.name,
+        vectorStore: config.vectorStore,
+        llm: config.llm.apiKey ? config.llm.model : "disabled (no API key)",
+      },
+      "ClinicalIQ RAG API ready"
+    );
   });
 
-  app.use("/api", createRouter(pipeline));
-
-  app.listen(config.port, () => {
-    console.log(`Enterprise RAG Platform API listening on :${config.port}`);
-    console.log(`  embedding provider: ${embedder.name}`);
-    console.log(`  rerank provider:    ${reranker.name}`);
-    console.log(`  vector store:       ${config.vectorStore}`);
-  });
+  // Graceful shutdown
+  const shutdown = () => {
+    logger.info("Shutting down...");
+    server.close(() => process.exit(0));
+    setTimeout(() => process.exit(1), 10_000);
+  };
+  process.on("SIGTERM", shutdown);
+  process.on("SIGINT", shutdown);
 }
 
 main().catch((err) => {
-  console.error("Fatal error starting server:", err);
+  logger.error({ err }, "Fatal error starting server");
   process.exit(1);
 });

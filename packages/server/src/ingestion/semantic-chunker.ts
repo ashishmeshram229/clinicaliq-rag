@@ -115,5 +115,6 @@ function makeChunk(doc: SourceDocument, index: number, text: string, fullText: s
     text,
     startOffset: startOffset >= 0 ? startOffset : 0,
     endOffset: (startOffset >= 0 ? startOffset : 0) + text.length,
+    metadata: doc.metadata,
   };
 }

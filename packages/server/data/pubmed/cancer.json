@@ -1,0 +1,4074 @@
+[
+  {
+    "pmid": "38158304",
+    "title": "Cancer Immunotherapy.",
+    "abstract": "The enhanced understanding of immunology experienced over the last 5&#xa0;decades afforded through the tools of molecular biology has recently translated into cancer immunotherapy becoming one of the most exciting and rapidly expanding fields. Human cancer immunotherapy is now recognized as one of the pillars of treatment alongside surgery, radiation, and chemotherapy. The field of veterinary cancer immunotherapy has also rapidly advanced in the last decade with a handful of commercially available products and a plethora of investigational cancer immunotherapies, which will hopefully expand our veterinary oncology treatment toolkit over time.",
+    "year": 2024,
+    "journal": "Vet Clin North Am Small Anim Pract",
+    "authors": [
+      "Bergman"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Humans",
+      "Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.1016/j.cvsm.2023.12.002",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38473780",
+    "title": "State-of-the-Art Cancer Immunotherapies.",
+    "abstract": "Cancer immunotherapy is a type of cancer therapy utilizing the immune system to fight against tumors [...].",
+    "year": 2024,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Nagase",
+      "Kato",
+      "Yoshimoto"
+    ],
+    "meshTerms": [
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.3390/ijms25052532",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33672298",
+    "title": "Recent Advances in Cancer Immunotherapy.",
+    "abstract": "The strategy to use the immune system to fight cancer is not a novel concept; in 1891, Coley reported the treatment of three cases of sarcoma by inoculation with erysipelas [...].",
+    "year": 2021,
+    "journal": "Biomolecules",
+    "authors": [
+      "Suda"
+    ],
+    "meshTerms": [
+      "Biomarkers, Tumor",
+      "Cell Line, Tumor",
+      "Humans",
+      "Immunotherapy",
+      "Ipilimumab",
+      "Medical Oncology",
+      "Neoplasms",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.3390/biom11020335",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35741721",
+    "title": "The History of Early Breast Cancer Treatment.",
+    "abstract": "\"The story of cancer is the story of human ingenuity, resilience, and perseverance, but also of hubris, paternalism, and misperception\" (Siddhartha Mukherjee). The present review discusses the evolution of early breast cancer (BC) treatment philosophy in the last 50 years and the shift from an emphasis on local therapy to an emphasis on systemic precision treatment options.",
+    "year": 2022,
+    "journal": "Genes (Basel)",
+    "authors": [
+      "Ben-Dror",
+      "Shalamov",
+      "Sonnenblick"
+    ],
+    "meshTerms": [
+      "Breast Neoplasms",
+      "Female",
+      "Humans",
+      "Immunotherapy"
+    ],
+    "doi": "10.3390/genes13060960",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32847013",
+    "title": "Drug Resistance in Hematological Malignancies.",
+    "abstract": "Hematological malignancies define a highly heterogeneous set of blood-, bone marrow-, and organ-associated diseases with highly variable prognoses that constantly relapse upon treatment [...].",
+    "year": 2020,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Auberger",
+      "Tamburini-Bonnefoy",
+      "Puissant"
+    ],
+    "meshTerms": [
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Combined Modality Therapy",
+      "Drug Resistance, Neoplasm",
+      "Drug Therapy, Combination",
+      "Hematologic Neoplasms",
+      "Humans",
+      "Immunotherapy",
+      "Immunotherapy, Adoptive"
+    ],
+    "doi": "10.3390/ijms21176091",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38105737",
+    "title": "[Not Available].",
+    "abstract": "In Denmark, around 4,500 people are diagnosed with colorectal cancer (CRC) annually. This review investigates that while the efficacy of immunotherapy in CRC is still being studied, immunotherapy is currently only indicated in the treatment of mismatch-repair deficient (dMMR) metastatic CRC, which accounts for 10-15% of patients. Recent studies indicate high rates of pathologic response in dMMR CRC treated with pre-operative immunotherapy while large-scale studies on novel immunotherapy combinations are ongoing.",
+    "year": 2023,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "Ravn",
+      "Havsteen",
+      "Eiberg",
+      "Meden"
+    ],
+    "meshTerms": [
+      "Brain Neoplasms",
+      "Immunotherapy",
+      "Neoplastic Syndromes, Hereditary",
+      "Colorectal Neoplasms",
+      "Colonic Neoplasms",
+      "Takayasu Arteritis",
+      "Humans",
+      "Ischemic Stroke"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38105736",
+    "title": "[Not Available].",
+    "abstract": "In Denmark, around 4,500 people are diagnosed with colorectal cancer (CRC) annually. This review investigates that while the efficacy of immunotherapy in CRC is still being studied, immunotherapy is currently only indicated in the treatment of mismatch-repair deficient (dMMR) metastatic CRC, which accounts for 10-15% of patients. Recent studies indicate high rates of pathologic response in dMMR CRC treated with pre-operative immunotherapy while large-scale studies on novel immunotherapy combinations are ongoing.",
+    "year": 2023,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "Orhan",
+      "M&#xf8;rup",
+      "Poulsen",
+      "Pfeiffer",
+      "Qvortrup",
+      "G&#xf6;genur"
+    ],
+    "meshTerms": [
+      "Brain Neoplasms",
+      "Immunotherapy",
+      "Neoplastic Syndromes, Hereditary",
+      "Colorectal Neoplasms",
+      "Humans",
+      "Rectal Neoplasms",
+      "Colonic Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36348129",
+    "title": "[Colorectal cancer].",
+    "abstract": "Being one of the most common tumor entities worldwide, the colorectal carcinoma accounts for approximately 10% of all tumor-related deaths. With screening programs such as preventive colonoscopy, a&#xa0;decreasing incidence and mortality rate can be seen in the last decades. Many risk factors, which favor or prevent the development of colorectal carcinoma, can be traced back to lifestyle choices. Many patients with localized disease can be cured through tumor resection and adjuvant chemotherapy, in systemic disease, targeted therapy and immunotherapy have improved survival in the last years. This article aims to provide an overview on the basic epidemiologic, diagnostic and therapeutic principles of colorectal carcinoma, as well as a&#xa0;short excerpt of the newest therapeutic developments. Als eine der h&#xe4;ufigsten Tumorentit&#xe4;ten weltweit ist das kolorektale Karzinom f&#xfc;r etwa 10&#x202f;% aller malignom-assoziierten Todesf&#xe4;lle verantwortlich. Durch Screening Programme wie die Vorsorgekoloskopie sehen wir in den letzten Jahrzehnten eine fallende Inzidenz sowie Mortalit&#xe4;t. Viele Risikofaktoren, welche die Entwicklung eines kolorektalen Karzinoms beg&#xfc;nstigen, aber auch verhindern, lassen sich auf Faktoren des Lebensstils zur&#xfc;ckf&#xfc;hren.Durch Tumorresektion und adjuvante Chemotherapie kann ein Teil der Betroffenen im lokalisierten Stadium der Erkrankung geheilt werden, im fortgeschrittenen Stadium gab es durch neue gezielte Therapie und Immuntherapie in den letzten Jahren eine Verbesserung des &#xdc;berlebens.Das Ziel des vorliegenden Artikels ist es, einen kurzen &#xdc;berblick &#xfc;ber die Grundlagen der Epidemiologie, Diagnostik und Therapie des kolorektalen Karzinoms zu verschaffen, und auch einen kurzen Auszug aus den aktuellen Therapieentwicklungen wiederzugeben.",
+    "year": 2023,
+    "journal": "Wien Med Wochenschr",
+    "authors": [
+      "Zhang",
+      "Stampfl-Mattersberger",
+      "Ruckser",
+      "Sebesta"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Colonoscopy",
+      "Colorectal Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.1007/s10354-022-00975-6",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39541468",
+    "title": "The counterattack.",
+    "abstract": "An immune cell treatment that fights cancer is now taking aim at autoimmune disease.",
+    "year": 2024,
+    "journal": "Science",
+    "authors": [
+      "Couzin-Frankel"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Autoimmune Diseases",
+      "Immunotherapy, Adoptive",
+      "Neoplasms"
+    ],
+    "doi": "10.1126/science.adu5507",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32039913",
+    "title": "Immunotherapy of lymphomas.",
+    "abstract": "Lymphoid malignancies typically promote an infiltrate of immune cells at sites involved by the disease. While some of the immune cells present in lymphoma have effector function, the immune system is unable to eradicate the malignant clone. Therapies that optimize immune function therefore have the potential to improve the outcome of lymphoma patients. In this Review, we discuss immunologic approaches that directly target the malignant cell as well as approaches to optimize both the innate and adaptive immune response to the tumor. While many of these therapies have shown single-agent activity, the future will clearly require thoughtful combinations of these approaches.",
+    "year": 2020,
+    "journal": "J Clin Invest",
+    "authors": [
+      "Ansell",
+      "Lin"
+    ],
+    "meshTerms": [
+      "Adaptive Immunity",
+      "Animals",
+      "Humans",
+      "Immunity, Innate",
+      "Immunotherapy",
+      "Lymphoma"
+    ],
+    "doi": "10.1172/JCI129206",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34503717",
+    "title": "Immunobiology of Melanoma.",
+    "abstract": "Despite the ability of immune-based interventions to dramatically increase the survival of patients with melanoma, a significant subset fail to benefit from this treatment, underscoring the need for accurate means to identify the patient population likely to respond to immunotherapy. Understanding how melanoma evades natural or manipulated immune responses could provide the information needed to identify such resistant individuals. Efforts to address this challenge are hampered by the vast immune diversity characterizing tumor microenvironments that remain largely understudied. It is thus important to more clearly elucidate the complex interactions that take place between the tumor microenvironment and host immune system.",
+    "year": 2021,
+    "journal": "Clin Plast Surg",
+    "authors": [
+      "Phoon",
+      "Tannenbaum",
+      "Diaz-Montero"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Melanoma",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1016/j.cps.2021.06.005",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35522101",
+    "title": "Lili Yang.",
+    "abstract": "Lili Yang is an associate professor of microbiology, immunology, and molecular genetics at the University of California, Los Angeles (UCLA). She and her colleagues developed allogeneic HSC-engineered iNKT cells for off-the-shelf cancer immunotherapy. In this Q&amp;A, she describes her research journey and her opinions about the cancer immunotherapy research field.",
+    "year": 2022,
+    "journal": "Cell Rep Med",
+    "authors": [],
+    "meshTerms": [
+      "Female",
+      "Humans",
+      "Immunotherapy",
+      "Los Angeles",
+      "Natural Killer T-Cells",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.xcrm.2022.100616",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38066867",
+    "title": "Checkpoint inhibitors.",
+    "abstract": "Immune checkpoint inhibitors are a class of antineoplastic therapies that unleash immune cells to kill malignant cells. These medications commonly cause immune-related adverse effects due to activated adaptive and innate immune cells, autoantibody production, and/or cytokine dysregulation. Hematologic toxicities are rare and of uncertain mechanism, and therefore management is often based on experiences with familiar conditions involving these perturbed immune responses. Management is challenging because one must attend to the hematologic toxicity while simultaneously attending to the malignancy, with the imperative that therapeutic effects be maintained or minimally interrupted when possible.",
+    "year": 2023,
+    "journal": "Hematology Am Soc Hematol Educ Program",
+    "authors": [
+      "Kroll"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Antineoplastic Agents",
+      "Cytokines",
+      "Immune Checkpoint Inhibitors"
+    ],
+    "doi": "10.1182/hematology.2023000523",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33642222",
+    "title": "Perioperative Immunotherapy in Muscle-invasive Bladder Cancer.",
+    "abstract": "Immune checkpoint inhibitors (ICIs) have already been approved for the treatment of metastatic urothelial carcinoma and are now being investigated for perioperative treatment of muscle-invasive bladder cancer (MIBC). Ongoing trials are assessing ICIs as monotherapy and in combination with other treatments. Early data are promising, and long-term survival data are awaited to confirm the potential of ICIs in MIBC.",
+    "year": 2021,
+    "journal": "Eur Urol Oncol",
+    "authors": [
+      "Tripathi",
+      "Khaki",
+      "Grivas"
+    ],
+    "meshTerms": [
+      "Carcinoma, Transitional Cell",
+      "Humans",
+      "Immunotherapy",
+      "Muscles",
+      "Urinary Bladder Neoplasms"
+    ],
+    "doi": "10.1016/j.euo.2021.01.004",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35805986",
+    "title": "Immunological Responses to Cancer Therapy.",
+    "abstract": "The use of immunotherapy for cancer has taken flight in the last two decades, from experimental therapy envisioned mainly by laboratory scientists to everyday treatment used by physicians to treat many patients [...].",
+    "year": 2022,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Fransen"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.3390/ijms23136989",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37354365",
+    "title": "Omidubicel: First Approval.",
+    "abstract": "Omidubicel (omidubicel-onlv; Omisirge &#xae; ) is a nicotinamide-modified stem cell graft derived from cord blood that is being developed by Gamida Cell for the treatment of haematological malignancies and haemoglobinopathies. In April 2023, omidubicel received its first approval in the USA for use in adults and children aged &#x2265;&#x2009;12 years with haematological malignancies who are planned for cord blood transplantation following myeloablative conditioning to reduce the incidence of infection and the time to neutrophil recovery. This article summarizes the milestones in the development of omidubicel leading to this first approval.",
+    "year": 2023,
+    "journal": "Mol Diagn Ther",
+    "authors": [
+      "Heo"
+    ],
+    "meshTerms": [
+      "Adult",
+      "Child",
+      "Humans",
+      "Treatment Outcome",
+      "Cord Blood Stem Cell Transplantation",
+      "Hematologic Neoplasms",
+      "Hematopoietic Stem Cell Transplantation",
+      "Transplantation Conditioning"
+    ],
+    "doi": "10.1007/s40291-023-00662-1",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35947358",
+    "title": "Mosunetuzumab: First Approval.",
+    "abstract": "Mosunetuzumab (Lunsumio &#xae; ), an anti-CD20/CD3 T-cell engaging bispecific antibody, is being developed by Roche for the treatment of relapsed or refractory follicular lymphoma. Mosunetuzumab was recently conditionally approved in the EU for the treatment of relapsed or refractory follicular lymphoma in adults who have received at least two prior systemic therapies. This article summarizes the milestones in the development of mosunetuzumab leading to this first approval for relapsed or refractory follicular lymphoma.",
+    "year": 2022,
+    "journal": "Drugs",
+    "authors": [
+      "Kang"
+    ],
+    "meshTerms": [
+      "Adult",
+      "Antibodies, Bispecific",
+      "Antigens, CD20",
+      "Antineoplastic Agents",
+      "Humans",
+      "Immunotherapy",
+      "Lymphoma, Follicular"
+    ],
+    "doi": "10.1007/s40265-022-01749-5",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37622604",
+    "title": "[Not Available].",
+    "abstract": "Interactions in the tumour microenvironment (TME) are complex and pose a major oncological challenge. Immunotherapy has led to significant progress in recent years, however, not all patients benefit from this. An increasing number of trials try to modulate the TME. Interferon type I (IFN-I) proteins play an important role in the immune response, having many beneficial effects in patients with cancer, particularly when administered locally. This review finds that targeted intratumoural delivery of IFN-I to the TME may mediate optimal therapeutic effects in solid cancers, having extensive implications for clinical oncology. However, an increased understanding of the mechanisms is imperative to develop new and better treatments for solid cancers.",
+    "year": 2023,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "L&#xf6;ffler",
+      "G&#xf6;genur",
+      "Brix",
+      "G&#xf6;genur"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Interferon Type I",
+      "Neoplasms",
+      "Medical Oncology",
+      "Immunotherapy",
+      "Tumor Microenvironment"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32624246",
+    "title": "The Roles of CD8 + T Cell Subsets in Antitumor Immunity.",
+    "abstract": "Effector CD8 + T cells are typically thought to be a homogenous group of cytotoxic cells that produce interferon-(IFN) &#x3b3;. However, recent findings have challenged this notion because multiple subsets of CD8 + T cells have been described, each with distinct effector functions and cytotoxic potential. These subsets, referred to as the Tc subsets, have also been detected in tumor microenvironments (TMEs), where they potentially influence the antitumor response and patient outcomes. In this review, we highlight the prevalence and roles of Tc subsets in the TME. We also discuss their therapeutic applications in the context of adoptive immunotherapy to treat cancer.",
+    "year": 2020,
+    "journal": "Trends Cell Biol",
+    "authors": [
+      "St Paul",
+      "Ohashi"
+    ],
+    "meshTerms": [
+      "Animals",
+      "CD8-Positive T-Lymphocytes",
+      "Cytotoxicity, Immunologic",
+      "Humans",
+      "Immunity",
+      "Immunotherapy, Adoptive",
+      "Neoplasms",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1016/j.tcb.2020.06.003",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34653747",
+    "title": "Immunotherapy in multiple myeloma.",
+    "abstract": "Despite available therapies, Multiple Myeloma (MM) remains an incurable hematologic malignancy. Over the past three decades, there have been tremendous developments in therapeutic options for MM. In regards to immunotherapy, Daratumumab was the first monoclonal antibody to receive FDA approval for multiple myeloma. Since then, other monoclonal antibodies such as elotuzumab and isatuximab have received FDA approval. Many clinical trials are underway investigating the efficacy of newer immunotherapies. This review summarizes recently presented and/or published data regarding this growing field, specifically regarding monoclonal antibodies, antibody-drug conjugates, bispecific antibodies, and trispecific antibodies.",
+    "year": 2021,
+    "journal": "Cancer Treat Res Commun",
+    "authors": [
+      "Jadoon",
+      "Siddiqui"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Multiple Myeloma"
+    ],
+    "doi": "10.1016/j.ctarc.2021.100468",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37459171",
+    "title": "How nearby nutrients shape tumor growth.",
+    "abstract": "Studying the nutrient composition immediately surrounding pancreatic cancer cells provides new insights into their metabolic properties and how they can evade the immune system to promote disease progression.",
+    "year": 2023,
+    "journal": "Elife",
+    "authors": [
+      "Kalaany"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "Pancreatic Neoplasms",
+      "Immune System",
+      "Nutrients",
+      "Tumor Microenvironment",
+      "Immunotherapy"
+    ],
+    "doi": "10.7554/eLife.89825",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32201999",
+    "title": "In Reply.",
+    "abstract": "Bilen et al. respond to the letter by K&#xf6;stek and Demir, agreeing that a deeper understanding of new biomarkers to evaluate immunotherapy outcome is necessary.",
+    "year": 2020,
+    "journal": "Oncologist",
+    "authors": [
+      "Bilen",
+      "Master",
+      "Harvey"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Inflammation",
+      "Neoplasms",
+      "Sarcopenia"
+    ],
+    "doi": "10.1634/theoncologist.2020-0059",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38139301",
+    "title": "Advances in Targeted Immunotherapy in Cancers.",
+    "abstract": "Immunotherapy has revolutionized cancer treatment, especially the emergence of immune checkpoint inhibitors (ICIs), which has been considered as a significant breakthrough in cancer therapy [...].",
+    "year": 2023,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Luo"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Immune Checkpoint Inhibitors"
+    ],
+    "doi": "10.3390/ijms242417475",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33595894",
+    "title": "Immunotherapy for Merkel cell carcinoma.",
+    "abstract": "Merkel cell carcinoma (MCC) is an aggressive form of skin cancer which, while chemosensitive, has high rates of relapse and chemoresistance, limiting the impact of chemotherapy. An immunogenic tumor, the management of advanced MCC has changed dramatically with the introduction of checkpoint inhibitors. This review will focus on the impact of immunotherapy in unresectable and metastatic MCC, ongoing research in the adjuvant and neoadjuvant settings, and future directions of immune-based strategies for this challenging cancer.",
+    "year": 2021,
+    "journal": "J Surg Oncol",
+    "authors": [
+      "Angeles",
+      "Sabel"
+    ],
+    "meshTerms": [
+      "Carcinoma, Merkel Cell",
+      "Clinical Trials as Topic",
+      "Combined Modality Therapy",
+      "Humans",
+      "Immunotherapy",
+      "Randomized Controlled Trials as Topic",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1002/jso.26319",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38791496",
+    "title": "Exosomes/Extracellular Vesicles and Targeted Tumor Immunotherapy.",
+    "abstract": "This Special Issue intends to underscore several topics related to cellular signaling transduction, considering the consensus that nowadays, the best scientific approach for the prevention, diagnosis, and treatment of several diseases is the study of the regulatory networks that determine the response to therapy and the maintenance of homeostasis or its dysregulation [...].",
+    "year": 2024,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Corrado",
+      "Fontana"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Exosomes",
+      "Neoplasms",
+      "Immunotherapy",
+      "Extracellular Vesicles",
+      "Animals",
+      "Signal Transduction"
+    ],
+    "doi": "10.3390/ijms25105458",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34874842",
+    "title": "Immunosuppression in gastroenterology and hepatology.",
+    "abstract": "In recent years, the clinician has a more diverse approach to immunosuppression. Now, for many conditions, such as solid organ transplantation or treatment of some autoimmune diseases, the consequences of immunosuppression becomes a greater risk than organ failure from immune-mediated disease. Some of the consequences of immunosuppression can be prevented by prophylaxis, immunisation, surveillance and pharmacological intervention. Infections and malignancy are major causes of morbidity and mortality in the immunosuppressed. Screening for evidence of latent infection and immunisation prior to introduction of immunosuppression (where possible and appropriate) will help reduce the risk of infection. Surveillance for those cancers that are increased in association with immunosuppression (especially skin cancers, melanoma, anal canal, Kaposi, post-transplant lymphoproliferative disease) will allow early detection and intervention and, where appropriate, alteration of agent.",
+    "year": 2021,
+    "journal": "Best Pract Res Clin Gastroenterol",
+    "authors": [
+      "Neuberger"
+    ],
+    "meshTerms": [
+      "Gastroenterology",
+      "Humans",
+      "Immune Tolerance",
+      "Immunosuppression Therapy",
+      "Organ Transplantation",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1016/j.bpg.2021.101758",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32535941",
+    "title": "Cancer-killing, decoy-resistant interleukin-18.",
+    "abstract": "A recent paper by Zhou et al. describes a new engineered decoy-resistant interleukin-18 with potent antitumor activity and translational potential for cancer immunotherapy.",
+    "year": 2020,
+    "journal": "Immunol Cell Biol",
+    "authors": [
+      "Nakamura",
+      "Bald",
+      "Smyth"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Interleukin-18",
+      "Neoplasms"
+    ],
+    "doi": "10.1111/imcb.12359",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36520890",
+    "title": "Engineering time-controlled immunotherapy.",
+    "abstract": "Designer lymphocytes expand the dynamic range of possibilities for treating disease.",
+    "year": 2022,
+    "journal": "Science",
+    "authors": [
+      "Salazar-Cavazos",
+      "Altan-Bonnet"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "Cell Engineering",
+      "Immunotherapy, Adoptive",
+      "T-Lymphocytes",
+      "Receptors, Chimeric Antigen"
+    ],
+    "doi": "10.1126/science.adf5318",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36350987",
+    "title": "Interleukin-2-based therapies in cancer.",
+    "abstract": "Molecular insights into the mechanism of beneficial and adverse effects of interleukin-2 (IL-2) have resulted in the development of improved IL-2 formulations with IL-2 receptor bias and tissue-targeting properties. Several of these compounds are currently in clinical development and are ushering IL-2 therapy into the current era of cancer immunotherapy.",
+    "year": 2022,
+    "journal": "Sci Transl Med",
+    "authors": [
+      "Raeber",
+      "Sahin",
+      "Boyman"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Interleukin-2",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1126/scitranslmed.abo5409",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36855956",
+    "title": "Trispecific antibodies for cancer immunotherapy.",
+    "abstract": "Despite the clinical success of monoclonal and bispecific antibodies, there are still limitations in the therapeutic effect of malignant tumours, such as low response rate, treatment resistance, and so on, inspiring the exploration of trispecific antibodies (TsAbs). TsAbs further improve the safety and efficacy and has great clinical potential through three targets combination and formats optimization. This article reviews the development history and the target combination features of TsAbs. Although there are still great challenges in the clinical application of TsAbs, it is undeniable that TsAbs may be a breakthrough in the development of antibody drugs.",
+    "year": 2023,
+    "journal": "Immunology",
+    "authors": [
+      "Yao",
+      "Hu",
+      "Wang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Antibodies, Bispecific",
+      "Neoplasms"
+    ],
+    "doi": "10.1111/imm.13636",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36460341",
+    "title": "Imaging of Activated T Cells.",
+    "abstract": "The adaptive immune response plays a critical role in detecting, eliminating, and creating a memory toward foreign pathogens and malignant cells. Demonstration of the specific and effective target killing of T cells in cancer has reignited interest in the study and therapeutic manipulation of the interaction between tumor and immune system. To both improve therapeutic efficacy and reduce adverse events, accurate monitoring of the activation of T cells is required. Several approaches to monitoring not just the presence, but importantly the activation, of T cells have been developed. Here, we review the recent advances in T-cell activation imaging and future directions for potential implementation into clinical utility.",
+    "year": 2023,
+    "journal": "J Nucl Med",
+    "authors": [
+      "Sako",
+      "Larimer"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "T-Lymphocytes",
+      "Adaptive Immunity",
+      "Diagnostic Imaging",
+      "Immunotherapy"
+    ],
+    "doi": "10.2967/jnumed.122.264097",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32408314",
+    "title": "[Fungal Infections].",
+    "abstract": "In cancer patients, fungal diseases are rare but remains an important complication. Chemotherapy or surgery procedures are often delayed or postponed in patients with fungal disease which might lead to impaired overall survival. Candida, Aspergillus, Cryptococcus and Pneumocystis jirovecii have accounted for most of yeast and mold infections reported in cancer patients. We have to know each risk factor and clinical picture. Early diagnosis strategies improve cancer outcomes. Recently immune checkpoint inhibitors(ICIs)-anti-PD-1(nivolumab, pembrolizumab), anti-PD-L1(atezolizumab, avelumab), anti- CTLA-4(ipilimumab)-have improved outcomes for several malignancies. Use of these drugs is associated with immunerelated adverse effects, requirement for immunosuppressive therapy. Prolonged immunosuppressive therapies may increase fungal diseases.",
+    "year": 2020,
+    "journal": "Gan To Kagaku Ryoho",
+    "authors": [
+      "Kurai"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Ipilimumab",
+      "Mycoses",
+      "Neoplasms",
+      "Nivolumab"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33426794",
+    "title": "Secondary ocular malignancies: A review.",
+    "abstract": "Secondary ocular malignancies most commonly spread to the choroid. Previously, the prognosis was poor however, with newer treatments including immunotherapy, patient's life expectancy have increased. It is therefore, important that ophthalmologists diagnose this condition in a timely manner and offer treatment to maximize visual potential and refer them on to oncology colleagues in order to optimize their systemic treatment for their primary cancer.",
+    "year": 2021,
+    "journal": "Clin Exp Ophthalmol",
+    "authors": [
+      "Yeung",
+      "Wells",
+      "Grossniklaus"
+    ],
+    "meshTerms": [
+      "Choroid",
+      "Eye Neoplasms",
+      "Humans",
+      "Immunotherapy",
+      "Prognosis"
+    ],
+    "doi": "10.1111/ceo.13889",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34080371",
+    "title": "[Immune-related adverse events].",
+    "abstract": "Immunotherapy has revolutionized cancer management in recent years and is affecting more and more patients. Immunotherapy side effects are specific, immune-related, and their early recognition and management are essential. Here we describe the main adverse effects of immunotherapy and their general principles of management. L&#x2019;immunoth&#xe9;rapie a r&#xe9;volutionn&#xe9; la prise en charge des cancers ces derni&#xe8;res ann&#xe9;es et concerne de plus en plus de patients. Les manifestations ind&#xe9;sirables de l&#x2019;immunoth&#xe9;rapie sont sp&#xe9;cifiques, de type dysimmunitaire, et leur reconnaissance et prise en charge pr&#xe9;coces sont primordiales. Dans cet article, nous d&#xe9;crivons les principaux effets secondaires de l&#x2019;immunoth&#xe9;rapie et leurs principes g&#xe9;n&#xe9;raux de prise en charge.",
+    "year": 2021,
+    "journal": "Rev Med Liege",
+    "authors": [
+      "Fr&#xe8;res",
+      "Poncin",
+      "Lecocq"
+    ],
+    "meshTerms": [
+      "Drug-Related Side Effects and Adverse Reactions",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38613829",
+    "title": "High-risk multiple myeloma: Redefining genetic, clinical, and functional high-risk disease in the era of molecular medicine and immunotherapy.",
+    "abstract": "Multiple myeloma (MM) exhibits significant heterogeneity in its presentation, genetics, and treatment response. Despite therapeutic advances, some patients continue to relapse early (ER, &lt;18-months) and rapidly cycle through therapies. Myriad prognostic factors have been identified and incorporated into risk stratification models; however, these produce discordant, often three-tiered outputs that fail to identify many patients destined for ER. Treatment strategies are increasingly focused on disease biology and trials enriched for high-risk (HR)MM, but consensus on the minimum required testing and a succinct, specific, and clinically meaningful definition for HRMM remains elusive. We review the risk-factors, definitions, and future directions for HRMM.",
+    "year": 2024,
+    "journal": "Am J Hematol",
+    "authors": [
+      "Rees",
+      "Kumar"
+    ],
+    "meshTerms": [
+      "Multiple Myeloma",
+      "Humans",
+      "Immunotherapy",
+      "Risk Factors",
+      "Prognosis"
+    ],
+    "doi": "10.1002/ajh.27327",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34356025",
+    "title": "[Merkel cell carcinoma].",
+    "abstract": "Merkel cell carcinoma is a neuroendocrine skin carcinoma caused by the Merkel cell virus and ultraviolet radiation. Approximately 25 Danish patients are diagnosed each year. Merkel cell carcinoma is often located on the sun-exposed areas of the skin and definitive diagnosis is made by the pathologist. Patients are treated at the department of plastic surgery and oncology with treatment modalities including surgery, radiotherapy, immunotherapy and chemotherapy as summarised in this review.",
+    "year": 2021,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "Naseri",
+      "Steiniche",
+      "Ladekarl",
+      "Langer",
+      "Tabaksblat",
+      "Junker"
+    ],
+    "meshTerms": [
+      "Carcinoma, Merkel Cell",
+      "Humans",
+      "Immunotherapy",
+      "Skin",
+      "Skin Neoplasms",
+      "Ultraviolet Rays"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34874365",
+    "title": "[Immunotherapy in advanced urothelial cancer].",
+    "abstract": "Cisplatin containing chemotherapy has proven benefit for muscle-invasive locally advanced and metastatic urothelial cancer. The carboplatin based combinations are less effective in these settings. In most cases for the platinum based chemotherapy ineligible patients only the best supportive care could be given. The treatment options have expanded in the past few years with the introduction of systemic immunotherapy with checkpoint inhibitors. We review the relevant clinical trials' data which can completely transform the treatment landscape of locally advanced or metastatic urothelial cancer.",
+    "year": 2021,
+    "journal": "Magy Onkol",
+    "authors": [
+      "G&#xe9;czi",
+      "Dienes",
+      "K&#xfc;ronya",
+      "Mar&#xe1;z",
+      "Nagyiv&#xe1;nyi"
+    ],
+    "meshTerms": [
+      "B7-H1 Antigen",
+      "Carcinoma, Transitional Cell",
+      "Cisplatin",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Urinary Bladder Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32781038",
+    "title": "Models for Immuno-oncology Research.",
+    "abstract": "The interactions between cancer cells and immune cells are complex and context dependent. Choosing the right model to study these interactions is a crucial step in the development of immunotherapies. From cell co-cultures to organoids, organs-on-chip, and a variety of mouse models, experts share their model of choice for immuno-oncology research and discuss their strengths and caveats.",
+    "year": 2020,
+    "journal": "Cancer Cell",
+    "authors": [],
+    "meshTerms": [
+      "Animals",
+      "Cell Line, Tumor",
+      "Cells, Cultured",
+      "Coculture Techniques",
+      "Disease Models, Animal",
+      "Humans",
+      "Immune System",
+      "Immunotherapy"
+    ],
+    "doi": "10.1016/j.ccell.2020.07.010",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32301016",
+    "title": "Immunotherapy and Radiation.",
+    "abstract": "Radiation is an essential tool in cancer therapy, both in the definitive and palliative setting. Radiation therapy can drive the cancer immune cycle via several mechanisms, but it also has immune suppressive effects that might be overcome via radiation/immunotherapy combination approaches. Understanding this underlying biology will lead to improved combination therapy approaches. Although clinical evidence of radiation and immunotherapy combination approaches in the metastatic setting to induce an abscopal response is limited, combination approaches in the oligometastatic and definitive setting are extremely promising.",
+    "year": 2020,
+    "journal": "Adv Exp Med Biol",
+    "authors": [
+      "Colbert",
+      "Jhingran"
+    ],
+    "meshTerms": [
+      "Combined Modality Therapy",
+      "Humans",
+      "Immune Tolerance",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1007/978-3-030-41008-7_9",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35656616",
+    "title": "[HPV vaccination for women].",
+    "abstract": "HPV vaccination is associated with a reduced risk of cervical cancer and its precursors, with greatest protection when the vaccine is administered before sexual debut. This review aims to discuss whether immunization with the nonavalent HPV vaccine should be recommended to women who have previously been vaccinated with the bi- or quadrivalent HPV vaccine and to women who have previously undergone treatment for condylomas or dysplasia of the vulva, vagina, or cervix.",
+    "year": 2022,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "H&#xf8;gh",
+      "Eriksen",
+      "Hjorth",
+      "Hammer"
+    ],
+    "meshTerms": [
+      "Female",
+      "Humans",
+      "Papillomavirus Infections",
+      "Papillomavirus Vaccines",
+      "Sexual Behavior",
+      "Uterine Cervical Neoplasms",
+      "Vaccination"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39519075",
+    "title": "Seeing the Future of Lung Cancer Vaccination.",
+    "abstract": "It has been nearly fifteen years since the Food and Drug Administration (FDA) approved the first therapeutic cancer vaccine for solid tumors, namely Sipuleucel-T (Provenge &#xae; ), marking a significant milestone in the treatment of metastatic castration-resistant prostate cancer [...].",
+    "year": 2024,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Papavassiliou",
+      "Sofianidi",
+      "Gogou",
+      "Papavassiliou"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Cancer Vaccines",
+      "Lung Neoplasms",
+      "Vaccination"
+    ],
+    "doi": "10.3390/ijms252111521",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37240104",
+    "title": "Natural Killer Cells and Immunotherapy.",
+    "abstract": "Natural killer (NK) cells are innate immune cells that demonstrate cytolytic activity against tumor cells, virus-infected cells and other physiologically stressed cells, such as senescent cells [...].",
+    "year": 2023,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Noh",
+      "Jung"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Killer Cells, Natural",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.3390/ijms24108760",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37029036",
+    "title": "New Therapies on the Horizon.",
+    "abstract": "Although lung cancer treatment has been transformed by the advent of checkpoint inhibitor immunotherapies, there remains a high unmet need for new effective therapies for patients with progressive disease. Novel treatment strategies include combination therapies with currently available programmed death ligand 1 inhibitors, targeting alternative immune checkpoints, and the use of novel immunomodulatory therapies. In addition, antibody-drug conjugates offer great promise as potent management options. As these agents are further tested in clinical trials, we anticipate that more effective therapies for patients with lung cancer are integrated into regular clinical practice.",
+    "year": 2023,
+    "journal": "Hematol Oncol Clin North Am",
+    "authors": [
+      "Cooper",
+      "Heist"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Lung Neoplasms",
+      "Immunotherapy",
+      "Combined Modality Therapy"
+    ],
+    "doi": "10.1016/j.hoc.2023.02.004",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33735513",
+    "title": "From Cancer to COVID, Boston to Beirut.",
+    "abstract": "The COVID&#x2010;19 pandemic has highlighted health and vaccine disparities. Lessons from the collaborative development of targeted therapies for lung cancer and their impact on survival show that there is a better path forward.",
+    "year": 2021,
+    "journal": "Cancer",
+    "authors": [
+      "Khuri"
+    ],
+    "meshTerms": [
+      "COVID-19",
+      "COVID-19 Vaccines",
+      "Humans",
+      "Lebanon",
+      "Lung Neoplasms",
+      "Mass Vaccination",
+      "SARS-CoV-2",
+      "United States"
+    ],
+    "doi": "10.1002/cncr.33538",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37838372",
+    "title": "[CAR-T cells, an innovative therapy].",
+    "abstract": "CAR-T cell therapy for patients with hematological malignancies has been practiced at the Basse-Normandie Hematology Institute since November 2022. This treatment requires the care pathway to be coordinated by the nurse coordinator. Nurses play a key role in the early diagnosis of side effects induced by this drug. Interdisciplinary collaboration and the value of teamwork are also emphasized.",
+    "year": 2023,
+    "journal": "Rev Infirm",
+    "authors": [
+      "Saliot",
+      "Murzot"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Hematologic Neoplasms",
+      "Therapies, Investigational",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1016/j.revinf.2023.08.012",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34882456",
+    "title": "Oncolytic virotherapy as immunotherapy.",
+    "abstract": "Recognizing immune responses to oncolytic virotherapy opens the way for new combinations.",
+    "year": 2021,
+    "journal": "Science",
+    "authors": [
+      "Melcher",
+      "Harrington",
+      "Vile"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Antineoplastic Agents, Immunological",
+      "Combined Modality Therapy",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Oncolytic Virotherapy",
+      "Oncolytic Viruses"
+    ],
+    "doi": "10.1126/science.abk3436",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37200244",
+    "title": "Unmasking a fungal fire.",
+    "abstract": "Immune checkpoint inhibitor (ICI) therapy represents a breakthrough cancer treatment by stimulating dysfunctional T cells in the tumour environment to kill cancer cells. Beyond effects on anticancer immunity, ICI therapy may be associated with increased susceptibility to or more rapid resolution of chronic infections, particularly those caused by human fungal pathogens. In this concise review, we summarise recent observations and findings that implicate immune checkpoint blockade in fungal infection outcomes.",
+    "year": 2023,
+    "journal": "PLoS Pathog",
+    "authors": [
+      "Dambuza",
+      "Warris",
+      "Salazar"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "Immunotherapy",
+      "CTLA-4 Antigen"
+    ],
+    "doi": "10.1371/journal.ppat.1011355",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39186000",
+    "title": "Artificial intelligence: A transformative tool in precision oncology.",
+    "abstract": "Artificial intelligence (AI) is revolutionizing society and healthcare, offering new possibilities for precision medicine. Immunotherapy in oncology (IO) has similarly transformed cancer treatment through novel mechanisms of therapeutic action, but has also led to atypical response patterns that challenge traditional methods for response evaluation. This editorial explores the role of AI in addressing these challenges through the development of new biomarkers for precise disease characterization, and in particular those built on imaging for the early response assessment of patients diagnosed with cancer and treated with IO. Properly leveraged AI-based techniques could herald a new era of precision medicine guided by non-invasive, imaging-based disease evaluation.",
+    "year": 2024,
+    "journal": "Oncotarget",
+    "authors": [
+      "McGale",
+      "Liao",
+      "Lopci",
+      "Marabelle",
+      "Dercle"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Precision Medicine",
+      "Artificial Intelligence",
+      "Neoplasms",
+      "Medical Oncology",
+      "Immunotherapy",
+      "Biomarkers, Tumor"
+    ],
+    "doi": "10.18632/oncotarget.28639",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39617456",
+    "title": "[Development and Implementation of HPV Vaccination].",
+    "abstract": "Cervical cancer is primarily caused by infection with the human papillomavirus (HPV) and has become a disease that can be effectively prevented through vaccination and cervical screening. This review briefly summarises the virological background, development process, and actual implementation of HPV prophylactic vaccines, which are a key pillar of prevention. With prophylactic HPV vaccination and cervical screening, the incidence of HPV-related cancers is expected to decrease significantly. The ultimate goal is to achieve a society with \"One Less Worry\" about HPV infections and the cancers they cause.",
+    "year": 2024,
+    "journal": "Uirusu",
+    "authors": [
+      "Egawa"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Papillomavirus Vaccines",
+      "Uterine Cervical Neoplasms",
+      "Papillomavirus Infections",
+      "Female",
+      "Vaccination",
+      "Papillomaviridae",
+      "Early Detection of Cancer"
+    ],
+    "doi": "10.2222/jsv.74.9",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34967809",
+    "title": "Cell-based immunotherapies in gynecologic cancers.",
+    "abstract": "PURPOSE OF REVIEW: This review provides an update on recent developments in cell-based immunotherapy in gynecologic cancers. RECENT FINDINGS: Chimeric antigen receptor (CAR) technology has made significant progress allowing now for not only expressing CARs on T-cells, but also on other immune effector cells, such as natural killer cells and macrophages. Cell-based vaccines have started to show promising results in clinical trials. SUMMARY: Cell-based immunotherapies in gynecologic cancers continue to evolve with promising clinical efficacy in select patients.",
+    "year": 2022,
+    "journal": "Curr Opin Obstet Gynecol",
+    "authors": [
+      "Lang",
+      "Dorigo"
+    ],
+    "meshTerms": [
+      "Female",
+      "Genital Neoplasms, Female",
+      "Humans",
+      "Immunotherapy",
+      "Killer Cells, Natural",
+      "Receptors, Chimeric Antigen",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1097/GCO.0000000000000760",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35794030",
+    "title": "Molecular links between allergy and cancer.",
+    "abstract": "Epidemiologic studies show both positive and negative associations between allergies and cancer. Allergic diseases may protect against tumorigenesis by promoting the immune surveillance, while carcinogenesis may be promoted through inflammatory responses from allergies. Histamine receptor antagonists are the focus of recent cancer studies because of their promising beneficial effect on tumor development. Also, cytokines, particularly IL-4 or IL-33, IgE as well as allergy-related immune cells such as eosinophils can contribute to tumor growth suppression. Depending on cancer types, cancer therapy may be more beneficial when considering combinatorial immunotherapy. In this review, we give an overview on molecular links between allergies and cancer.",
+    "year": 2022,
+    "journal": "Trends Mol Med",
+    "authors": [
+      "Lorentz",
+      "Bilotta",
+      "Civelek"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunoglobulin E",
+      "Hypersensitivity",
+      "Immunotherapy",
+      "Cytokines",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.molmed.2022.06.003",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38621830",
+    "title": "Harnessing Antitumor Immunity in Ovarian Cancer.",
+    "abstract": "Despite progress in other tumor types, immunotherapy is not yet part of the standard of care treatment for high-grade serous ovarian cancer patients. Although tumor infiltration by T cells is frequently observed in patients with ovarian cancer, clinical responses to immunotherapy remain low. Mechanisms for immune resistance in ovarian cancer have been explored and may provide insight into future approaches to improve response to immunotherapy agents. In this review, we discuss what is known about the immune landscape in ovarian cancer, review the available data for immunotherapy-based strategies in these patients, and provide possible future directions.",
+    "year": 2024,
+    "journal": "Cold Spring Harb Perspect Med",
+    "authors": [
+      "Kurnit",
+      "Odunsi"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Female",
+      "Ovarian Neoplasms",
+      "Immunotherapy",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1101/cshperspect.a041336",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32526834",
+    "title": "Molecular and Translational Research on Colorectal Cancer.",
+    "abstract": "Colorectal cancer (CRC) is the third most frequently diagnosed cancer in the world [...].",
+    "year": 2020,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Passardi",
+      "Scarpi",
+      "Ulivi"
+    ],
+    "meshTerms": [
+      "Colorectal Neoplasms",
+      "Humans",
+      "Immunotherapy",
+      "Prognosis",
+      "Proto-Oncogene Proteins B-raf",
+      "Translational Research, Biomedical",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.3390/ijms21114105",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38631286",
+    "title": "Microbiome and cancer immunotherapies.",
+    "abstract": "Here, we present 3 different perspectives on how the microbiome has impacted cancer patients, treatment, and clinical studies. We hear about the challenges of implementing microbiome analyses into the clinics, the impact these analyses might have on patients' care, and treatment in the future, specifically for gastric cancer treatment. These are a few of the many voices that are highlighting the role of the microbiome in cancer development, treatment, and clinical outcomes.",
+    "year": 2024,
+    "journal": "Cell Rep Med",
+    "authors": [
+      "Chen",
+      "Zitvogel",
+      "Peng",
+      "Yin",
+      "McAllister"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Microbiota",
+      "Immunotherapy",
+      "Stomach Neoplasms"
+    ],
+    "doi": "10.1016/j.xcrm.2024.101514",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35621640",
+    "title": "Innovations in the Management of Vaginal Cancer.",
+    "abstract": "Primary vaginal cancer is a rare gynecologic malignancy. Given the rarity of the disease, standardized approaches to management are limited, and a great variety of therapeutic conditions are endorsed. This paper reviews advances in surgical approaches, radiation, chemoradiation, and immunotherapy. Advances in surgical management including the increasing use of laparoscopic and endoscopic approaches, as well as the novel techniques in vaginal reconstruction, are reviewed. Concurrent chemoradiation remains a mainstay of treatment for vaginal cancer and has improved local control of disease and overall survival. Additionally, with metastatic disease or situations where toxicity from CCRT is unacceptable, systemic therapies including immunotherapy approaches are reviewed.",
+    "year": 2022,
+    "journal": "Curr Oncol",
+    "authors": [
+      "Kulkarni",
+      "Dogra",
+      "Zigras"
+    ],
+    "meshTerms": [
+      "Chemoradiotherapy",
+      "Female",
+      "Humans",
+      "Immunotherapy",
+      "Vaginal Neoplasms"
+    ],
+    "doi": "10.3390/curroncol29050250",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35590194",
+    "title": "Targeting LRG1 boosts immunotherapy.",
+    "abstract": "Vascular normalization therapy has the potential to facilitate drug delivery and lymphocyte infiltration in tumors. Yet, optimal targets and dosage regimens remain elusive. In this issue of Med, O'Connor et&#xa0;al. show that inhibition of LRG1 stabilizes the tumor-associated vasculature to enhance tumor response to both cytotoxic and immune therapies.",
+    "year": 2021,
+    "journal": "Med",
+    "authors": [
+      "Lund",
+      "De Palma"
+    ],
+    "meshTerms": [
+      "Glycoproteins",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.medj.2021.10.006",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35491621",
+    "title": "Assessing Toripalimab in NSCLC.",
+    "abstract": "According to CHOICE-01, a phase III trial in China, the PD-1 inhibitor toripalimab plus chemotherapy improves progression-free survival in patients with untreated non-small cell lung cancer lacking actionable mutations. The findings boost combination chemo-immunotherapy, rather than chemotherapy alone, as the new standard for this population.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Antibodies, Monoclonal, Humanized",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Clinical Trials, Phase III as Topic",
+      "Humans",
+      "Immunotherapy",
+      "Lung Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0022",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36299184",
+    "title": "[Hepatocellular carcinoma immune microenvironment].",
+    "abstract": "The tumor immune microenvironment (TIME) plays crucial roles in the growth, progression, and therapeutic response of hepatocellular carcinoma(HCC) which is a prototypical inflammation-associated cancer. The efficacy of immunotherapy largely depends on the TIME. Targeting the immune microenvironment is an attractive strategy for the treatment of HCC. This review provides the characteristics of immune microenvironment of HCC,therapeutic approaches based on immune microenvironment,and information on the immune microenvironment underlying the response or resistance of HCC to immunotherapies. &#x809d;&#x7ec6;&#x80de;&#x764c;&#xff08;HCC&#xff09;&#x662f;&#x5178;&#x578b;&#x7684;&#x708e;&#x75c7;&#x76f8;&#x5173;&#x6027;&#x764c;&#x75c7;&#xff0c;&#x80bf;&#x7624;&#x514d;&#x75ab;&#x5fae;&#x73af;&#x5883;&#xff08;TIME&#xff09;&#x5728;HCC&#x53d1;&#x751f;&#x3001;&#x53d1;&#x5c55;&#x548c;&#x6297;&#x80bf;&#x7624;&#x6cbb;&#x7597;&#x53cd;&#x5e94;&#x4e2d;&#x53d1;&#x6325;&#x5173;&#x952e;&#x4f5c;&#x7528;&#xff0c;&#x5c24;&#x5176;&#x514d;&#x75ab;&#x6cbb;&#x7597;&#x6548;&#x679c;&#x4e0e;TIME&#x5bc6;&#x5207;&#x76f8;&#x5173;&#xff0c;&#x56e0;&#x6b64;&#xff0c;&#x9776;&#x5411;&#x514d;&#x75ab;&#x5fae;&#x73af;&#x5883;&#x662f;&#x6cbb;&#x7597;&#x809d;&#x7ec6;&#x80de;&#x764c;&#x7684;&#x4e00;&#x9879;&#x5177;&#x6709;&#x5438;&#x5f15;&#x529b;&#x7684;&#x7b56;&#x7565;&#x3002;&#x73b0;&#x9610;&#x8ff0;HCC&#x514d;&#x75ab;&#x5fae;&#x73af;&#x5883;&#x7684;&#x7279;&#x70b9;&#xff0c;&#x57fa;&#x4e8e;&#x514d;&#x75ab;&#x5fae;&#x73af;&#x5883;&#x7684;&#x6cbb;&#x7597;&#x65b9;&#x6cd5;&#xff0c;&#x4ee5;&#x53ca;HCC&#x5bf9;&#x514d;&#x75ab;&#x7597;&#x6cd5;&#x4ea7;&#x751f;&#x5e94;&#x7b54;&#x6216;&#x6297;&#x6027;&#x80cc;&#x540e;&#x7684;&#x514d;&#x75ab;&#x5fae;&#x73af;&#x5883;&#x4fe1;&#x606f;&#x3002;.",
+    "year": 2022,
+    "journal": "Zhonghua Gan Zang Bing Za Zhi",
+    "authors": [
+      "Miao",
+      "Nan"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Carcinoma, Hepatocellular",
+      "Liver Neoplasms",
+      "Tumor Microenvironment",
+      "Immunotherapy"
+    ],
+    "doi": "10.3760/cma.j.cn501113-20220703-00365",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36350992",
+    "title": "What's next for cancer vaccines.",
+    "abstract": "Cancer vaccines have been shown clinically to drive tumor-reactive cell activation, proliferation, and effector function. Unfortunately, tumor eradication by treatment with cancer vaccines has been unsuccessful in many patients. Critical steps are under way to improve vaccine efficacy and combine them with immunotherapy and standard-of-care treatments.",
+    "year": 2022,
+    "journal": "Sci Transl Med",
+    "authors": [
+      "Adamik",
+      "Butterfield"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Cancer Vaccines",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1126/scitranslmed.abo4632",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35791695",
+    "title": "IFN&#x3b1; Potentiates Immune-Checkpoint Blockade by Rewiring Metabolic Cross-talk.",
+    "abstract": "In this issue, Hu and colleagues unveil that IFN&#x3b1; administration combined with anti-PD-1 therapy can potentiate murine and human CD8+ T-cell antitumor response in hepatocellular carcinoma, highlighting a novel therapeutic strategy for hepatocellular carcinoma. See related article by Hu et al., p. 1718 (6) .",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [
+      "Kao",
+      "Jaccard",
+      "Ho"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Carcinoma, Hepatocellular",
+      "Glucose",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Liver Neoplasms",
+      "Mice"
+    ],
+    "doi": "10.1158/2159-8290.CD-22-0472",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33543467",
+    "title": "Industrial Perspective on Immunotherapy.",
+    "abstract": "Immunotherapy has revolutionised oncology and represents a fast-growing area of new drug products in anti-cancer therapy. Patients can now benefit from an expanded landscape of treatment options for several tumour types. The value of cancer immunotherapy is well-established thanks to the clinical success following regulatory approval of several immunomodulators and cellular immunotherapies, and both the private and the public sector are investing to provide patients with improved immune-based agents and to extend the indications of already marketed products. Although recent achievements offer the best promise for successful treatment, innovators in the field of cancer immunotherapy still face many challenges toward commercialisation that could be mitigated by a smart drug development strategy.",
+    "year": 2021,
+    "journal": "Adv Exp Med Biol",
+    "authors": [
+      "Ravasio"
+    ],
+    "meshTerms": [
+      "Drug Development",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1007/978-3-030-58174-9_15",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33986023",
+    "title": "(Chemo)Radiotherapy-Immunotherapy Combinations: Time to Get Tailored?",
+    "abstract": "Chemoradiotherapy is considered an immunogenic anticancer treatment. Data obtained during the course of chemoradiotherapy treatment of patients with cervical cancer show heterogeneous changes in the tumor immune landscape, highlighting the need for patient selection to rationally design successful combined immunotherapies. Blood-based biomarkers could be valuable to perform such stratification. See related article by Chen et al., p. 3990 .",
+    "year": 2021,
+    "journal": "Clin Cancer Res",
+    "authors": [
+      "Mondini",
+      "Deutsch"
+    ],
+    "meshTerms": [
+      "Chemoradiotherapy",
+      "Drug Therapy, Combination",
+      "Female",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Uterine Cervical Neoplasms"
+    ],
+    "doi": "10.1158/1078-0432.CCR-21-1173",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39711144",
+    "title": "Physiological markers for immunotherapeutics: a review.",
+    "abstract": "Immunotherapy has been advanced through multiple approaches, including immunogenic cytokines, monoclonal antibodies, therapeutic vaccinations, adoptive cell transfer, stem cell transplantation, and oncolytic viruses. This review analyses various strategies in genomics, transcriptomics, single-cell techniques, computational analysis, big data, and imaging technologies for the identification of tumour microbiota and microenvironments. Immunotherapy is becoming acknowledged as a feasible cancer treatment method, facilitating innovative cancer medicines and personalized medicine techniques.",
+    "year": 2025,
+    "journal": "J Chemother",
+    "authors": [
+      "Chowdhury",
+      "Das",
+      "Mishra",
+      "Khutere",
+      "Bodakhe"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "Immunotherapy",
+      "Tumor Microenvironment",
+      "Biomarkers, Tumor",
+      "Precision Medicine"
+    ],
+    "doi": "10.1080/1120009X.2024.2443701",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37914244",
+    "title": "[Interferon therapy for polycythemia vera].",
+    "abstract": "The effectiveness of interferon (IFN) in patients with myeloproliferative neoplasms (MPNs) including polycythemia vera (PV) has been reported for more than three decades. However, because of its toxicity and tolerability, the use of IFN has been restricted. With the recent development of pegylated-IFN, the use of IFN has been highlighted again for effectively treating MPNs. Guidelines in Western countries recommend IFN as the first choice for cytoreduction alongside hydroxyurea, particularly for young and pregnant patients. Furthermore, a novel IFN, ropeginterferon alfa-2b, allows biweekly injection and exhibits durable high hematological and molecular responses leading to the approvement of its use in Western countries. Although IFN is not yet been approved for use against PV in Japan's National Health Insurance System as of February 2023, a phase 2 study has shown efficacy, safety, and tolerability of ropeginterferon alfa-2b in Japanese patients with PV, providing hope for future development.",
+    "year": 2023,
+    "journal": "Rinsho Ketsueki",
+    "authors": [
+      "Edahiro"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Polycythemia Vera",
+      "Hydroxyurea",
+      "Myeloproliferative Disorders",
+      "Immunotherapy"
+    ],
+    "doi": "10.11406/rinketsu.64.1290",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37099035",
+    "title": "Heparin Prowess: Favorable Vascular-Immune Reprogramming in Pancreatic Cancer.",
+    "abstract": "Several approaches for overcoming immunotherapy resistance in pancreatic and colorectal cancer syngeneic models were assessed using heparin and immunotherapy. Beneficial responses were attributed to heparin-induced vascular normalization, ensuing CD8+ T-cell infiltration, and M1 macrophage polarization, suggesting the potential for heparin-anchored therapies in cold tumors such as pancreatic cancer. See related article by Wei et al., p. 2525.",
+    "year": 2023,
+    "journal": "Clin Cancer Res",
+    "authors": [
+      "Korc"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Heparin",
+      "Anticoagulants",
+      "Microcirculation",
+      "Pancreatic Neoplasms",
+      "Immunotherapy",
+      "CD8-Positive T-Lymphocytes"
+    ],
+    "doi": "10.1158/1078-0432.CCR-23-0346",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32467341",
+    "title": "Neoadjuvant Immunotherapy: Making Strides.",
+    "abstract": "Neoadjuvant immune checkpoint inhibition is gaining ground as a treatment strategy for early-stage, operable cancers. The list of potentially responsive tumor types now includes Merkel cell carcinoma; recent findings from an arm of the I-SPY2 trial also support the utility of this approach in HER2-negative breast cancer.",
+    "year": 2020,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoadjuvant Therapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-ND2020-009",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33361511",
+    "title": "[Anticancer Drugs and the Nervous System].",
+    "abstract": "This article reviews the clinical features of toxicity in the peripheral and central nervous systems from anticancer drugs, including conventional cytotoxic chemotherapy, biologics, and targeted therapies, and excluding newer immunotherapies (immune checkpoint inhibitors and chimeric antigen receptor T cells). Neurologic complications from chemotherapy can be substantially disabling to patients and are being seen with increasing frequency because patients with cancer therapy are living longer and receiving multiple courses of anticancer regimens with combinations and longer duration. Clinicians, including neurologists, must know treatment-related neurotoxicity since discontinuation of the offending agent or dose adjustment may prevent further or permanent neurologic injury.",
+    "year": 2021,
+    "journal": "Brain Nerve",
+    "authors": [
+      "Fukutake"
+    ],
+    "meshTerms": [
+      "Antineoplastic Agents",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Nervous System Diseases"
+    ],
+    "doi": "10.11477/mf.1416201709",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37108403",
+    "title": "Novel Therapeutic Targets for Tumor Microenvironment in Cancer.",
+    "abstract": "The various immune effector cells that infiltrate the tumor microenvironment (TME) play a key role in directing the outcome of tumor growth [...].",
+    "year": 2023,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Bei",
+      "Masuelli"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Tumor Microenvironment",
+      "Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.3390/ijms24087240",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31806628",
+    "title": "Siglec-15: An Attractive Immunotherapy Target.",
+    "abstract": "Siglec-15, which selectively drives immunosuppression in the tumor microenvironment, has emerged as a viable therapeutic target. In a phase I trial of NC318, a Siglec-15 antibody, encouraging efficacy was seen, including a complete response in non-small cell lung cancer refractory to PD-1 blockade.",
+    "year": 2020,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Carcinoma, Non-Small-Cell Lung",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Lung Neoplasms",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2019-136",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32101719",
+    "title": "Premortem Tumor Stress in Radioimmunotherapy.",
+    "abstract": "Recent investigations (Rodriguez-Ruiz et al.) have established the counterintuitive idea that delaying apoptosis upon tumor irradiation by caspase 3 inhibition in tumor cells raises the immunogenicity of dying malignant cells.",
+    "year": 2020,
+    "journal": "Trends Cancer",
+    "authors": [
+      "Melero",
+      "Alvarez",
+      "Minute",
+      "Berraondo"
+    ],
+    "meshTerms": [
+      "Apoptosis",
+      "Humans",
+      "Neoplasms",
+      "Radioimmunotherapy"
+    ],
+    "doi": "10.1016/j.trecan.2020.01.001",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37322031",
+    "title": "Bioengineering of bacteria for cancer immunotherapy.",
+    "abstract": "Here, we provide a brief overview of the approaches and strategies underlying bacteria-based cancer immunotherapy (BCiT). We also describe and summarize research in the field of synthetic biology, which aims to regulate bacterial growth and gene expression for immunotherapeutic use. Finally, we discuss the current clinical status and limitations of BCiT.",
+    "year": 2023,
+    "journal": "Nat Commun",
+    "authors": [
+      "Nguyen",
+      "Chong",
+      "Hong",
+      "Min"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Bioengineering",
+      "Immunotherapy",
+      "Biomedical Engineering",
+      "Bacteria",
+      "Neoplasms"
+    ],
+    "doi": "10.1038/s41467-023-39224-8",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35417670",
+    "title": "RIP(K)ing away immunotherapy resistance.",
+    "abstract": "Interferon signaling mediates resistance to immune checkpoint blockade therapy, but the underlying mechanisms are poorly understood. In this issue of Immunity, Cucolo et&#xa0;al. identify RIPK1 as an interferon-stimulated gene with potent effects on cell extrinsic and intrinsic immunotherapy resistance.",
+    "year": 2022,
+    "journal": "Immunity",
+    "authors": [
+      "Patel",
+      "Tavazoie"
+    ],
+    "meshTerms": [
+      "Drug Resistance, Neoplasm",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Interferons",
+      "Neoplasms",
+      "Receptor-Interacting Protein Serine-Threonine Kinases"
+    ],
+    "doi": "10.1016/j.immuni.2022.03.010",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35980130",
+    "title": "SCLC's Treatment Arsenal Improving.",
+    "abstract": "Although the treatment landscape for small cell lung cancer has hardly changed in decades, new possibilities are emerging. Long-term data from KEYNOTE-604 support incorporating immune checkpoint inhibition up front, as this provides durable benefit. A bispecific T-cell engager and other combination therapies also show signs of potential as second- or later-line therapies.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Antibodies, Bispecific",
+      "Combined Modality Therapy",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Lung Neoplasms",
+      "Small Cell Lung Carcinoma"
+    ],
+    "doi": "10.1158/2159-8290.CD-ND2022-0013",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34082866",
+    "title": "Nanomedicine Approach to Immunotherapy of Hepatocellular Carcinoma.",
+    "abstract": "In recent years, the growing studies focused on the immunotherapy of hepatocellular carcinoma and proved the preclinical and clinical promises of host antitumor immune response. However, there were still various obstacles in meeting satisfactory clinic need, such as low response rate, primary resistance and secondary resistance to immunotherapy. Tackling these barriers required a deeper understanding of immune underpinnings and a broader understanding of advanced technology. This review described immune microenvironment of liver and HCC which naturally decided the complexity of immunotherapy, and summarized recent immunotherapy focusing on different points. The ever-growing clues indicated that the instant killing of tumor cell and the subsequent relive of immunosuppressive microenvironment were both indis- pensables. The nanotechnology applied in immunotherapy and the combination with intervention technology was also discussed.",
+    "year": 2021,
+    "journal": "J Biomed Nanotechnol",
+    "authors": [
+      "Ni",
+      "Xue",
+      "Wang",
+      "Sun",
+      "Niu"
+    ],
+    "meshTerms": [
+      "Carcinoma, Hepatocellular",
+      "Humans",
+      "Immunotherapy",
+      "Liver Neoplasms",
+      "Nanomedicine",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1166/jbn.2021.3055",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37553669",
+    "title": "New immunotherapy strategies for patients with sarcomas: highlights from the 2023 ASCO annual meeting.",
+    "abstract": "Immunotherapy has revolutionized cancer treatment, but currently, immuno-oncology agents have not been approved for patients with soft tissue sarcomas. However, there is growing evidence suggesting that immunotherapy could be an effective therapeutic strategy for this group of diseases. Here, we reviewed the latest advances of immunotherapy trials from the 2023 American Society of Clinical Oncology Annual Meeting, including some novel and encouraging combination regimens. Further research is still needed to fully understand the optimal use of these agents in sarcoma treatment.",
+    "year": 2023,
+    "journal": "J Hematol Oncol",
+    "authors": [
+      "Roulleaux-Dugage",
+      "Italiano"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Sarcoma",
+      "Medical Oncology",
+      "Immunotherapy"
+    ],
+    "doi": "10.1186/s13045-023-01486-6",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31753107",
+    "title": "Role of Surgery for Metastatic Melanoma.",
+    "abstract": "Complete surgical resection of metastatic melanoma has a known survival benefit. Treatment of metastatic melanoma, however, has become increasingly complex with the introduction of targeted treatments and immune checkpoint inhibitors. Integration of systemic medical therapy and surgical resection has shown promising results, with significantly improved long-term survivals. Results from current clinical trials are awaited to help further delineate the sequence and combination of systemic therapy and surgery.",
+    "year": 2020,
+    "journal": "Surg Clin North Am",
+    "authors": [
+      "Enomoto",
+      "Levine",
+      "Shen",
+      "Votanopoulos"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Melanoma",
+      "Metastasectomy",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1016/j.suc.2019.09.011",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37656779",
+    "title": "Everything everywhere all at once.",
+    "abstract": "In successful melanoma immunotherapy, clonal TCRs can recognize multiple tumor-specific antigens simultaneously through cross-reactivity.",
+    "year": 2023,
+    "journal": "Sci Immunol",
+    "authors": [
+      "Pillai"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "Immunotherapy",
+      "Animals",
+      "Antigens, Neoplasm",
+      "Receptors, Antigen, T-Cell"
+    ],
+    "doi": "10.1126/sciimmunol.adk4486",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35385701",
+    "title": "Microbial metabolite as icebreaker for immunotherapy.",
+    "abstract": "Immunotherapy has limited success in triple-negative breast cancer (TNBC). In this issue of Cell Metabolism, Wang et&#xa0;al. found that microbial metabolite TMAO boosts CD8 + T&#xa0;cell-mediated antitumor immunity by inducing pyroptosis in tumor cells, enhancing the efficacy of immunotherapy in TNBC (Wang et&#xa0;al., 2022).",
+    "year": 2022,
+    "journal": "Cell Metab",
+    "authors": [
+      "Tang",
+      "Kang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunity, Cellular",
+      "Immunotherapy",
+      "Triple Negative Breast Neoplasms"
+    ],
+    "doi": "10.1016/j.cmet.2022.03.003",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35394498",
+    "title": "A Bacterial-Based Immunotherapy for PDAC.",
+    "abstract": "Researchers have used the bacterium Listeria monocytogenes to deliver tetanus toxoid to mice with pancreatic ductal adenocarcinoma. In these mice, previously vaccinated for tetanus, memory T cells were reactivated to subsequently destroy the tumors. Plans are underway to evaluate this approach in a phase I trial.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Animals",
+      "Carcinoma, Pancreatic Ductal",
+      "Humans",
+      "Immunotherapy",
+      "Mice",
+      "Pancreatic Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0026",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35487189",
+    "title": "Advancing natural killer therapies against cancer.",
+    "abstract": "Natural killer (NK)-based therapies against cancer are emerging, but the understanding of NK cell functions needs to be completed to optimize these treatments. In this issue, Pan et&#xa0;al. (2022) show that pro-apoptotic molecules, such as BH3-mimetics, synergize with NK cells to induce mitochondria-driven apoptosis in tumor cells, thereby enhancing the efficacy of NK cell therapies.",
+    "year": 2022,
+    "journal": "Cell",
+    "authors": [
+      "Narni-Mancinelli",
+      "Vivier"
+    ],
+    "meshTerms": [
+      "Apoptosis",
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Killer Cells, Natural",
+      "Mitochondria",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.cell.2022.04.006",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33704111",
+    "title": "Current Oncology: A Multidisciplinary Medium for Clinical Oncology.",
+    "abstract": "In recent years, the field of oncology has witnessed the unprecedented pace of genomics discovery, knowledge translation, and clinical research validation, which has led to novel systemic and locoregional therapeutics, an evolving role of immunotherapy, and a broader application of precision oncology [...].",
+    "year": 2020,
+    "journal": "Curr Oncol",
+    "authors": [
+      "Gill"
+    ],
+    "meshTerms": [
+      "Genomics",
+      "Humans",
+      "Immunotherapy",
+      "Medical Oncology",
+      "Neoplasms",
+      "Precision Medicine"
+    ],
+    "doi": "10.3390/curroncol28010002",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39012213",
+    "title": "Lifileucel: FDA-approved T-cell therapy for melanoma.",
+    "abstract": "This commentary reports on the history of tumor-infiltrating lymphocytes (TIL) for adoptive cell therapy and where TIL fits into the treatment options for metastatic melanoma.",
+    "year": 2024,
+    "journal": "Oncologist",
+    "authors": [
+      "Kwong",
+      "Yang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "United States Food and Drug Administration",
+      "United States",
+      "Immunotherapy, Adoptive",
+      "T-Lymphocytes",
+      "Lymphocytes, Tumor-Infiltrating"
+    ],
+    "doi": "10.1093/oncolo/oyae136",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35491644",
+    "title": "Cilta-cel OK'd for Multiple Myeloma.",
+    "abstract": "The FDA has approved ciltacabtagene autoleucel (cilta-cel), a chimeric antigen receptor T-cell therapy targeting BCMA, as a fifth-line option for patients with relapsed/refractory multiple myeloma. Cilta-cel is the second agent in its class to get a regulatory thumbs-up in less than a year.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "B-Cell Maturation Antigen",
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Multiple Myeloma",
+      "Receptors, Chimeric Antigen"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0019",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36318620",
+    "title": "Complement-ary immunity to lung cancer.",
+    "abstract": "Restoring complement signaling in lung cancer enhances the efficacy of immunotherapy in mouse models.",
+    "year": 2022,
+    "journal": "Sci Signal",
+    "authors": [
+      "Ferrarelli"
+    ],
+    "meshTerms": [
+      "Mice",
+      "Animals",
+      "Complement System Proteins",
+      "Lung Neoplasms",
+      "Immunotherapy",
+      "Signal Transduction"
+    ],
+    "doi": "10.1126/scisignal.adf5050",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35290781",
+    "title": "With one eye on the future.",
+    "abstract": "In the past 20 years we have seen the rise of a new era of cancer research that moved its focus away from the cancer cell itself and revealed a complexity of interactions, both within the tumor and with the host, that ultimately dictate the evolution and progression of the disease. We have witnessed the development of immunotherapies that changed the fate of many patients and new diagnostic strategies with the potential of changing clinical practice. In this article, several experts discuss what lies ahead.",
+    "year": 2022,
+    "journal": "Cancer Cell",
+    "authors": [
+      "Caldas",
+      "Rescigno",
+      "Turajlic",
+      "Madabhushi",
+      "Zhang",
+      "Lito"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.ccell.2022.02.019",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36693153",
+    "title": "Impact of Precision Medicine in Oncology: Immuno-oncology.",
+    "abstract": "Cancer treatment has dramatically changed over the last decade with the development of immunotherapy. Therapies including immune cytokines, immune checkpoint inhibition, intratumoral therapies, and cellular therapies are already widely used in the oncology clinic. Active development continues in these areas and in the development of vaccines, bispecific therapies, and more refined cellular therapies. In this review, we will examine the role that immune therapy has in cancer treatment and explore areas of future development.",
+    "year": 2023,
+    "journal": "Cancer J",
+    "authors": [
+      "Buchbinder",
+      "Hodi"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Precision Medicine",
+      "Neoplasms",
+      "Medical Oncology",
+      "Immunotherapy",
+      "Cancer Vaccines"
+    ],
+    "doi": "10.1097/PPO.0000000000000641",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38320496",
+    "title": "Reduced-Dose HPV Vaccination - Implications for Cancer Prevention Policy.",
+    "abstract": "Human papillomaviruses (HPVs), of which there are over 200 types, typically infect cells of the skin and mucosa. Most infections are cleared by the immune system without any intervention; however, in a small percentage of infected individuals, the virus persists, resulting in a variety of disorders. More specifically, 13 HPV types have been characterized as oncogenic because of their central role in the development of premalignant and malignant lesions of the oropharynx (mouth and throat), lower gastrointestinal tract (anus), and genital organs (uterine cervix, vagina, vulva, and penis). Worldwide, HPV infections contribute to approximately 5% of all cancers, with an estimated 625,000 women and 69,000 men affected annually by HPV-related cancers.",
+    "year": 2024,
+    "journal": "NEJM Evid",
+    "authors": [
+      "Pinder"
+    ],
+    "meshTerms": [
+      "Male",
+      "Humans",
+      "Female",
+      "Papillomavirus Infections",
+      "Human Papillomavirus Viruses",
+      "Precancerous Conditions",
+      "Pelvis",
+      "Vaccination"
+    ],
+    "doi": "10.1056/EVIDe2300336",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37296617",
+    "title": "Special Issue \"New Developments in Natural Killer Cells for Immunotherapy\".",
+    "abstract": "Since their formal discovery in 1975, natural killer (NK) cells have always been proposed in the literature as a potential treatment for cancer and viral infections [...].",
+    "year": 2023,
+    "journal": "Cells",
+    "authors": [
+      "Zimmer",
+      "Juri&#x161;i&#x107;"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Killer Cells, Natural",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.3390/cells12111496",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34325682",
+    "title": "So many ways to naturally kill a cancer cell.",
+    "abstract": "Natural killer (NK) cells participate in cancer immunosurveillance and cancer immunotherapy. Live cell imaging of cancer cells targeted by NK cells, published today in BMC Biology by Zhu et al., reveals a remarkable diversity of programmed cell death pathways induced in individual cells. Pathway choice depends on the state of the target cell actin cytoskeleton and a novel death pathway, granzyme-induced necroptosis, could be of broad importance in cancer immunotherapy.",
+    "year": 2021,
+    "journal": "BMC Biol",
+    "authors": [
+      "Mitchison"
+    ],
+    "meshTerms": [
+      "Apoptosis",
+      "Granzymes",
+      "Humans",
+      "Immunotherapy",
+      "Killer Cells, Natural",
+      "Neoplasms"
+    ],
+    "doi": "10.1186/s12915-021-01092-3",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32434948",
+    "title": "Hypermutated Gliomas Respond Poorly to Immunotherapy.",
+    "abstract": "Unlike melanomas and colorectal cancers with a high tumor mutation burden, hypermutated gliomas generally do not respond to checkpoint blockade, a study concludes. Hypermutation shortens patient survival, and the results suggest that it occurs because of selective pressure from the chemotherapeutic temozolomide.",
+    "year": 2020,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Glioma",
+      "Humans",
+      "Immunotherapy",
+      "Temozolomide"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2020-045",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36301242",
+    "title": "Preliminary Analysis of Cervical Cancer Immunotherapy.",
+    "abstract": "Cervical cancer is one of the most common gynecologically malignancies worldwide. Although vaccine and cervical cancer screening including human papillomavirus testing, cytology testing, and colposcopy have developed rapidly in recent years, effectively reducing cervical cancer mortality, cervical cancer remains a malignancy with higher female fatality rates worldwide and has a high risk for socioeconomically disadvantaged groups. The combination of platinum-paclitaxel and chemotherapy, possibly with the addition of bevacizumab, is currently the treatment of choice for advanced cervical cancer, but it only has remission purposes. Therefore, new therapeutic strategies are needed for both locally advanced and metastatic cervical cancer. Here, we make a preliminary analysis of cervical cancer immunotherapy.",
+    "year": 2022,
+    "journal": "Am J Clin Oncol",
+    "authors": [
+      "Ma",
+      "Zou",
+      "Yan",
+      "Chen",
+      "Chen",
+      "Fu"
+    ],
+    "meshTerms": [
+      "Female",
+      "Humans",
+      "Pregnancy",
+      "Uterine Cervical Neoplasms",
+      "Early Detection of Cancer",
+      "Papillomavirus Infections",
+      "Colposcopy",
+      "Immunotherapy"
+    ],
+    "doi": "10.1097/COC.0000000000000950",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31948544",
+    "title": "Methods to edit T cells for cancer immunotherapy.",
+    "abstract": "This chapter summarizes the recent findings regarding the development of gene-editing technologies applied to adoptive T cell immunotherapy for cancer. The emerging tools and strategies described below enable the generation of a tailored system, establishing T cells as an advanced biomaterial with redirected specificities that are both programmable and inducible and establish long-term antitumor potential. These reviewed techniques and strategies are implemented with an optimized protocol for the generation of CAR-T cells using lentiviral gene transfer.",
+    "year": 2020,
+    "journal": "Methods Enzymol",
+    "authors": [
+      "Lucibello",
+      "Menegatti",
+      "Menger"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Gene Editing",
+      "Genetic Therapy",
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Lentivirus",
+      "Neoplasms",
+      "Receptors, Chimeric Antigen"
+    ],
+    "doi": "10.1016/bs.mie.2019.05.048",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39009512",
+    "title": "[Gut Microbiota and Gastric Cancer].",
+    "abstract": "The gut(intestinal)microbiota is said to number about 1,000 species and about 100 trillion, and recent studies have reported that there is an interaction between cancer and the gut microbiota. It has been elucidated that certain gut microbiota affects the occurrence and risk of cancer, and in gastric cancer, an association with Helicobacter Pylori infection has been reported. Studies on multiple cancer types have also reported a correlation between the gut microbiome and the efficacy and toxicity of cancer immunotherapy. The gut microbiome has attracted attention as a promising biomarker for predicting the efficacy of immunotherapy, and interventional trials have been conducted to verify that it increases the efficacy of immunotherapy. Biomarker studies of immunotherapy and gut microbiome in advanced gastric cancer have reported associations between gastric cancer-specific gut microbiota and therapeutic efficacy and toxicity.",
+    "year": 2024,
+    "journal": "Gan To Kagaku Ryoho",
+    "authors": [
+      "Sunakawa"
+    ],
+    "meshTerms": [
+      "Stomach Neoplasms",
+      "Humans",
+      "Gastrointestinal Microbiome",
+      "Immunotherapy",
+      "Helicobacter Infections"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35046353",
+    "title": "[Chemotherapy for Older Patients with Cancer].",
+    "abstract": "Older patients with cancer are different physically, psycho-spirituality, and socio-economically, and when considering the indications for chemotherapy and other drug therapies for cancer, it is important to comprehensively assess their condition and risk using geriatric assessment(GA). Multidisciplinary team-based approach is essential to address impaired domains that are found by GA. The G8 screening is useful tool for screening the GA candidates. In recent years, there have been increasing opportunities that older patients with cancer who receive immunotherapy with immune checkpoint inhibitors. There is no consensus on the treatment and management of immune-related adverse events(irAEs)specific to older patients, and therefore it is important to adhere to an evidence-based approach.",
+    "year": 2022,
+    "journal": "Gan To Kagaku Ryoho",
+    "authors": [
+      "Mitsuma",
+      "Ando"
+    ],
+    "meshTerms": [
+      "Aged",
+      "Geriatric Assessment",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35060452",
+    "title": "Immunotherapy for Gastroesophageal Tumors: Is there still Hope for Efficacy?",
+    "abstract": "Immunotherapy represents one of the biggest breakthroughs of the 21st century and redefined modern cancer treatment. Despite this new approach changing the treatment paradigm in various cancer entities, including lung and head-and-neck cancer, the efficacy of these treatment regimens varies in different patient subgroups, and so far, these treatment regimens have failed to meet the high expectations of gastroesophageal cancer patients. This review discusses new treatment approaches concerning immunotherapy in gastroesophageal cancer patients and sheds some light on ongoing trials and new treatment combinations.",
+    "year": 2022,
+    "journal": "Curr Cancer Drug Targets",
+    "authors": [
+      "Puhr",
+      "Ilhan-Mutlu"
+    ],
+    "meshTerms": [
+      "Esophageal Neoplasms",
+      "Humans",
+      "Immunotherapy",
+      "Stomach Neoplasms"
+    ],
+    "doi": "10.2174/1568009622666220117101105",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34658441",
+    "title": "A Primer on Chimera Associated Receptor T-Cells.",
+    "abstract": "Cancer continues to be one of the leading causes of death. Although survival rates have improved with current treatments for hematological malignancies, relapsed and refractory cases have poor prognosis. Immunotherapy against cancer cells offer new hope for curative response in these patients. Of those, Chimeric Antigen Receptor (CAR) T-cells are emerging as promising therapy for hematological malignancies, where T-lymphocytes are genetically engineered with CAR to recognize and eliminate specific tumor cells. The efficacy of CAR T-cell therapy is also being studied in solid tumors. In this review, the basic principles of CAR T-cell therapy are discussed.",
+    "year": 2021,
+    "journal": "Mo Med",
+    "authors": [
+      "Muthineni",
+      "Zink",
+      "Kambhampati"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Immunotherapy, Adoptive",
+      "Neoplasms",
+      "T-Lymphocytes",
+      "Receptors, Chimeric Antigen"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31901719",
+    "title": "Maintenance immunosuppression in myasthenia gravis, an update.",
+    "abstract": "Therapies for myasthenia gravis (MG) include symptomatic and immunosuppressive/immunomodulatory treatment. Options for immunosuppression include corticosteroids, azathioprine, mycophenolate mofetil, cyclosporine, tacrolimus, methotrexate, rituximab, cyclophosphamide, eculizumab, intravenous immunoglobulin, subcutaneous immunoglobulin, plasmapheresis, and thymectomy. The practical aspects of long-term immunosuppressive therapy in MG are critically reviewed in this article. Application of one or more of these specific therapies is guided based on known efficacy, adverse effect profile, particular disease subtype and severity, and patient co-morbidities.",
+    "year": 2020,
+    "journal": "J Neurol Sci",
+    "authors": [
+      "Morren",
+      "Li"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunosuppression Therapy",
+      "Immunosuppressive Agents",
+      "Myasthenia Gravis",
+      "Mycophenolic Acid",
+      "Thymectomy"
+    ],
+    "doi": "10.1016/j.jns.2019.116648",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34794854",
+    "title": "Targeting c-Met to Improve Immune Checkpoint Inhibition in Metastatic Renal Cell Carcinoma.",
+    "abstract": "c-Met inhibition has direct antitumor effects on proliferation, angiogenesis, and metastasis, and indirect antitumor effects via prevention of the induction of immunosuppressive mechanisms (PD-L1, TGF&#x3b2;, IDO1). c-Met inhibition is key to overcome resistance to immune checkpoint inhibition and to maximize the efficacy of immunotherapy.",
+    "year": 2022,
+    "journal": "Eur Urol",
+    "authors": [
+      "Lindner",
+      "Pichler",
+      "Thurnher",
+      "Pichler"
+    ],
+    "meshTerms": [
+      "Carcinoma, Renal Cell",
+      "Female",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Kidney Neoplasms",
+      "Male",
+      "Neovascularization, Pathologic"
+    ],
+    "doi": "10.1016/j.eururo.2021.10.025",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33283841",
+    "title": "Winning the Fight Against Cancer.",
+    "abstract": "Advances in cytotoxic chemotherapy, surgical oncology, genomic medicine, targeted small molecule treatment, cancer immunotherapy and biology-driven precision radiation oncology have resulted in significant improvements in outcomes of cancer treatment, with an increasing number of patients achieving long-term disease control or even being potentially cured. Concurrent advances in palliative care and geriatric oncology have also helped to ensure that patients are managed holistically by considering their physical, social, psychological and emotional needs in a personalised manner.",
+    "year": 2020,
+    "journal": "Ann Acad Med Singap",
+    "authors": [
+      "Chew",
+      "Chandramouli",
+      "Kanesvaran",
+      "Iyer",
+      "Hwang"
+    ],
+    "meshTerms": [
+      "Aged",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Palliative Care"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31746105",
+    "title": "Live vaccines-a short-cut to cancer viro-immunotherapy.",
+    "abstract": "Tumour immunotherapies have been a breakthrough in clinical oncology but only a few patients benefit from this progress. Additional interventions that sensitize immunologically cold tumours for the administration of checkpoint modifiers are urgently needed. In this issue of EMBO Molecular Medicine, Aznar et&#xa0;al present the already approved yellow fever vaccine 17D as an oncolytic agent for tumour immunoactivation. In tumour-bearing mice, they demonstrated a convincing synergy of the vaccine with CD137 agonistic antibodies resulting in significantly improved survival.",
+    "year": 2020,
+    "journal": "EMBO Mol Med",
+    "authors": [
+      "Wirth",
+      "Niemann",
+      "K&#xfc;hnel"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Humans",
+      "Immunotherapy",
+      "Mice",
+      "Neoplasms",
+      "Vaccines, Attenuated",
+      "Yellow Fever Vaccine"
+    ],
+    "doi": "10.15252/emmm.201911496",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37738950",
+    "title": "Un-FASN-ing cancer's seat belt: Linking lipid metabolism and antigen presentation.",
+    "abstract": "MHC-II expression on cancer cells is associated with improved treatment outcome. In this issue, Huang et&#xa0;al. 1 report a panel of small molecules that selectively upregulate MHC-II on cancer cells through suppression of fatty acid synthase (FASN), resulting in inhibition of tumor growth. Targeting this link between lipid metabolism and antigen presentation may improve response to immunotherapy.",
+    "year": 2023,
+    "journal": "Cell Chem Biol",
+    "authors": [
+      "Corey",
+      "Schechter",
+      "Nemenoff"
+    ],
+    "meshTerms": [
+      "Lipid Metabolism",
+      "Antigen Presentation",
+      "Seat Belts",
+      "Fatty Acid Synthases",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.chembiol.2023.08.013",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33738950",
+    "title": "Recent advancements in melanoma management.",
+    "abstract": "The treatment options for patients with melanoma have expanded significantly over the past decade. In particular, the use of targeted therapy and immunotherapy has dramatically transformed the outlook for patients with advanced disease. These treatments are now being utilised as adjuvant therapy for patients with earlier stage melanoma after surgical resection. We review the latest updates for melanoma staging, surgical resection, radiotherapy and systemic therapies.",
+    "year": 2021,
+    "journal": "Intern Med J",
+    "authors": [
+      "Krishnan",
+      "Menzies",
+      "Roberts-Thomson"
+    ],
+    "meshTerms": [
+      "Chemotherapy, Adjuvant",
+      "Combined Modality Therapy",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Melanoma",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1111/imj.15228",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34156582",
+    "title": "COVID-19 vaccination and breast cancer surgery timing.",
+    "abstract": "There have been recent reports in the breast imaging literature of unilateral axillary lymphadenopathy following COVID-19 vaccination. It is unclear whether the reactive lymphadenopathy may impact the sentinel lymph node biopsy procedure. In this article, we provide guidelines regarding the timing of the COVID-19 vaccine and breast cancer surgery which were formulated after a review of the available literature and in consultation with infectious disease specialists.",
+    "year": 2021,
+    "journal": "Breast Cancer Res Treat",
+    "authors": [
+      "Ko",
+      "Hota",
+      "Cil"
+    ],
+    "meshTerms": [
+      "Axilla",
+      "Breast Neoplasms",
+      "COVID-19",
+      "COVID-19 Vaccines",
+      "Female",
+      "Humans",
+      "Lymph Node Excision",
+      "Lymph Nodes"
+    ],
+    "doi": "10.1007/s10549-021-06293-6",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36156006",
+    "title": "[Tumor Immunogenicity and Immune Checkpoint Inhibitors].",
+    "abstract": "Cancer immunotherapy including immune checkpoint inhibitors(ICIs)have established itself as the fourth cancer therapy. However, the response rate of ICIs is still only about 20%, and tumors resistant to ICIs are often so-called\"cold-tumor\"with low tumor immunogenicity. Therefore, research and development is being conducted worldwide on how to convert cold- tumors into hot-tumors with high immunogenicity. In this paper, we review the relationship between tumor immunogenicity and ICI, as well as therapeutic methods to enhance tumor immunogenicity, and introduce our research about novel cancer peptide vaccination therapy.",
+    "year": 2022,
+    "journal": "Gan To Kagaku Ryoho",
+    "authors": [
+      "Nakajima",
+      "Tsunedomi",
+      "Shindo",
+      "Tokumitsu",
+      "Matsui",
+      "Watanabe"
+    ],
+    "meshTerms": [
+      "Antigens, Neoplasm",
+      "Cancer Vaccines",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Neoplasms",
+      "Vaccines, Subunit"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37770281",
+    "title": "A twenty year perspective on melanoma therapy.",
+    "abstract": "Melanoma had long been considered to be particularly addressable with immunotherapy, but that reputation was built on modestly effective cytokine-based immunotherapy. CTLA-4 antibody therapy reinforced this legacy, but PD-1 antibodies transformed the melanoma treatment landscape and lead the way for immunotherapy to become standard treatment for more than half of the advanced cancer population. BRAF mutations were discovered in 8% of all cancer and nearly 50% of melanomas. Successful development of BRAF inhibitors and BRAF/MEK combination therapy in melanoma preceded regulatory approval across all cancer types. No cancer type saw outcomes improved by the same margin as melanoma in the decade of the 2010s.",
+    "year": 2023,
+    "journal": "Pigment Cell Melanoma Res",
+    "authors": [
+      "Flaherty"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Proto-Oncogene Proteins B-raf",
+      "Melanoma",
+      "Immunotherapy",
+      "Combined Modality Therapy",
+      "Cytokines"
+    ],
+    "doi": "10.1111/pcmr.13125",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36485146",
+    "title": "Allogeneic transplantation for advanced acute leukemia.",
+    "abstract": "Outcomes of allogeneic hematopoietic cell transplantation (HCT) for patients with advanced acute leukemia and myelodysplastic syndromes (MDS) remain uncertain. All published series include the important and often not stated selection bias that influences outcome. Performance status, patient age, prompt donor availability, risk phenotype of the leukemia, and tumor burden all influence the decision-making process about HCT with active disease. In addition, patients with MDS do not achieve a true pre-HCT complete remission, and thus much less stringent measures are used to indicate suitability for allografting in that disease. Post-HCT maintenance or investigational approaches for tumor depletion may improve the outcomes.",
+    "year": 2022,
+    "journal": "Hematology Am Soc Hematol Educ Program",
+    "authors": [
+      "Weisdorf"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Transplantation Conditioning",
+      "Transplantation, Homologous",
+      "Leukemia, Myeloid, Acute",
+      "Myelodysplastic Syndromes",
+      "Hematopoietic Stem Cell Transplantation",
+      "Acute Disease"
+    ],
+    "doi": "10.1182/hematology.2022000352",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36196574",
+    "title": "GOT2: An Unexpected Mediator of Immunosuppression in Pancreatic Cancer.",
+    "abstract": "In this issue, Abrego and colleagues describe an unexpected role for the mitochondrial enzyme glutamic-oxaloacetic transaminase (GOT2) in pancreatic cancer, whereby it acts as a nuclear fatty acid transporter binding to and activating the PPAR&#x3b4; nuclear receptor. In turn, the GOT2-PPAR&#x3b4;axis drives immunosuppression by suppressing T cell-mediated antitumor immunity. See related article by Abrego et al., p. 2414 (3).",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [
+      "Nwosu",
+      "Pasca di Magliano"
+    ],
+    "meshTerms": [
+      "Aspartate Aminotransferase, Mitochondrial",
+      "Aspartate Aminotransferases",
+      "Fatty Acids",
+      "Humans",
+      "Immunosuppression Therapy",
+      "PPAR delta",
+      "Pancreatic Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-22-0845",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35417536",
+    "title": "MEDI5752 Suppresses Two Immune Checkpoints.",
+    "abstract": "Preliminary data from a phase I trial of MEDI5752, a bispecific antibody targeting both PD-1 and CTLA4, indicate the drug is well tolerated and active, with durable responses seen across diverse tumor types.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Antibodies, Bispecific",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0030",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35924468",
+    "title": "The latest developments in biomarkers predicting response to immunotherapy.",
+    "abstract": "Tweetable abstract Biomarkers predicting response to immune checkpoint inhibitors can facilitate the selection of patients who benefit from immunotherapy, avoiding rapid disease progression in nonresponders and needless toxicity.",
+    "year": 2022,
+    "journal": "Immunotherapy",
+    "authors": [
+      "Roviello",
+      "Bersanelli",
+      "Catalano"
+    ],
+    "meshTerms": [
+      "Biomarkers",
+      "Biomarkers, Tumor",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.2217/imt-2022-0053",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37423868",
+    "title": "CAR-T cells, the first pharmaceutical cell therapy.",
+    "abstract": "The success of genetically engineered adoptive cell therapies in haematological malignancy in the second decade of the 21st century has surprised both immunologists and oncologists. It challenges much of our understanding of the role of personalised medicine, the divide between cell products and pharmaceutical drugs and the limitations of the immune system to clear cancer. Furthermore, many challenges remain, the therapy is both expensive, hazardous and largely restricted to lymphoproliferative disease.",
+    "year": 2023,
+    "journal": "Transfus Apher Sci",
+    "authors": [
+      "Laurence"
+    ],
+    "meshTerms": [
+      "Humans",
+      "T-Lymphocytes",
+      "Immunotherapy, Adoptive",
+      "Neoplasms",
+      "Cell- and Tissue-Based Therapy",
+      "Pharmaceutical Preparations",
+      "Receptors, Antigen, T-Cell"
+    ],
+    "doi": "10.1016/j.transci.2023.103754",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35522096",
+    "title": "John Maher.",
+    "abstract": "John Maher has worked on CAR T&#xa0;cell immunotherapy with a primary focus on solid tumors for over 20 years. In this Q&amp;A, Cell Reports Medicine interviewed him about his journey in this arena and next steps.",
+    "year": 2022,
+    "journal": "Cell Rep Med",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Immunotherapy, Adoptive",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.xcrm.2022.100595",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36939266",
+    "title": "TCR Diversity Underpins Immunotherapy Success.",
+    "abstract": "A diverse repertoire of T cells directed against a small number of cancer-specific targets is key to the success of immune checkpoint blockade in patients with metastatic melanoma, a finding that could shape the design of neoantigen-specific vaccines and adoptive cell therapies.",
+    "year": 2023,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "T-Lymphocytes",
+      "Immunotherapy",
+      "Receptors, Antigen, T-Cell"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2023-0019",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34993936",
+    "title": "Targets and Strategies for Cancer Immunoprevention.",
+    "abstract": "The immune system plays a key role in cancer prevention, initiation, and progression. Antitumoral immune responses can be boosted by harnessing antitumorigenic immune activators and/or blocking tumorigenic proinflammatory factors. Here we define these targets as well as the strategies that could be developed for effective cancer immunoprevention.",
+    "year": 2022,
+    "journal": "Methods Mol Biol",
+    "authors": [
+      "Unver",
+      "Mohindroo"
+    ],
+    "meshTerms": [
+      "Cancer Vaccines",
+      "Humans",
+      "Immune System",
+      "Immunity",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1007/978-1-0716-2014-4_2",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37937932",
+    "title": "Personalized DNA Vaccine Immunogenic Against Melanoma.",
+    "abstract": "A personalized neoantigen vaccine built around a DNA backbone, EVX-02, elicited robust and lasting T-cell responses in patients with melanoma after surgery. The first-in-human data, presented at the Society for Immunotherapy of Cancer Annual Meeting, have inspired a next-generation DNA vaccine candidate, EVX-03, that includes an additional payload and a more sophisticated antigen-selection process.",
+    "year": 2024,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "Vaccines, DNA",
+      "Antigens, Neoplasm",
+      "T-Lymphocytes",
+      "Cancer Vaccines",
+      "Immunotherapy"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2023-0082",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38032843",
+    "title": "FDA Investigating CAR-Related T-cell Malignancies.",
+    "abstract": "The FDA is investigating reports that BCMA- and CD19-directed autologous chimeric antigen receptor T-cell immunotherapies, which are used to treat a variety of blood cancers, may be causing secondary malignancies. However, the agency and hematologists say the potential benefits of the agents, which have saved thousands of lives, outweigh this risk.",
+    "year": 2024,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Receptors, Chimeric Antigen",
+      "Immunotherapy, Adoptive",
+      "Hematologic Neoplasms",
+      "Immunotherapy",
+      "Antigens, CD19",
+      "T-Lymphocytes",
+      "Receptors, Antigen, T-Cell"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2023-0091",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35105553",
+    "title": "Dual Immunotherapy Makes Strides against HCC.",
+    "abstract": "In the phase III HIMALAYA trial, a single priming dose of tremelimumab plus once-monthly durvalumab was associated with better overall survival compared with sorafenib as first-line treatment for patients with inoperable hepatocellular carcinoma.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Carcinoma, Hepatocellular",
+      "Humans",
+      "Immunotherapy",
+      "Liver Neoplasms",
+      "Sorafenib"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0008",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35835490",
+    "title": "Low-dose irradiation for reversing immunotherapy resistance: how to translate?",
+    "abstract": "The use of low-dose irradiation (LDI) for mobilizing innate and adaptive immunity is gaining interest among the scientific community. Recent evidence suggests that LDI can reprogramme the tumor microenvironment, induce inflammation and turn cold tumors susceptible to immunecheckpoint blockade therapy. Translating immuno-radiation preclinical findings in the clinic is more challenging than expected. We propose therapeutic strategies for combining LDI with immunotherapy, and emphasize the importance of pursuing clinical research to determine optimal radiation dosage, fractionation, volumes, and sequencing to stimulate immune-mediated tumor responses.",
+    "year": 2022,
+    "journal": "J Immunother Cancer",
+    "authors": [
+      "Ochoa-de-Olza",
+      "Bourhis",
+      "Coukos",
+      "Herrera"
+    ],
+    "meshTerms": [
+      "Adaptive Immunity",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1136/jitc-2022-004939",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35404436",
+    "title": "An NK-cell Therapy for CD30+ Lymphomas.",
+    "abstract": "According to preliminary results from a phase I/II trial, cord blood-derived natural killer cells complexed with AFM13, a bispecific antibody, showed efficacy in patients with relapsed/refractory CD30+ lymphomas. Complete responses were seen, and treatment was extremely well tolerated.",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Cell- and Tissue-Based Therapy",
+      "Humans",
+      "Immunotherapy",
+      "Ki-1 Antigen",
+      "Lymphoma",
+      "Receptors, IgG"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2022-0027",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38706073",
+    "title": "[Advances in immunotherapy for pulmonary sarcomatoid carcinoma].",
+    "abstract": "Pulmonary sarcomatoid carcinoma (PSC) is a rare, poorly differentiated non-small cell lung cancer (NSCLC) that contains sarcomatoid components or sarcomatoid differentiation, and accounts for less than 1% of all lung tumors. Compared to other types of NSCLC, PSC has more invasive biological behavior, is prone to metastasis, and has a higher recurrence rate after early surgery. Its greater resistance to traditional treatments leads to a poorer prognosis compared to other NSCLCs. Immunotherapy offers the possibility of long-term survival for PSC patients. &#x80ba;&#x8089;&#x7624;&#x6837;&#x764c;&#xff08;PSC&#xff09;&#x662f;&#x4e00;&#x79cd;&#x7f55;&#x89c1;&#x7684;&#x542b;&#x6709;&#x8089;&#x7624;&#x6837;&#x6210;&#x5206;&#x6216;&#x8089;&#x7624;&#x6837;&#x5206;&#x5316;&#x7684;&#x4f4e;&#x5206;&#x5316;&#x975e;&#x5c0f;&#x7ec6;&#x80de;&#x80ba;&#x764c;&#xff08;NSCLC&#xff09;&#xff0c;&#x5728;&#x6240;&#x6709;&#x80ba;&#x90e8;&#x80bf;&#x7624;&#x4e2d;&#x6240;&#x5360;&#x6bd4;&#x4f8b;&#x4e0d;&#x8db3;1%&#x3002;PSC&#x76f8;&#x8f83;&#x5176;&#x4ed6;&#x7c7b;&#x578b;&#x7684;NSCLC&#x751f;&#x7269;&#x5b66;&#x884c;&#x4e3a;&#x66f4;&#x5177;&#x4fb5;&#x88ad;&#x6027;&#xff0c;&#x6781;&#x6613;&#x8f6c;&#x79fb;&#xff0c;&#x4e14;&#x65e9;&#x671f;&#x624b;&#x672f;&#x540e;&#x590d;&#x53d1;&#x7387;&#x8f83;&#x9ad8;&#x3002;&#x5176;&#x5bf9;&#x4f20;&#x7edf;&#x6cbb;&#x7597;&#x6a21;&#x5f0f;&#x8010;&#x836f;&#x6027;&#x66f4;&#x5f3a;&#xff0c;&#x5bfc;&#x81f4;&#x5176;&#x9884;&#x540e;&#x8f83;&#x5176;&#x4ed6;NSCLC&#x66f4;&#x5dee;&#x3002;&#x8fd1;&#x5e74;&#x6765;&#xff0c;&#x514d;&#x75ab;&#x6cbb;&#x7597;&#x7684;&#x5e7f;&#x6cdb;&#x5e94;&#x7528;&#x4e3a;PSC&#x60a3;&#x8005;&#x5e26;&#x6765;&#x4e86;&#x957f;&#x671f;&#x751f;&#x5b58;&#x7684;&#x53ef;&#x80fd;&#x6027;&#x3002;.",
+    "year": 2024,
+    "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+    "authors": [
+      "Wei",
+      "Chen",
+      "Xie",
+      "Huang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Lung Neoplasms",
+      "Immunotherapy",
+      "Carcinoma, Non-Small-Cell Lung",
+      "Prognosis",
+      "Neoplasm Recurrence, Local"
+    ],
+    "doi": "10.3760/cma.j.cn112147-20231118-00318",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36751697",
+    "title": "Multiple characteristic alterations and available therapeutic strategies of cellular senescence.",
+    "abstract": "Given its state of stable proliferative inhibition, cellular senescence is primarily depicted as a critical mechanism by which organisms delay the progression of carcinogenesis. Cells undergoing senescence are often associated with the alteration of a series of specific features and functions, such as metabolic shifts, stemness induction, and microenvironment remodeling. However, recent research has revealed more complexity associated with senescence, including adverse effects on both physiological and pathological processes. How organisms evade these harmful consequences and survive has become an urgent research issue. Several therapeutic strategies targeting senescence, including senolytics, senomorphics, immunotherapy, and function restoration, have achieved initial success in certain scenarios. In this review, we describe in detail the characteristic changes associated with cellular senescence and summarize currently available countermeasures. &#x8870;&#x8001;&#x7684;&#x7ec6;&#x80de;&#x901a;&#x5e38;&#x5904;&#x4e8e;&#x4e00;&#x79cd;&#x7a33;&#x5b9a;&#x7684;&#x589e;&#x6b96;&#x6291;&#x5236;&#x72b6;&#x6001;&#xff0c;&#x56e0;&#x6b64;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x6700;&#x521d;&#x88ab;&#x8ba4;&#x4e3a;&#x662f;&#x751f;&#x7269;&#x4f53;&#x5ef6;&#x7f13;&#x764c;&#x75c7;&#x8fdb;&#x5c55;&#x7684;&#x91cd;&#x8981;&#x673a;&#x5236;&#x3002;&#x7ec6;&#x80de;&#x5728;&#x8870;&#x8001;&#x65f6;&#x901a;&#x5e38;&#x4f34;&#x968f;&#x7740;&#x4e00;&#x7cfb;&#x5217;&#x7279;&#x5f81;&#x548c;&#x529f;&#x80fd;&#x7684;&#x6539;&#x53d8;&#xff0c;&#x5982;&#x4ee3;&#x8c22;&#x8fc1;&#x79fb;&#x3001;&#x5e72;&#x6027;&#x8bf1;&#x5bfc;&#x4ee5;&#x53ca;&#x5fae;&#x73af;&#x5883;&#x91cd;&#x5851;&#x7b49;&#x3002;&#x7136;&#x800c;&#xff0c;&#x8fd1;&#x5e74;&#x6765;&#x7814;&#x7a76;&#x8868;&#x660e;&#xff0c;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x53c2;&#x4e0e;&#x4e86;&#x673a;&#x4f53;&#x4e00;&#x7cfb;&#x5217;&#x751f;&#x7406;&#x5b66;&#x548c;&#x75c5;&#x7406;&#x5b66;&#x7684;&#x53d8;&#x5316;&#xff0c;&#x8fdb;&#x4e00;&#x6b65;&#x589e;&#x52a0;&#x4e86;&#x5176;&#x590d;&#x6742;&#x6027;&#x3002;&#x751f;&#x7269;&#x4f53;&#x5982;&#x4f55;&#x901a;&#x8fc7;&#x9002;&#x5e94;&#x6027;&#x53d8;&#x5316;&#x6765;&#x89c4;&#x907f;&#x8870;&#x8001;&#x5e26;&#x6765;&#x7684;&#x4e0d;&#x5229;&#x5f71;&#x54cd;&#x662f;&#x5f53;&#x524d;&#x7814;&#x7a76;&#x7684;&#x70ed;&#x70b9;&#x4e4b;&#x4e00;&#x3002;&#x76ee;&#x524d;&#xff0c;&#x9488;&#x5bf9;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x7684;&#x7597;&#x6cd5;&#xff0c;&#x5305;&#x62ec;&#x8870;&#x8001;&#x7ec6;&#x80de;&#x88c2;&#x89e3;&#x3001;&#x8870;&#x8001;&#x5f62;&#x6001;&#x5b66;&#x7ea0;&#x6b63;&#x3001;&#x8870;&#x8001;&#x514d;&#x75ab;&#x7597;&#x6cd5;&#x4ee5;&#x53ca;&#x529f;&#x80fd;&#x6062;&#x590d;&#x7b49;&#xff0c;&#x5df2;&#x7ecf;&#x5728;&#x7279;&#x5b9a;&#x7684;&#x60c5;&#x5883;&#x4e0b;&#x53d6;&#x5f97;&#x521d;&#x6b65;&#x6210;&#x679c;&#x3002;&#x5728;&#x8fd9;&#x7bc7;&#x7efc;&#x8ff0;&#x4e2d;&#xff0c;&#x6211;&#x4eec;&#x8be6;&#x7ec6;&#x63cf;&#x8ff0;&#x4e86;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x76f8;&#x5173;&#x7684;&#x7279;&#x5f81;&#x53d8;&#x5316;&#xff0c;&#x5e76;&#x603b;&#x7ed3;&#x4e86;&#x5f53;&#x524d;&#x8870;&#x8001;&#x6cbb;&#x7597;&#x53ef;&#x884c;&#x7684;&#x7b56;&#x7565;&#x3002;. &#x8870;&#x8001;&#x7684;&#x7ec6;&#x80de;&#x901a;&#x5e38;&#x5904;&#x4e8e;&#x4e00;&#x79cd;&#x7a33;&#x5b9a;&#x7684;&#x589e;&#x6b96;&#x6291;&#x5236;&#x72b6;&#x6001;&#xff0c;&#x56e0;&#x6b64;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x6700;&#x521d;&#x88ab;&#x8ba4;&#x4e3a;&#x662f;&#x751f;&#x7269;&#x4f53;&#x5ef6;&#x7f13;&#x764c;&#x75c7;&#x8fdb;&#x5c55;&#x7684;&#x91cd;&#x8981;&#x673a;&#x5236;&#x3002;&#x7ec6;&#x80de;&#x5728;&#x8870;&#x8001;&#x65f6;&#x901a;&#x5e38;&#x4f34;&#x968f;&#x7740;&#x4e00;&#x7cfb;&#x5217;&#x7279;&#x5f81;&#x548c;&#x529f;&#x80fd;&#x7684;&#x6539;&#x53d8;&#xff0c;&#x5982;&#x4ee3;&#x8c22;&#x8fc1;&#x79fb;&#x3001;&#x5e72;&#x6027;&#x8bf1;&#x5bfc;&#x4ee5;&#x53ca;&#x5fae;&#x73af;&#x5883;&#x91cd;&#x5851;&#x7b49;&#x3002;&#x7136;&#x800c;&#xff0c;&#x8fd1;&#x5e74;&#x6765;&#x7814;&#x7a76;&#x8868;&#x660e;&#xff0c;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x53c2;&#x4e0e;&#x4e86;&#x673a;&#x4f53;&#x4e00;&#x7cfb;&#x5217;&#x751f;&#x7406;&#x5b66;&#x548c;&#x75c5;&#x7406;&#x5b66;&#x7684;&#x53d8;&#x5316;&#xff0c;&#x8fdb;&#x4e00;&#x6b65;&#x589e;&#x52a0;&#x4e86;&#x5176;&#x590d;&#x6742;&#x6027;&#x3002;&#x751f;&#x7269;&#x4f53;&#x5982;&#x4f55;&#x901a;&#x8fc7;&#x9002;&#x5e94;&#x6027;&#x53d8;&#x5316;&#x6765;&#x89c4;&#x907f;&#x8870;&#x8001;&#x5e26;&#x6765;&#x7684;&#x4e0d;&#x5229;&#x5f71;&#x54cd;&#x662f;&#x5f53;&#x524d;&#x7814;&#x7a76;&#x7684;&#x70ed;&#x70b9;&#x4e4b;&#x4e00;&#x3002;&#x76ee;&#x524d;&#xff0c;&#x9488;&#x5bf9;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x7684;&#x7597;&#x6cd5;&#xff0c;&#x5305;&#x62ec;&#x8870;&#x8001;&#x7ec6;&#x80de;&#x88c2;&#x89e3;&#x3001;&#x8870;&#x8001;&#x5f62;&#x6001;&#x5b66;&#x7ea0;&#x6b63;&#x3001;&#x8870;&#x8001;&#x514d;&#x75ab;&#x7597;&#x6cd5;&#x4ee5;&#x53ca;&#x529f;&#x80fd;&#x6062;&#x590d;&#x7b49;&#xff0c;&#x5df2;&#x7ecf;&#x5728;&#x7279;&#x5b9a;&#x7684;&#x60c5;&#x5883;&#x4e0b;&#x53d6;&#x5f97;&#x521d;&#x6b65;&#x6210;&#x679c;&#x3002;&#x5728;&#x8fd9;&#x7bc7;&#x7efc;&#x8ff0;&#x4e2d;&#xff0c;&#x6211;&#x4eec;&#x8be6;&#x7ec6;&#x63cf;&#x8ff0;&#x4e86;&#x7ec6;&#x80de;&#x8870;&#x8001;&#x76f8;&#x5173;&#x7684;&#x7279;&#x5f81;&#x53d8;&#x5316;&#xff0c;&#x5e76;&#x603b;&#x7ed3;&#x4e86;&#x5f53;&#x524d;&#x8870;&#x8001;&#x6cbb;&#x7597;&#x53ef;&#x884c;&#x7684;&#x7b56;&#x7565;&#x3002;",
+    "year": 2023,
+    "journal": "J Zhejiang Univ Sci B",
+    "authors": [
+      "Zhao",
+      "Li",
+      "Guo",
+      "Hui"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Cellular Senescence",
+      "Carcinogenesis",
+      "Immunotherapy",
+      "Aging",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1631/jzus.B2200178",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33849964",
+    "title": "Can Biomarkers Guide Oncolytic Virus Immunotherapy?",
+    "abstract": "Defects in tumor cell IFN&#x3b3; signaling is associated with resistance to immune checkpoint inhibitors. Recently, these defects were found to confer increased sensitivity to oncolytic virus infection. Differential expression of innate sensing elements in tumor cells may serve as predictive biomarkers of oncolytic virus immunotherapy in patients with cancer. See related article by Nguyen et al., p. 3432 .",
+    "year": 2021,
+    "journal": "Clin Cancer Res",
+    "authors": [
+      "Kaufman"
+    ],
+    "meshTerms": [
+      "Biomarkers",
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms",
+      "Oncolytic Virotherapy",
+      "Oncolytic Viruses"
+    ],
+    "doi": "10.1158/1078-0432.CCR-21-0660",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36335715",
+    "title": "Reprogramming cell fates towards novel cancer immunotherapies.",
+    "abstract": "Recent advances in our understanding of host immune and cancer cells interactions have made immunotherapy a prominent choice in cancer treatment. Despite such promise, cell-based immunotherapies remain inapplicable to many patients due to severe limitations in the availability and quality of immune cells isolated from donors. Reprogramming technologies that facilitate the engineering of cell types of interest, are emerging as a putative solution to such challenges. Here we focus on the recent progress being made in reprogramming technologies with respect to the immune system and their potential for clinical applications.",
+    "year": 2022,
+    "journal": "Curr Opin Pharmacol",
+    "authors": [
+      "Leung",
+      "Joves",
+      "Petenkaya",
+      "Barham",
+      "Henderson",
+      "Liang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.coph.2022.102312",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37991371",
+    "title": "Tertiary Lymphoid Structures Validated as Biomarker.",
+    "abstract": "New trial data confirm the potential of tertiary lymphoid structures to serve as a predictive biomarker of responsiveness to an immune checkpoint inhibitor-based drug regimen. According to study results presented at the Society for Immunotherapy of Cancer Annual Meeting, treatment with a PD-L1-targeted agent plus a multikinase inhibitor with anti-angiogenic activity yielded clinical responses in patients with TLS-positive tumors, even in cancer types typically considered resistant to checkpoint inhibitors.",
+    "year": 2024,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Humans",
+      "Tertiary Lymphoid Structures",
+      "Neoplasms",
+      "Biomarkers",
+      "Antineoplastic Agents",
+      "Immunotherapy",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2023-0090",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34570451",
+    "title": "The Challenges and Future of Immunotherapy for Gliomas.",
+    "abstract": "Gliomas and glioblastoma comprise the majority of brain malignancies and are difficult to treat despite standard of care and advances in immunotherapy. The challenges of controlling glioma growth and recurrence involve the uniquely immunosuppressive tumor microenvironment and systemic blunting of immune responses. In addition to highlighting key features of glioma and glioblastoma composition and immunogenicity, this review presents several future directions for immunotherapy, such as vaccines and synergistic combination treatment regimens, to better combat these tumors.",
+    "year": 2021,
+    "journal": "Cancer J",
+    "authors": [
+      "Wu",
+      "Lim"
+    ],
+    "meshTerms": [
+      "Brain Neoplasms",
+      "Glioblastoma",
+      "Glioma",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasm Recurrence, Local",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1097/PPO.0000000000000544",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39581705",
+    "title": "Neoadjuvant immunotherapy in the evolving landscape of sarcoma treatment.",
+    "abstract": "Soft tissue sarcoma is characterized by its rarity and complexity, making it more difficult to conduct large clinical trials compared with other solid tumors. Also known as 'cold tumors,' sarcomas, especially advanced sarcomas, have poor responses to immunotherapy. Based on that, the results of two groundbreaking phase 2 clinical trials about neoadjuvant immunotherapy in patients with liposarcoma or undifferentiated pleomorphic sarcoma are encouraging. In this paper, we discuss the results of these clinical trials and the challenges we are facing to conduct neoadjuvant immunotherapy in sarcomas and call for further research to promote the development of it.",
+    "year": 2024,
+    "journal": "J Immunother Cancer",
+    "authors": [
+      "Cai",
+      "Que",
+      "Zhang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Sarcoma",
+      "Neoadjuvant Therapy",
+      "Immunotherapy"
+    ],
+    "doi": "10.1136/jitc-2024-010074",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37394260",
+    "title": "Immune-based Therapies-What the Emergency Physician Needs to Know.",
+    "abstract": "Immunotherapy is a treatment modality that has a broad and rapidly growing range of applications to treat both chronic and acute diseases, including rheumatoid arthritis, Crohn disease, cancer, and COVID-19. Emergency physicians must be aware of the breadth of applications and be able to consider the effects of immunotherapies when patients on these treatments present to the hospital. This article provides a review of the mechanisms of action, indications for use, and potential complications of immunotherapy treatments that are relevant in the emergency care setting.",
+    "year": 2023,
+    "journal": "Immunol Allergy Clin North Am",
+    "authors": [
+      "Dubbs",
+      "Falat",
+      "Rosenblatt"
+    ],
+    "meshTerms": [
+      "Humans",
+      "COVID-19",
+      "Neoplasms",
+      "Immunotherapy",
+      "Physicians"
+    ],
+    "doi": "10.1016/j.iac.2022.10.004",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33593679",
+    "title": "Dedifferentiation of Epithelial Cells Incorporates Immune Reprogramming.",
+    "abstract": "Recent innovations in immunotherapies have cured cancers but remain ineffective in pancreatic cancer, which exhibits intertwined dynamics of dedifferentiation of epithelium and reprogramming of immunosuppression. Emerging evidence reveals the biological mechanisms through which dedifferentiation recapitulates immune reprogramming, providing new insights into the therapeutic potential of controlling dedifferentiation for sensitization to immunotherapies.",
+    "year": 2021,
+    "journal": "Trends Cell Biol",
+    "authors": [
+      "Ma",
+      "Hao"
+    ],
+    "meshTerms": [
+      "Carcinoma, Pancreatic Ductal",
+      "Epithelial Cells",
+      "Humans",
+      "Immunotherapy",
+      "Pancreatic Neoplasms"
+    ],
+    "doi": "10.1016/j.tcb.2021.01.007",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38422462",
+    "title": "Global Immunization Crisis Amid the COVID-19 Pandemic: Implications for Pediatric Oncology.",
+    "abstract": "Declining herd immunity and severe manifestation of vaccine preventable infections underscores the need for vaccinations campaigns to urgently vaccinate children who missed their routine immunizations.",
+    "year": 2024,
+    "journal": "JCO Glob Oncol",
+    "authors": [
+      "Bukhari",
+      "Jehan",
+      "Belgaumi"
+    ],
+    "meshTerms": [
+      "Child",
+      "Humans",
+      "COVID-19",
+      "Pandemics",
+      "Immunization",
+      "Vaccination",
+      "Neoplasms"
+    ],
+    "doi": "10.1200/GO.23.00477",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37339183",
+    "title": "cAMPing up cancer immunotherapy.",
+    "abstract": "Adrenergic receptor stimulation improves cancer immunotherapy in a range of immune-competent tumor models.",
+    "year": 2023,
+    "journal": "Sci Signal",
+    "authors": [
+      "Baek"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Camping",
+      "Models, Theoretical",
+      "Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.1126/scisignal.adj2198",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32192986",
+    "title": "Microbiome and cancer immunotherapy.",
+    "abstract": "Immunomodulation has become a promising and growing field of cancer research. Compelling results from a variety of studies provide strong evidence for the importance of commensal bacteria on oncologic outcomes and response to antitumor immunotherapies. The gut microbiome has emerged as a new prognostic biomarker and a potential therapeutic target to enhance the efficacy of immunotherapy.",
+    "year": 2020,
+    "journal": "Curr Opin Biotechnol",
+    "authors": [
+      "Chilakapati",
+      "Ricciuti",
+      "Zsiros"
+    ],
+    "meshTerms": [
+      "Gastrointestinal Microbiome",
+      "Humans",
+      "Immunity",
+      "Immunotherapy",
+      "Microbiota",
+      "Neoplasms"
+    ],
+    "doi": "10.1016/j.copbio.2020.02.007",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37127339",
+    "title": "Endocrinopathies from checkpoint inhibitors: Incidence, outcomes, and management.",
+    "abstract": "Immune checkpoint inhibitors are used more and more to treat several types of cancer, significantly extending cancer-free survival. However, concerns are growing about their toxic effects, which are many and varied. Endocrinopathies are some of the most frequently reported adverse effects, and thyroid dysfunction is the most common of these. Here, we review the incidence and severity of each immune checkpoint inhibitor-related endocrinopathy, possible factors related to toxicity risk, and principles of management.",
+    "year": 2023,
+    "journal": "Cleve Clin J Med",
+    "authors": [
+      "Kennedy",
+      "Awada",
+      "Vura",
+      "Ciltea",
+      "Morocco"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Incidence",
+      "Neoplasms",
+      "Thyroid Diseases",
+      "Drug-Related Side Effects and Adverse Reactions",
+      "Immunotherapy"
+    ],
+    "doi": "10.3949/ccjm.90a.22032",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35880937",
+    "title": "Neoantigen-Specific T Cells in Adoptive Cell Therapy.",
+    "abstract": "The holy grail of cancer therapeutics is the destruction of cancer cells while avoiding harm to normal cells. Cancer is unique from normal tissues because of the presence of somatic mutations that accumulate during tumorigenesis. Some nonsynonymous mutations can give rise to mutated peptide antigens (hereafter referred to as neoantigens) that can be specifically recognized by T cells. Thus, the immunological targeting of neoantigens represents a safe and promising strategy to treat patients with cancer. This article reviews the clinical application of adoptive cell therapy targeting neoantigens in patients with epithelial cancers.",
+    "year": 2022,
+    "journal": "Cancer J",
+    "authors": [
+      "Tran"
+    ],
+    "meshTerms": [
+      "Antigens, Neoplasm",
+      "Cell- and Tissue-Based Therapy",
+      "Humans",
+      "Immunotherapy",
+      "Immunotherapy, Adoptive",
+      "Neoplasms",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1097/PPO.0000000000000605",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38791152",
+    "title": "Special Issue \"Cancer Immunotherapy: Tumor Microenvironment, Biomarker Discovery and Immune Resistance\".",
+    "abstract": "Since the launch of this Special Issue entitled \"Cancer Immunotherapy: Tumor Microenvironment, Biomarker Discovery and Immune Resistance\", the field of cancer immunotherapy has continued to witness rapid growth in the development of novel agents, improvements in our understanding of mechanisms of response and resistance, and the maturation of emerging technologies such as artificial intelligence, machine learning, single-cell sequencing and spatial profiling [...].",
+    "year": 2024,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Chan"
+    ],
+    "meshTerms": [
+      "Tumor Microenvironment",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Biomarkers, Tumor",
+      "Drug Resistance, Neoplasm"
+    ],
+    "doi": "10.3390/ijms25105113",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32308237",
+    "title": "The Role of Immunotherapy in Urologic Cancers.",
+    "abstract": "In recent decades, there has been significant growth in the understanding of the immune system and its role in cancer. The recent introduction of checkpoint inhibitors has drastically changed the treatment landscape of cancer as a whole. In this review, we discuss the major clinical developments of immunotherapy in urologic specific cancers, as well as address future directions in this field.",
+    "year": 2020,
+    "journal": "Mo Med",
+    "authors": [
+      "May",
+      "Roustio",
+      "Hamilton"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Randomized Controlled Trials as Topic",
+      "Urologic Neoplasms",
+      "Urology"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34627015",
+    "title": "Exploiting ECM remodelling to promote immune-mediated tumour destruction.",
+    "abstract": "Cancer immunotherapy represents a significant breakthrough in cancer treatment mainly due to the ability to harness the activities of cancer-specific T cells. Despite this, most cancers remain resistant to T cell attack. Many reasons have been proposed to explain this, ranging from a lack of antigenicity through to the immunosuppressive effects of the tumour microenvironment. In this review, we examine the relationship between the immune system and a key component of the tumour microenvironment, namely the extracellular matrix (ECM). Specifically, we explore the reciprocal effects of immune cells and the tumour ECM and how the processes underpinning this relationship act to either promote or restrain tumour progression.",
+    "year": 2022,
+    "journal": "Curr Opin Immunol",
+    "authors": [
+      "Pires",
+      "Burnell",
+      "Gallimore"
+    ],
+    "meshTerms": [
+      "Extracellular Matrix",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "T-Lymphocytes",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1016/j.coi.2021.09.006",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34886895",
+    "title": "30 years of CIK cell therapy: recapitulating the key breakthroughs and future perspective.",
+    "abstract": "Emerging evidence from the numerous clinical trials involving cytokine-induced killer (CIK) cell therapy suggests that its optimization in combination with other contemporary cancer therapies in a complementary manner (rather than as competition) will be a key to combat cancer.",
+    "year": 2021,
+    "journal": "J Exp Clin Cancer Res",
+    "authors": [
+      "Sharma",
+      "Schmidt-Wolf"
+    ],
+    "meshTerms": [
+      "Cell- and Tissue-Based Therapy",
+      "Cytokine-Induced Killer Cells",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Time Factors"
+    ],
+    "doi": "10.1186/s13046-021-02184-2",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32496699",
+    "title": "[Evolution of systemic anti-cancer therapies].",
+    "abstract": "Before the advent of chemotherapy in the 1940s, cancer treatment was dominated by surgery and radiation therapy. The developments of targeted anti-cancer therapies in the 2000s followed by immunotherapy have largely changed the treatment landscape in particular in the metastatic setting. Here we provide a history of these advances. Avant l&#x2019;av&#xe8;nement de la chimioth&#xe9;rapie dans les ann&#xe9;es 1940, le traitement du cancer &#xe9;tait domin&#xe9; par la chirurgie et la radioth&#xe9;rapie. Il a fallu attendre les ann&#xe9;es 2000 pour voir appara&#xee;tre le d&#xe9;veloppement des th&#xe9;rapies anti-canc&#xe9;reuses cibl&#xe9;es, puis de l&#x2019;immunoth&#xe9;rapie. Ces traitements syst&#xe9;miques ont fortement modifi&#xe9; la prise en charge des patients en oncologie et, en particulier, au stade m&#xe9;tastatique. Nous dressons ici un historique de ces avanc&#xe9;es.",
+    "year": 2020,
+    "journal": "Rev Med Liege",
+    "authors": [
+      "Poncin",
+      "Jerusalem"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35904353",
+    "title": "Boosting Antitumor Immunity with an Expanded Neoepitope Landscape.",
+    "abstract": "Immune-checkpoint blockade therapy has been successfully applied to many cancers, particularly tumors that harbor a high mutational burden and consequently express a high abundance of neoantigens. However, novel approaches are needed to improve the efficacy of immunotherapy for treating tumors that lack a high load of classic genetically derived neoantigens. Recent discoveries of broad classes of nongenetically encoded and inducible neoepitopes open up new avenues for therapeutic development to enhance sensitivity to immunotherapies. In this review, we discuss recent work on neoantigen discovery, with an emphasis on novel classes of noncanonical neoepitopes.",
+    "year": 2022,
+    "journal": "Cancer Res",
+    "authors": [
+      "Nagel",
+      "Pataskar",
+      "Champagne",
+      "Agami"
+    ],
+    "meshTerms": [
+      "Antigens, Neoplasm",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Mutation",
+      "Neoplasms"
+    ],
+    "doi": "10.1158/0008-5472.CAN-22-1525",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36335756",
+    "title": "Advances in immunotherapy for MMR proficient colorectal cancer.",
+    "abstract": "Survival in mismatch-repair proficient (MMRp) metastatic colorectal cancer (mCRC) remains poor and chemotherapy is the mainstay of treatment. Immunotherapy has demonstrated durable responses and a favourable side-effect profile in various cancer types and multiple clinical trials have been conducted in MMRp mCRC. In this review we summarise emerging trial data which demonstrate promising immunotherapy combinations in MMRp mCRC. We outline barriers to success, evaluate emerging biomarkers and discuss potential strategies to increase the effectiveness of immunotherapy in MMRp mCRC.",
+    "year": 2022,
+    "journal": "Cancer Treat Rev",
+    "authors": [
+      "Lote",
+      "Starling",
+      "Pihlak",
+      "Gerlinger"
+    ],
+    "meshTerms": [
+      "Humans",
+      "DNA Mismatch Repair",
+      "Colorectal Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.1016/j.ctrv.2022.102480",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34889384",
+    "title": "Modified T cells as therapeutic agents.",
+    "abstract": "Immunotherapy is now a well-established modality in the treatment of cancer. Although several platforms to redirect the immune response exist, the use of genetically modified T cells has garnered particular attention in recent years. This is due, in large part, to their success in the treatment of B-cell malignancies. Adoptively transferred T cells have also demonstrated efficacy in the treatment of systemic viral infections that occur following hematopoietic cell transplantation prior to immune reconstitution. Here we discuss the techniques that enable redirection of T lymphocytes to treat cancer or infection and the current indications for these therapies.",
+    "year": 2021,
+    "journal": "Hematology Am Soc Hematol Educ Program",
+    "authors": [
+      "Singh"
+    ],
+    "meshTerms": [
+      "Clinical Trials as Topic",
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Male",
+      "Middle Aged",
+      "Neoplasms",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1182/hematology.2021000262",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36875549",
+    "title": "Ferroptosis: friend or foe in cancer immunotherapy?",
+    "abstract": "Ferroptosis has gained interest due to it immunogenicity and the higher sensitivity of cancer cells to it. However, it was recently shown that ferroptosis in tumor-associated neutrophils leads to immunosuppression and negatively impacts therapy. Here, we discuss the potential implications of the two sides (friend versus foe) of ferroptosis in cancer immunotherapy.",
+    "year": 2023,
+    "journal": "Oncoimmunology",
+    "authors": [
+      "Demuynck",
+      "Efimova",
+      "Catanzaro",
+      "Krysko"
+    ],
+    "meshTerms": [
+      "Ferroptosis",
+      "Immunotherapy",
+      "Immunosuppression Therapy",
+      "Neutrophils",
+      "Neoplasms"
+    ],
+    "doi": "10.1080/2162402X.2023.2182992",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36321578",
+    "title": "Vaccination against COVID-19 does not lead to exacerbation in patients with myasthenia gravis.",
+    "abstract": "See&#x2009;article&#x2009;on&#x2009;pages&#x2009;558&#x2010;561&#x2009;in&#x2009;volume&#x2009;66,&#x2009;Issue&#x2009;5,&#x2009;November&#x2009;issue.",
+    "year": 2023,
+    "journal": "Muscle Nerve",
+    "authors": [
+      "Breiner",
+      "Bourque"
+    ],
+    "meshTerms": [
+      "Humans",
+      "COVID-19",
+      "Myasthenia Gravis",
+      "Anti-Bacterial Agents",
+      "Vaccination"
+    ],
+    "doi": "10.1002/mus.27747",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39475524",
+    "title": "Sugar Highs: Recent Notable Breakthroughs in Glycobiology.",
+    "abstract": "Glycosylation is biochemically complex and functionally critical to a wide range of processes and disease states, making it a vibrant area of contemporary research. Here, we highlight a selection of notable recent advances in the glycobiology of SARS-CoV-2 infection and immunity, cancer biology and immunotherapy, and newly discovered glycosylated RNAs. Together, these studies illustrate the significance of glycosylation in normal biology and the great promise of manipulating glycosylation for therapeutic benefit in disease.",
+    "year": 2024,
+    "journal": "Biochemistry",
+    "authors": [
+      "Hu",
+      "Huynh",
+      "Boyce"
+    ],
+    "meshTerms": [
+      "Humans",
+      "COVID-19",
+      "Glycomics",
+      "Glycosylation",
+      "Immunotherapy",
+      "Neoplasms",
+      "SARS-CoV-2"
+    ],
+    "doi": "10.1021/acs.biochem.4c00418",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36692965",
+    "title": "Top advances of the year: Hepatobiliary cancers.",
+    "abstract": "This commentary reviews top advances in hepatobiliary cancer research in 2021-2022, focusing on leveraging immunotherapeutics in combination with other therapies earlier in the disease course and targeted to patient's individualized biomarkers that may predict response or resistance to checkpoint inhibitors.",
+    "year": 2023,
+    "journal": "Cancer",
+    "authors": [
+      "Coffman-D'Annibale",
+      "Greten"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Liver Neoplasms",
+      "Biliary Tract Neoplasms",
+      "Carcinoma, Hepatocellular",
+      "Immunotherapy"
+    ],
+    "doi": "10.1002/cncr.34652",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37832553",
+    "title": "Co-op CARs for targeting acute myeloid leukemia.",
+    "abstract": "Chimeric antigen receptor (CAR) T&#xa0;cell therapies are limited by antigen escape and on-target/off-tumor toxicity. In addressing these challenges, Haubner et&#xa0;al. develop an \"IF-BETTER\" strategy. Their combinatorial chimeric co-stimulatory receptor with an attenuated CAR enhances acute myeloid leukemia (AML) killing while protecting healthy progenitors, highlighting the potential to leverage cooperative CAR designs.",
+    "year": 2023,
+    "journal": "Cancer Cell",
+    "authors": [
+      "Kondo",
+      "Taylor"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Leukemia, Myeloid, Acute",
+      "Immunotherapy, Adoptive"
+    ],
+    "doi": "10.1016/j.ccell.2023.09.015",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39172769",
+    "title": "Unlocking Japan's cervical cancer prevention deadlock.",
+    "abstract": "Cervical cancer prevention in Japan, which had nearly halted due to misinformation, is now recovering through HPV vaccination and screening efforts. While significant progress has been made, much work remains, yet the recent improvements are highly encouraging.",
+    "year": 2024,
+    "journal": "Cancer Sci",
+    "authors": [
+      "Tjalma"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Uterine Cervical Neoplasms",
+      "Japan",
+      "Female",
+      "Papillomavirus Vaccines",
+      "Papillomavirus Infections",
+      "Early Detection of Cancer",
+      "Vaccination"
+    ],
+    "doi": "10.1111/cas.16311",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34796857",
+    "title": "[Intrathecal or epidural analgesiafor patients with cancer].",
+    "abstract": "Pain is one of the most distressing symptoms for patients with advanced cancer. Most patients are treated successfully with conventional pain management. However, some patients will suffer from refractory pain, and for those neuraxial analgesia should be considered as an option. This review summarises the recent evidence for the procedure, with regard to indications, which drugs to use, and how to manage the risks and side effects. Benefits and disadvantages of intrathecal or epidural analgesia are discussed.",
+    "year": 2021,
+    "journal": "Ugeskr Laeger",
+    "authors": [
+      "Rasmussen",
+      "Jarlb&#xe6;k"
+    ],
+    "meshTerms": [
+      "Analgesia, Epidural",
+      "Analgesics, Opioid",
+      "Humans",
+      "Immunotherapy",
+      "Injections, Spinal",
+      "Neoplasms",
+      "Pain"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38323766",
+    "title": "[Renal carcinoma: what therapeutic options in 2024?].",
+    "abstract": "The most important modifiable risk factors of renal cell carcinoma are smoking, obesity and hypertension. A biopsy of the renal tumour is not always necessary. It is important in situations where it can change the therapeutic attitude and should be discussed in particular for tumors &lt; 4 cm in size and in metastatic stage. Treatment of localized and locoregional disease consists mainly of surgical removal of the tumor. Local ablative therapy (radiofrequency, thermoablation) or active surveillance are options for small tumors &lt; 4 cm and frail patients with high surgical risk. Systemic treatment of metastatic disease consists of antiangiogenic tyrosine kinase inhibitors and immunotherapy with checkpoint inhibitors. Les facteurs de risque modifiables du carcinome &#xe0; cellules r&#xe9;nales les plus importants sont le tabagisme, l&#x2019;ob&#xe9;sit&#xe9; et l&#x2019;hypertension. Une biopsie de la n&#xe9;oplasie r&#xe9;nale n&#x2019;est pas toujours n&#xe9;cessaire. Elle est importante dans les situations o&#xf9; elle peut conduire &#xe0; un changement d&#x2019;attitude th&#xe9;rapeutique et devrait &#xea;tre discut&#xe9;e notamment pour les n&#xe9;oplasies dont la taille est &lt; 4 cm et lors de situation m&#xe9;tastatique. Le traitement de la maladie localis&#xe9;e consiste surtout en une ex&#xe9;r&#xe8;se chirurgicale. Un traitement ablatif local (radiofr&#xe9;quence, thermoablation) ou une surveillance active sont des options pour les petites n&#xe9;oplasies &lt; 4 cm et pour les patients ayant un risque chirurgical &#xe9;lev&#xe9;. Le traitement syst&#xe9;mique de la maladie m&#xe9;tastatique comprend les immunoth&#xe9;rapies et les inhibiteurs de tyrosine kinases antiangiog&#xe9;niques.",
+    "year": 2024,
+    "journal": "Rev Med Suisse",
+    "authors": [
+      "Klecka",
+      "Rodrigues",
+      "Berthod",
+      "Gobin"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Carcinoma, Renal Cell",
+      "Kidney Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.53738/REVMED.2024.20.860.305",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36964838",
+    "title": "Guest Editorial: what can be done to improve cancer immunotherapies?",
+    "abstract": "Cancer immunotherapies including immune checkpoint inhibitor and cell-based regimens such as chimeric antigen receptor T cell therapy have progressed markedly in the last decade. However, the efficacy of those cancer immunotherapies is still limited in some patient populations due to the many mechanisms of antitumor immunomodulation, including immune checkpoint molecules expressed by both tumor cells and the tumor microenvironment, immunosuppressive cells, and tumor cell-derived factors such as extracellular vesicles. In this PIH review series, we focus on new knowledge and strategies to improve immunotherapies for cancer patients.",
+    "year": 2023,
+    "journal": "Int J Hematol",
+    "authors": [
+      "Tamura"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Immunomodulation",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1007/s12185-023-03578-y",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37293784",
+    "title": "Immunotherapy in small bowel adenocarcinoma: a potential role?",
+    "abstract": "Small bowel adenocarcinoma (SBA) is a rare tumor with an unfavorable prognosis, and due to its rarity, few studies on its treatment are available. Chemotherapy remains the standard of treatment in advanced disease. Recently immunotherapy has demonstrated to be a valid therapeutic option for many solid tumors. We reviewed the data published in literature to understand the impact of immunotherapy in this cancer.",
+    "year": 2024,
+    "journal": "Immunol Med",
+    "authors": [
+      "Vitiello",
+      "Cereda",
+      "Foti",
+      "Liscia",
+      "Mazza",
+      "Ronzoni"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Intestine, Small",
+      "Jejunal Neoplasms",
+      "Ileal Neoplasms",
+      "Duodenal Neoplasms",
+      "Adenocarcinoma",
+      "Immunotherapy"
+    ],
+    "doi": "10.1080/25785826.2023.2220938",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36410984",
+    "title": "Targeted Therapy and Immunotherapy in Melanoma.",
+    "abstract": "While metastatic melanoma still carries significant mortality rates, the introduction of targeted therapy with BRAF/MEK inhibition and immunotherapy with PD-1, PD-L1, and CTLA-4 inhibitors has led to significant strides in outcomes and prognosis.",
+    "year": 2023,
+    "journal": "Dermatol Clin",
+    "authors": [
+      "Lazaroff",
+      "Bolotin"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Melanoma",
+      "Molecular Targeted Therapy",
+      "Prognosis"
+    ],
+    "doi": "10.1016/j.det.2022.07.007",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38906099",
+    "title": "Gut microbiome ecological topology as next-generation biomarkers for cancer immunotherapy.",
+    "abstract": "Numerous studies have evaluated the gut microbiome as a biomarker for predicting cancer immunotherapy, but the heterogeneity among different studies has hindered its applications. In this issue of Cell, Derosa et&#xa0;al. report a biomarker based on the ecological topology of the gut microbiota that can predict immunotherapy efficacy effectively.",
+    "year": 2024,
+    "journal": "Cell",
+    "authors": [
+      "Ning",
+      "Hong"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Biomarkers",
+      "Biomarkers, Tumor",
+      "Gastrointestinal Microbiome",
+      "Immunotherapy",
+      "Neoplasms",
+      "Periodicals as Topic"
+    ],
+    "doi": "10.1016/j.cell.2024.04.044",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39164434",
+    "title": "Interleukin 4 and cancer resistance in glioblastoma multiforme.",
+    "abstract": "In this review, the author highlights the role of IL4 in mitigating all the \"hallmarks\" of cancer growth and resistance to current immunotherapy, providing a framework for its role in GBM as well as guideline for future treatment regimens. This review is organized around six strategies by which IL4 contributes to the immune resistance seen in GBM: (i) apoptosis evasion, (ii) self-sufficiency in growth signals, (iii) insensitivity to anti-growth signals, (iv) invasion and metastasis, (v) limitless replicative potential, (vi) sustained angiogenesis.",
+    "year": 2024,
+    "journal": "Neurosurg Rev",
+    "authors": [
+      "Detchou",
+      "Barrie"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Glioblastoma",
+      "Brain Neoplasms",
+      "Interleukin-4",
+      "Immunotherapy",
+      "Drug Resistance, Neoplasm",
+      "Neovascularization, Pathologic",
+      "Apoptosis"
+    ],
+    "doi": "10.1007/s10143-024-02695-4",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37038035",
+    "title": "Mast Cells and Resistance to Immunotherapy in Cancer.",
+    "abstract": "Mast cells are involved in tumor growth and their mediators exert both pro- and anti-tumorigenic roles in different human cancers. The identification of defined immunosuppressive pathways that are present in the tumor microenvironment has pointed therapeutic strategies that may promote inflammation and/or innate immune activation in this context. Mast cells can contribute to the immune suppressive tumor microenvironment and may also enhance anti-tumor responses. This review article is focused on the analysis of the mechanisms of the role of mast cells in resistance to immunotherapy in cancer.",
+    "year": 2023,
+    "journal": "Arch Immunol Ther Exp (Warsz)",
+    "authors": [
+      "Ribatti"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Mast Cells",
+      "Neoplasms",
+      "Immunotherapy",
+      "Inflammation",
+      "Carcinogenesis",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1007/s00005-023-00676-x",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "31968238",
+    "title": "A LIGHTning Strike to the Metastatic Niche.",
+    "abstract": "Tumor-induced vascular alterations in distant organs have been linked to the spreading of cancer. In this issue of Cell Reports, He et&#xa0;al. (2019) show that targeting the cytokine LIGHT to the pulmonary vasculature prevents the establishment of lung metastasis in mice.",
+    "year": 2020,
+    "journal": "Cell Rep",
+    "authors": [
+      "Martinez-Usatorre",
+      "De Palma"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Immunotherapy",
+      "Lightning Injuries",
+      "Lung",
+      "Lung Neoplasms",
+      "Male",
+      "Mice"
+    ],
+    "doi": "10.1016/j.celrep.2020.01.027",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37070499",
+    "title": "New therapeutic developments for basal cell carcinoma.",
+    "abstract": "In 2013, systemic therapy was introduced into the treatment of locally advanced (laBCC) and metastatic basal cell carcinoma (mBCC). Meanwhile, immunotherapy has been approved in this indication as well. Additional immunotherapies and other classes of drugs including combination regimens are currently being investigated in clinical trials. These agents might considerably expand the therapeutic armamentarium for laBCC and mBCC in the future.",
+    "year": 2023,
+    "journal": "J Dtsch Dermatol Ges",
+    "authors": [
+      "Kunstfeld",
+      "Nguyen"
+    ],
+    "meshTerms": [
+      "Basal Cell Carcinoma",
+      "Skin Neoplasms",
+      "Immunotherapy",
+      "Clinical Trials as Topic",
+      "Antineoplastic Agents",
+      "Humans"
+    ],
+    "doi": "10.1111/ddg.15020",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38401915",
+    "title": "Precision Oncology in Melanoma and Skin Cancer Surgery.",
+    "abstract": "There has been perhaps no greater advance in the prognosis of solid tumors in the last decade than for patients with metastatic melanoma. This is due to significant improvements in treatment based on two key components of melanoma tumor biology (1) the identification of driver mutations with therapeutic potential and (2) the mechanistic understanding of a tumor-specific immune response. With breakthrough findings in such a relatively short period of time, the treatment of patients with metastatic melanoma has become intensely personalized.",
+    "year": 2024,
+    "journal": "Surg Oncol Clin N Am",
+    "authors": [
+      "Levi",
+      "Bank",
+      "Mullinax",
+      "Boland"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "Immunotherapy",
+      "Precision Medicine",
+      "Skin Neoplasms",
+      "Prognosis"
+    ],
+    "doi": "10.1016/j.soc.2023.12.017",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38129370",
+    "title": "Gut microbiota in cancer: insights on microbial metabolites and therapeutic strategies.",
+    "abstract": "In recent years, the role of gut microbiota in cancer treatment has attracted substantial attention. It is now well established that gut microbiota and its metabolites significantly contribute to the incidence, treatment, and prognosis of various cancers. This review provides a comprehensive review on the pivotal role of gut microbiota and their metabolites in cancer initiation and progression. Furthermore, it evaluates the impact of gut microbiota on the efficacy and associated side effects of anticancer therapies, including radiotherapy, chemotherapy, and immunotherapy, thus emphasizing the clinical importance of gut microbiota reconstitution in cancer treatment.",
+    "year": 2023,
+    "journal": "Med Oncol",
+    "authors": [
+      "Chen",
+      "Wang",
+      "Ye",
+      "Ren"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Gastrointestinal Microbiome",
+      "Immunotherapy",
+      "Neoplasms",
+      "Radiation Oncology"
+    ],
+    "doi": "10.1007/s12032-023-02249-6",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33097479",
+    "title": "CAR T-cell Characteristics Determine Efficacy.",
+    "abstract": "An excess of exhausted T cells may explain why some patients with large B-cell lymphoma do not benefit from chimeric antigen receptor (CAR) T cells, a recent study concludes. The research also shows that patients with monocyte-like cells in their infusions are more likely to develop severe neurologic side effects. The study suggests measures to increase the effectiveness and safety of CAR T-cell products.",
+    "year": 2020,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Antigens, CD19",
+      "Humans",
+      "Immunotherapy, Adoptive",
+      "Lymphoma, Large B-Cell, Diffuse",
+      "Receptors, Chimeric Antigen",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1158/2159-8290.CD-NB2020-096",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34993935",
+    "title": "Mechanisms of Antitumor Immunity and Immunosurveillance.",
+    "abstract": "The immune system has a well-defined role in all stages of carcinogenesis. The current chapter presents a discussion of various constituents of immunity involved in tumorigenesis along with their mechanisms, forming the basis for immunoprevention and immunotherapy.",
+    "year": 2022,
+    "journal": "Methods Mol Biol",
+    "authors": [
+      "Mohindroo",
+      "Unver"
+    ],
+    "meshTerms": [
+      "Cancer Vaccines",
+      "Humans",
+      "Immunity, Innate",
+      "Immunotherapy",
+      "Monitoring, Immunologic",
+      "Neoplasms"
+    ],
+    "doi": "10.1007/978-1-0716-2014-4_1",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32507818",
+    "title": "[Multiple myeloma: a focus on drugs under development].",
+    "abstract": "The introduction of proteasome inhibitors and immunomodulatory and antibody drugs has dramatically improved the prognosis of multiple myeloma (MM) in the 21st century. Despite the development of such highly effective MM therapeutics, however, patients may develop drug resistance and become refractory to standard therapies, and thus cannot be cured. New molecular targeted (venetoclax, selinexor), immunomodulatory (iberdomide), and antibody drugs (isatuximab, belantamab mafodotin), as well as bispecific T-cell engagers (BiTE) and chimeric antigen receptor T-cell (CAR T-cell) therapy, have been developed in the past 1-2 years, and promising results have been reported. In this article, we mainly review these drugs currently under development.",
+    "year": 2020,
+    "journal": "Rinsho Ketsueki",
+    "authors": [
+      "Sunami"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Multiple Myeloma",
+      "Proteasome Inhibitors",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.11406/rinketsu.61.520",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38814635",
+    "title": "Immunotherapy for a Choroidal Pigmented Lesion.",
+    "abstract": "A 51-year-old male with a a history of BRAF V600 E mutation-positive, superficial spreading-type cutaneous melanoma on the chest with metastasis to a sentinel lymph node had a 4-week history of redness and swelling of the right temporal bulbar conjunctiva and was referred for evaluation of a choroidal lesion in the right eye. What would you do next?",
+    "year": 2024,
+    "journal": "JAMA Ophthalmol",
+    "authors": [
+      "Orge",
+      "Sezenoz",
+      "Demirci"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Choroid Neoplasms",
+      "Fluorescein Angiography",
+      "Immunotherapy",
+      "Melanoma",
+      "Tomography, Optical Coherence"
+    ],
+    "doi": "10.1001/jamaophthalmol.2024.1518",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33362182",
+    "title": "[Immunotherapy for BRAF mutant metastatic melanoma.].",
+    "abstract": "The treatment of cutaneous melanoma harboring BRAF mutation has been greatly enriched. BRAF/MEK inhibitors can improve the outcome of patients with this disease. On the other hand, immunotherapy can also be effective. A focus on the role of immune checkpoint inhibitors in advanced melanoma with BRAF mutation has been performed.",
+    "year": 2020,
+    "journal": "Recenti Prog Med",
+    "authors": [
+      "Rossi"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Melanoma",
+      "Mutation",
+      "Protein Kinase Inhibitors",
+      "Proto-Oncogene Proteins B-raf",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1701/3509.34976",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37017347",
+    "title": "[Hymenoptera venom allergy: what's new in 2023].",
+    "abstract": "Hymenoptera venom allergy is a central thematic in allergology. The recent limitation in the obtention of certain venom products has forced Swiss centers to adapt their diagnostic and therapeutical approaches. In this review, we will discuss diagnostics tools using recombinants serologies, recent recommendations for the screening of indolent systemic mastocytosis and the different immunotherapy protocols available for venom desensitization using aqueous and aluminum hydroxide-adsorbed purified venoms. L&#x2019;hypersensibilit&#xe9; aux venins d&#x2019;hym&#xe9;nopt&#xe8;res est une th&#xe9;matique importante en allergologie. La disponibilit&#xe9; limit&#xe9;e des produits de d&#xe9;sensibilisation a forc&#xe9; les centres universitaires suisses &#xe0; adapter leurs pratiques m&#xe9;dicales diagnostique et th&#xe9;rapeutique. Dans cet article, nous discutons des diff&#xe9;rentes s&#xe9;rologies recombinantes disponibles, comment aborder le d&#xe9;pistage de la mastocytose syst&#xe9;mique indolente et, finalement, les diff&#xe9;rents sch&#xe9;mas de d&#xe9;sensibilisation &#xe0; base d&#x2019;une formulation aqueuse ou d&#xe9;p&#xf4;t adsorb&#xe9; sur de l&#x2019;hydroxyde d&#x2019;aluminium.",
+    "year": 2023,
+    "journal": "Rev Med Suisse",
+    "authors": [
+      "Belkoniene",
+      "Ringwald",
+      "Leimgruber",
+      "Muller"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Humans",
+      "Arthropod Venoms",
+      "Anaphylaxis",
+      "Hymenoptera",
+      "Venom Hypersensitivity",
+      "Mastocytosis",
+      "Hypersensitivity"
+    ],
+    "doi": "10.53738/REVMED.2023.19.821.663",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38951075",
+    "title": "[Research progress of CAR-macrophages in malignant hematological diseases].",
+    "abstract": "This article reviews the development history of chimeric antigen receptor macrophage (CAR-M) therapy, discusses its application in malignant hematologic diseases, introduces related clinical trials, analyzes the advantages and challenges faced by CAR-M therapy in clinical application, and looks forward to its future use in the treatment of malignant hematologic diseases. &#x672c;&#x6587;&#x56de;&#x987e;&#x4e86;&#x5d4c;&#x5408;&#x6297;&#x539f;&#x53d7;&#x4f53;&#x5de8;&#x566c;&#x7ec6;&#x80de;&#xff08;chimeric antigen receptor macrophage, CAR-M&#xff09;&#x7597;&#x6cd5;&#x7684;&#x53d1;&#x5c55;&#x5386;&#x7a0b;&#xff0c;&#x63a2;&#x8ba8;&#x4e86;&#x5176;&#x5728;&#x6076;&#x6027;&#x8840;&#x6db2;&#x7cfb;&#x7edf;&#x75be;&#x75c5;&#x4e2d;&#x7684;&#x5e94;&#x7528;&#x8fdb;&#x5c55;&#xff0c;&#x4ecb;&#x7ecd;&#x4e86;CAR-M&#x76f8;&#x5173;&#x7684;&#x4e34;&#x5e8a;&#x8bd5;&#x9a8c;&#xff0c;&#x5206;&#x6790;&#x4e86;CAR-M&#x7597;&#x6cd5;&#x5728;&#x4e34;&#x5e8a;&#x5e94;&#x7528;&#x4e2d;&#x9762;&#x4e34;&#x7684;&#x4f18;&#x52bf;&#x4e0e;&#x6311;&#x6218;&#xff0c;&#x5e76;&#x5bf9;&#x5176;&#x5728;&#x672a;&#x6765;&#x6cbb;&#x7597;&#x6076;&#x6027;&#x8840;&#x6db2;&#x75c5;&#x7684;&#x5e94;&#x7528;&#x524d;&#x666f;&#x8fdb;&#x884c;&#x4e86;&#x5c55;&#x671b;&#x3002;.",
+    "year": 2024,
+    "journal": "Zhonghua Xue Ye Xue Za Zhi",
+    "authors": [
+      "Zheng",
+      "Xiao"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Hematologic Neoplasms",
+      "Macrophages",
+      "Receptors, Chimeric Antigen",
+      "Immunotherapy, Adoptive",
+      "Hematologic Diseases"
+    ],
+    "doi": "10.3760/cma.j.cn121090-20231103-00248",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38942640",
+    "title": "Watch your clock: it matters for immunotherapy.",
+    "abstract": "Does time of day matter for cancer immunotherapy? Whereas the concept of optimizing the time of treatment is well documented for chemotherapy, whether it applies to immunotherapy, a revolutionizing treatment exploiting the power of immune cells to control tumors, has recently been addressed in a study published in Cell.",
+    "year": 2024,
+    "journal": "Trends Cancer",
+    "authors": [
+      "Cermakian",
+      "Labrecque"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Animals"
+    ],
+    "doi": "10.1016/j.trecan.2024.06.004",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33629332",
+    "title": "Superantigens, superantigen-like proteins and superantigen derivatives for cancer treatment.",
+    "abstract": "Bacterial superantigens (SAgs) are proteins produced by few types of bacteria that have been linked to several human diseases. Due to their potent in vitro and in vivo tumoricidal effects, they are extensively investigated for oncological applications either alone or in combination with classical anticancer drugs. However, the intrinsic toxicity of natural SAgs stimulated the development of more effective and less toxic SAg-based immunotherapy. This review summarizes our current knowledge on SAg-based immunotherapy including SAg-like proteins and SAg derivatives, as well as their potential alone or with other therapeutic modalities including chemotherapy and radiotherapy.",
+    "year": 2021,
+    "journal": "Eur Rev Med Pharmacol Sci",
+    "authors": [
+      "Chen"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Antigens, Bacterial",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Superantigens"
+    ],
+    "doi": "10.26355/eurrev_202102_24873",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34911740",
+    "title": "Pulling the Strings of the Tumor Microenvironment.",
+    "abstract": "Macrophages are in the spotlight of cancer immunotherapy research because they exert a wide spectrum of protumorigenic functions. In this issue, Pfirschke and colleagues report that macrophage targeting pulls the strings of the tumor microenvironment, ultimately leading to a coordinated antitumorigenic immune reaction in a lung carcinoma mouse model. See related article by Pfirschke et al., p. 40. (4).",
+    "year": 2022,
+    "journal": "Cancer Immunol Res",
+    "authors": [
+      "Burrello",
+      "de Visser"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Immunotherapy",
+      "Lung Neoplasms",
+      "Macrophages",
+      "Mice",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1158/2326-6066.CIR-21-0977",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34098738",
+    "title": "Cancer vaccinations: a personalized approach.",
+    "abstract": "We take a look at how advancements in mRNA technology, immunotherapy and stem cell technology have enabled the development of cancer vaccinations.",
+    "year": 2021,
+    "journal": "Biotechniques",
+    "authors": [
+      "Torrington"
+    ],
+    "meshTerms": [
+      "Cancer Vaccines",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "Precision Medicine",
+      "Stem Cells",
+      "Vaccination"
+    ],
+    "doi": "10.2144/btn-2021-0049",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33724866",
+    "title": "Vaccines and immune checkpoint inhibitors: a promising combination strategy in gastrointestinal cancers.",
+    "abstract": "Tweetable abstract US&#xa0;FDA-approved immune checkpoint inhibitors have limited efficacy for gastrointestinal cancers such as #colorectalcancer and #pancreaticcancer. Could combinations with experimental cancer 'vaccines'&#xa0;be the key?",
+    "year": 2021,
+    "journal": "Immunotherapy",
+    "authors": [
+      "Bashir",
+      "Flickinger",
+      "Snook"
+    ],
+    "meshTerms": [
+      "Cancer Vaccines",
+      "Gastrointestinal Neoplasms",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy"
+    ],
+    "doi": "10.2217/imt-2021-0012",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32086314",
+    "title": "Cancer Immunotherapy: Make Way for CAR NK.",
+    "abstract": "Having shown preclinical promise, the first clinical data are now in on natural killer cells equipped with a chimeric antigen receptor targeting CD19. Albeit in a small number of patients so far, the experimental immunotherapy has elicited a high response rate with little to no toxicity.",
+    "year": 2020,
+    "journal": "Cancer Discov",
+    "authors": [],
+    "meshTerms": [
+      "Animals",
+      "Antigens, CD19",
+      "Humans",
+      "Immunotherapy",
+      "Killer Cells, Natural",
+      "Neoplasms",
+      "Receptors, Chimeric Antigen"
+    ],
+    "doi": "10.1158/2159-8290.CD-ND2020-004",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34697663",
+    "title": "Malignancy: An Adverse Effect of Immunosuppression.",
+    "abstract": "Benefits of solid organ transplantation in end stage organ diseases are indisputable. Malignancy is a feared complication of solid organ transplantation and is a leading cause of mortality in patients with organ transplantation. Iatrogenic immunosuppression to prevent graft rejection plays a crucial role in the cancer development in solid organ transplant recipients. Chronic exposure to immunosuppression increases the malignancy burden through deregulation of host immune defense mechanisms and unchecked proliferation of oncogenic viruses and malignancies associated with these viruses. Vigorous screening of candidates undergoing transplant evaluation for malignancies, careful assessment of donors, and vigilant monitoring of transplant recipients are necessary to prevent, detect, and manage this life-threatening complication.",
+    "year": 2022,
+    "journal": "Handb Exp Pharmacol",
+    "authors": [
+      "Munagala",
+      "Phancao"
+    ],
+    "meshTerms": [
+      "Drug-Related Side Effects and Adverse Reactions",
+      "Humans",
+      "Iatrogenic Disease",
+      "Immune Tolerance",
+      "Immunosuppression Therapy",
+      "Neoplasms",
+      "Organ Transplantation"
+    ],
+    "doi": "10.1007/164_2021_554",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32396857",
+    "title": "Screening for the Next-Generation T Cell Therapies.",
+    "abstract": "In a recently published Cell paper, Roth et&#xa0;al. report a CRISPR-based platform for developing T&#xa0;cell therapies&#xa0;that strategically combine a tumor-specific TCR with novel protein factors that potentiate antitumor function.",
+    "year": 2020,
+    "journal": "Cancer Cell",
+    "authors": [
+      "Guo",
+      "Xu"
+    ],
+    "meshTerms": [
+      "Clustered Regularly Interspaced Short Palindromic Repeats",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.1016/j.ccell.2020.04.009",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "38963837",
+    "title": "Lymphocytes as a living drug for cancer.",
+    "abstract": "Using a patient's lymphocytes is approved to treat melanoma and has wider applications.",
+    "year": 2024,
+    "journal": "Science",
+    "authors": [
+      "Rosenberg"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Melanoma",
+      "Adoptive Transfer",
+      "Lymphocytes, Tumor-Infiltrating"
+    ],
+    "doi": "10.1126/science.adp1130",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37379546",
+    "title": "[Encephalitis associated to immune checkpoint inhibitors].",
+    "abstract": "Immune checkpoint inhibitors have been shown to improve the prognosis of multiple oncological diseases. Recently, adverse events related to immunotherapy have been reported. Neurologic toxicity is infrequent. We present the case of a patient with encephalitis associated to immune checkpoint inhibitors. Los inhibidores del punto de control inmunitario han demostrado mejorar el pron&#xf3;stico de m&#xfa;ltiples enfermedades oncol&#xf3;gicas. Recientemente se han reportado eventos adversos relacionados a la inmunoterapia. La toxicidad neurol&#xf3;gica es poco frecuente. Se presenta el caso de un paciente con encefalitis relacionada con inhibidores del punto de control inmunitario.",
+    "year": 2023,
+    "journal": "Medicina (B Aires)",
+    "authors": [
+      "Jabif",
+      "Burbano Donoso",
+      "M&#xe1;rquez",
+      "Silva",
+      "Sassano"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Encephalitis",
+      "Immunotherapy",
+      "Prognosis",
+      "Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33283747",
+    "title": "[Reaserch Advances in Immunotherapy for Acute Myeloid Leukemia--Review].",
+    "abstract": "&#x9898;&#x76ee;: &#x6025;&#x6027;&#x9ad3;&#x7cfb;&#x767d;&#x8840;&#x75c5;&#x514d;&#x75ab;&#x6cbb;&#x7597;&#x836f;&#x7269;&#x7684;&#x7814;&#x7a76;&#x8fdb;&#x5c55;. &#x6458;&#x8981;: &#x6025;&#x6027;&#x9ad3;&#x7cfb;&#x767d;&#x8840;&#x75c5; (AML&#xff09;&#x662f;&#x4e00;&#x79cd;&#x9ad3;&#x7cfb;&#x7ec6;&#x80de;&#x5206;&#x5316;&#x5f02;&#x5e38;&#x7684;&#x6076;&#x6027;&#x80bf;&#x7624;&#x3002;&#x968f;&#x7740;&#x80bf;&#x7624;&#x514d;&#x75ab;&#x7814;&#x7a76;&#x7684;&#x4e0d;&#x65ad;&#x6df1;&#x5165;, &#x514d;&#x75ab;&#x6cbb;&#x7597;&#x5728;AML&#x60a3;&#x8005;&#x4e2d;&#x7684;&#x4f5c;&#x7528;&#x65e5;&#x76ca;&#x53d7;&#x5230;&#x91cd;&#x89c6;, &#x514d;&#x75ab;&#x6cbb;&#x7597;&#x53ef;&#x80fd;&#x6210;&#x4e3a;AML&#x7684;&#x6709;&#x6548;&#x6cbb;&#x7597;&#x65b9;&#x6848;, &#x4e3a;&#x8be5;&#x75c5;&#x7684;&#x9884;&#x540e;&#x4e0e;&#x751f;&#x5b58;&#x63d0;&#x4f9b;&#x65b0;&#x7684;&#x6b66;&#x5668;&#x3002;&#x672c;&#x6587;&#x603b;&#x7ed3;&#x76ee;&#x524d;AML&#x514d;&#x75ab;&#x6cbb;&#x7597;&#x7684;&#x4e3b;&#x8981;&#x65b9;&#x6cd5;&#x5982;&#x6297;&#x4f53;&#x4f9d;&#x8d56;&#x836f;&#x7269;&#x3001;&#x5d4c;&#x5408;&#x578b;&#x6297;&#x539f;&#x53d7;&#x4f53;T&#x7ec6;&#x80de;&#x7597;&#x6cd5;&#x3001;&#x514d;&#x75ab;&#x68c0;&#x6d4b;&#x70b9;&#x6291;&#x5236;&#x5242;&#x7b49;, &#x5bf9;&#x514d;&#x75ab;&#x6cbb;&#x7597;&#x836f;&#x7269;&#x53ca;&#x4e34;&#x5e8a;&#x8bd5;&#x9a8c;&#x6700;&#x65b0;&#x7814;&#x7a76;&#x8fdb;&#x5c55;&#x4f5c;&#x4e00;&#x7efc;&#x8ff0;.",
+    "year": 2020,
+    "journal": "Zhongguo Shi Yan Xue Ye Xue Za Zhi",
+    "authors": [
+      "Chen",
+      "Li",
+      "Tian"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Immunotherapy, Adoptive",
+      "Leukemia, Myeloid, Acute",
+      "T-Lymphocytes"
+    ],
+    "doi": "10.19746/j.cnki.issn.1009-2137.2020.06.048",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32697286",
+    "title": "cDC1 dysregulation in cancer: An opportunity for intervention.",
+    "abstract": "Conventional dendritic cells driven by the transcription factor Batf3 (cDC1 cells) are critical for the activation and maintenance of tumor-specific CD8+ T cells. In this issue of JEM, Lin et al. (https://doi.org/10.1084/jem.20190673) demonstrate systemic dysfunction of cDC1 cells in pancreatic cancer, which offers potential treatment strategies to expand the benefit of checkpoint blockade immunotherapy.",
+    "year": 2020,
+    "journal": "J Exp Med",
+    "authors": [
+      "Gajewski",
+      "Cron"
+    ],
+    "meshTerms": [
+      "CD8-Positive T-Lymphocytes",
+      "Carcinogenesis",
+      "Dendritic Cells",
+      "Humans",
+      "Immunotherapy",
+      "Pancreatic Neoplasms"
+    ],
+    "doi": "10.1084/jem.20200816",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36232663",
+    "title": "Challenges and Future Trends of Hepatocellular Carcinoma Immunotherapy.",
+    "abstract": "Hepatocellular carcinoma (HCC) is one of the most common cancers worldwide [...].",
+    "year": 2022,
+    "journal": "Int J Mol Sci",
+    "authors": [
+      "Rizzo",
+      "Ricci"
+    ],
+    "meshTerms": [
+      "Carcinoma, Hepatocellular",
+      "Humans",
+      "Immunotherapy",
+      "Liver Neoplasms"
+    ],
+    "doi": "10.3390/ijms231911363",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36055229",
+    "title": "Defying all odds in MMR-deficient rectal cancers.",
+    "abstract": "Neoadjuvant treatment with immunotherapy using dostarlimab leads to impressive clinical responses and omission of surgery in patients with mismatch repair (MMR)-deficient rectal cancers, according to a study published in the New England Journal of Medicine.",
+    "year": 2022,
+    "journal": "Cancer Cell",
+    "authors": [
+      "Chalabi"
+    ],
+    "meshTerms": [
+      "Antibodies, Monoclonal, Humanized",
+      "DNA Mismatch Repair",
+      "Humans",
+      "Immunotherapy",
+      "Rectal Neoplasms"
+    ],
+    "doi": "10.1016/j.ccell.2022.08.009",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39541456",
+    "title": "To target, to escape, perchance to cure.",
+    "abstract": "Borrowing a page from cancer's playbook, scientists learn to evade their own therapies.",
+    "year": 2024,
+    "journal": "Science",
+    "authors": [
+      "Casirati"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Humans",
+      "Mice",
+      "Immunotherapy, Adoptive",
+      "Leukemia, Myeloid, Acute",
+      "Tumor Escape"
+    ],
+    "doi": "10.1126/science.adt9029",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "39485251",
+    "title": "Beneath the Surface: Neoantigens beyond Chromosomal DNA Mutations.",
+    "abstract": "The conventional wisdom is that the overwhelming majority of neoantigens arise from chromosomal DNA mutations; however, recent studies show that posttranscriptional and posttranslational events can also generate neoantigens. This commentary provides an overview of known and potential sources of nonchromosomal neoantigens, emerging technologies, and clinical trials that may move this field forward to redefine immunologically \"hot/cold\" tumors and develop next-generation immunotherapeutic approaches.",
+    "year": 2024,
+    "journal": "Cancer Discov",
+    "authors": [
+      "Su"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Mutation",
+      "Neoplasms",
+      "Antigens, Neoplasm",
+      "Immunotherapy"
+    ],
+    "doi": "10.1158/2159-8290.CD-24-0830",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37228183",
+    "title": "A multi-omics perspective of CAR T cell therapy.",
+    "abstract": "As omics technologies, including genomics, epigenomics, transcriptomics, T cell receptor-repertorie profiling, proteomics, metabolomics and microbiomics, have provided valuable insights into CAR T cell therapy, in our recent review, we discuss these multidimensional profiling technologies in CAR T cell research, and their potential to identify tumor-specific antigens and molecular characteristics associated with anti-tumour effects and toxicities.",
+    "year": 2023,
+    "journal": "Clin Transl Med",
+    "authors": [
+      "Yang",
+      "Chen",
+      "Han"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Multiomics",
+      "Immunotherapy, Adoptive",
+      "Genomics",
+      "Proteomics",
+      "Epigenomics",
+      "Neoplasms"
+    ],
+    "doi": "10.1002/ctm2.1274",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35537411",
+    "title": "Boosting anticancer immunotherapy through androgen receptor blockade.",
+    "abstract": "Immune checkpoint inhibitors (ICIs) have limited activity in patients with castration-resistant prostate cancer (CRPC). A Nature article demonstrates that androgen receptor (AR) negatively modulates CD8 + T&#xa0;cell-driven antitumor immune response and that androgen-axis blockade is a promising therapeutic strategy to improve ICI activity in CRPC.",
+    "year": 2022,
+    "journal": "Cancer Cell",
+    "authors": [
+      "Pala",
+      "De Pas",
+      "Conforti"
+    ],
+    "meshTerms": [
+      "Cell Line, Tumor",
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunotherapy",
+      "Male",
+      "Prostatic Neoplasms, Castration-Resistant",
+      "Receptors, Androgen"
+    ],
+    "doi": "10.1016/j.ccell.2022.04.007",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33637449",
+    "title": "Liver Metastasis Irradiation Can Restore Immunotherapeutic Responsiveness.",
+    "abstract": "Allogeneic liver transplants tolerize the immune system, preventing organ rejection from the same donor. A recent article by Yu et al. shows that liver metastases can likewise prevent tumor rejection in immunotherapy-treated murine and human hosts. Furthermore, radiation can reprogram the liver microenvironment to restore systemic tumor rejection.",
+    "year": 2021,
+    "journal": "Trends Immunol",
+    "authors": [
+      "Demaria",
+      "Formenti"
+    ],
+    "meshTerms": [
+      "Animals",
+      "Humans",
+      "Immunotherapy",
+      "Liver Neoplasms",
+      "Macrophages",
+      "Mice",
+      "T-Lymphocytes",
+      "Tumor Microenvironment"
+    ],
+    "doi": "10.1016/j.it.2021.02.007",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34878618",
+    "title": "Immunotherapy of cancer in the era of checkpoint inhibitor.",
+    "abstract": "Application of immunotherapy has revolutionized treatment of number of malignancies. We present a review of immunotherapy approaches, early-phase data of number of new immunotherapeutic targets in melanoma, cutaneous squamous cell carcinoma, Merkel cell cancer, and non-small cell lung cancer.",
+    "year": 2022,
+    "journal": "Clin Exp Metastasis",
+    "authors": [
+      "Mehmi",
+      "Hamid"
+    ],
+    "meshTerms": [
+      "Carcinoma, Non-Small-Cell Lung",
+      "Carcinoma, Squamous Cell",
+      "Humans",
+      "Immunotherapy",
+      "Lung Neoplasms",
+      "Skin Neoplasms"
+    ],
+    "doi": "10.1007/s10585-021-10132-9",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37192430",
+    "title": "Advancements in Systemic Therapy for Pancreatic Cancer.",
+    "abstract": "Outcomes for patients with advanced pancreatic cancer have improved in the past 12 years, mainly because of progress made in systemic therapies. New treatment strategies for advanced pancreatic cancer include switch maintenance with cytotoxic therapies, induction maintenance, and the utilization of targeted agents for patients with actionable variants, as well as ongoing development of cytotoxic regimens, such as NALIRIFOX. The activity of immunotherapy has been disappointing to date, but novel combinations and identifying appropriate patient populations may further unlock its potential.",
+    "year": 2023,
+    "journal": "Am Soc Clin Oncol Educ Book",
+    "authors": [
+      "Brown",
+      "Reiss",
+      "O'Hara"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Pancreatic Neoplasms",
+      "Antineoplastic Agents",
+      "Antineoplastic Combined Chemotherapy Protocols",
+      "Immunotherapy"
+    ],
+    "doi": "10.1200/EDBK_397082",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37769160",
+    "title": "Understanding Infection Risk with Anti-BCMA Bispecific Antibodies.",
+    "abstract": "Lancman and colleagues find that infection risk in patients treated with anti-BCMA bispecific antibodies for relapsed/refractory multiple myeloma is associated with severe immunoglobulin deficiency and may be mitigated by immunoglobulin replacement therapy. The study has implications for managing infection risk and raises questions about the optimal duration of treatment with these potent, novel immunotherapies. See related article by Lancman et al., p. 440 (4) .",
+    "year": 2023,
+    "journal": "Blood Cancer Discov",
+    "authors": [
+      "Garfall",
+      "Stadtmauer"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Antibodies, Bispecific",
+      "Multiple Myeloma",
+      "Immunotherapy",
+      "Immunization, Passive",
+      "B-Cell Maturation Antigen"
+    ],
+    "doi": "10.1158/2643-3230.BCD-23-0157",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34993938",
+    "title": "Exosome-related Methods and Potential Use as Vaccines.",
+    "abstract": "Although significant clinical advances have been made in the treatment of cancer using the immune system, discovery of therapeutic cancer vaccines still remains as an area of interest. Development of the method of pulsing dendritic cells with tumor antigens set the stage for the development of cancer vaccines. Exosomes have gained significant interest because of their ability to activate dendritic cells to recognize and kill cancerous cells. Because of their characteristics such as superior biosafety profile to other nanoparticles, exosomes are promising nanocarriers for clinical use, which makes them an attractive candidate for cancer vaccine development. Identification of novel vaccinations for immunoprevention can be studied by exosomes. This chapter describes commonly used methods to isolate and manipulate exosomes.",
+    "year": 2022,
+    "journal": "Methods Mol Biol",
+    "authors": [
+      "Kanlikilicer"
+    ],
+    "meshTerms": [
+      "Antigens, Neoplasm",
+      "Cancer Vaccines",
+      "Exosomes",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1007/978-1-0716-2014-4_4",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "37914201",
+    "title": "Cirrhosis: Primary care approaches to screening, immunization, and lifestyle modifications.",
+    "abstract": "For patients with decompensated cirrhosis, health maintenance is critical to improve survival rates and prevent adverse outcomes. We review the primary care management of cirrhosis and its complications, such as esophageal varices, hepatocellular carcinoma, and chemical or medication exposures. We also highlight specific immunizations and lifestyle modifications to prevent decompensation, and we summarize current screening guidelines.",
+    "year": 2023,
+    "journal": "Cleve Clin J Med",
+    "authors": [
+      "Kichloo",
+      "Aljadah",
+      "Albosta",
+      "El-Amir",
+      "Goldar",
+      "Khan"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Liver Cirrhosis",
+      "Immunization",
+      "Life Style",
+      "Liver Neoplasms",
+      "Primary Health Care",
+      "Gastrointestinal Hemorrhage"
+    ],
+    "doi": "10.3949/ccjm.90a.21043",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "36907320",
+    "title": "Kinase inhibitors: Opportunities for small molecule anticancer immunotherapies.",
+    "abstract": "As the fifth pillar of cancer treatment, immunotherapy has dramatically changed the paradigm of therapeutic strategies by focusing on the host's immune system. In the long road of immunotherapy development, the identification of immune-modulatory effects for kinase inhibitors opened a new chapter in this therapeutic approach. These small molecule inhibitors not only directly eradicate tumors by targeting essential proteins of cell survival and proliferation but can also drive immune responses against malignant cells. This review summarizes the current standings and challenges of kinase inhibitors in immunotherapy, either as a single agent or in a combined modality.",
+    "year": 2023,
+    "journal": "Drug Discov Today",
+    "authors": [
+      "Safaroghli-Azar",
+      "Emadi",
+      "Lenjisa",
+      "Mekonnen",
+      "Wang"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Neoplasms",
+      "Immunotherapy"
+    ],
+    "doi": "10.1016/j.drudis.2023.103525",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "35491648",
+    "title": "Converting Tumoral PD-L1 into a 4-1BB Agonist for Safer and More Effective Cancer Immunotherapy.",
+    "abstract": "Dose-limiting toxicities are thought to temper the efficacy of single-agent 4-1BB agonists. To overcome this hurdle, in this issue of Cancer Discovery, Muik and colleagues report preclinical and clinical studies describing a first-in-class bispecific fusion protein targeting 4-1BB and PD-L1. See related article by Muik et al., p. 1248 (9).",
+    "year": 2022,
+    "journal": "Cancer Discov",
+    "authors": [
+      "Li",
+      "Azar",
+      "Rubinstein"
+    ],
+    "meshTerms": [
+      "Antibodies, Bispecific",
+      "B7-H1 Antigen",
+      "Humans",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "10.1158/2159-8290.CD-22-0219",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "32925025",
+    "title": "Unconventional immunotherapy with an unconventional target.",
+    "abstract": "Pritumumab, a natural human IgG1 kappa antibody was obtained from a regional draining lymph node of a patient with cervical carcinoma through traditional hybridoma technology. Specificity analysis of the target antigen, an altered form of vimentin called, ecto-domain vimentin (EDV), shows it to be limited to cell surface expression on cancer cells. Clinically, 249 brain cancer patients were treated with a low dose pritumumab regimen, either at 1 mg once a week or 1 mg twice a week, and of those evaluated overall response rates of between 25-30% were seen with several complete and partial responses. A clinical trial assessing higher doses of pritumumab as a therapeutic for brain cancer is expected to begin this year. Overall, these data together suggest pritumumab is suitable for further development as an anti-tumor therapeutic.",
+    "year": 2020,
+    "journal": "Hum Antibodies",
+    "authors": [
+      "Glassy"
+    ],
+    "meshTerms": [
+      "Antibodies, Monoclonal",
+      "Brain Neoplasms",
+      "Humans",
+      "Hybridomas",
+      "Immunoglobulin G",
+      "Immunotherapy"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "34009757",
+    "title": "[Place of immunotherapy in digestive oncology].",
+    "abstract": "Digestive tumors account for a quarter of all new cancer cases diagnosed worldwide and are responsible for a third of global cancer-related deaths. Immunotherapy with immune checkpoint inhibitors has recently shown its effectiveness in the therapeutic arsenal of these tumors, mainly in the advanced stages. This article summarizes the current indications and the future direction of immunotherapy in patients with digestive malignancies. Les tumeurs digestives repr&#xe9;sentent un quart de tous les nouveaux cas de cancers diagnostiqu&#xe9;s dans le monde et sont responsables d&#x2019;un tiers des d&#xe9;c&#xe8;s mondiaux li&#xe9;s au cancer. L&#x2019;immunoth&#xe9;rapie par inhibiteurs de points de contr&#xf4;le immunitaire (Immune Checkpoint Inhibitors) a r&#xe9;cemment d&#xe9;montr&#xe9; son efficacit&#xe9; dans l&#x2019;arsenal th&#xe9;rapeutique de ces tumeurs, principalement aux stades avanc&#xe9;s. Cet article r&#xe9;sume les indications actuelles et l&#x2019;orientation future de l&#x2019;immunoth&#xe9;rapie chez les patients atteints de tumeurs malignes digestives.",
+    "year": 2021,
+    "journal": "Rev Med Suisse",
+    "authors": [
+      "Saur",
+      "Koessler",
+      "Astaras"
+    ],
+    "meshTerms": [
+      "Humans",
+      "Immune Checkpoint Inhibitors",
+      "Immunologic Factors",
+      "Immunotherapy",
+      "Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  },
+  {
+    "pmid": "33249792",
+    "title": "Recent Changes and Innovations in Melanoma Treatment: A Review.",
+    "abstract": "Malignant melanoma is one of the most extensively studied diseases in the last few decades. The outcome of these studies and the treatment changes that followed have dramatically altered the landscape of not only melanoma therapy, but all solid tumors. In this review we presented the recent advances of surgical and adjuvant management of patients with cutaneous malignant melanoma. This review focuses on stage III melanoma since this stage of disease requires surgical treatment as well as adjuvant therapy.",
+    "year": 2020,
+    "journal": "Isr Med Assoc J",
+    "authors": [
+      "Sabag",
+      "Yakobson",
+      "Silberstein"
+    ],
+    "meshTerms": [
+      "Combined Modality Therapy",
+      "Humans",
+      "Immunotherapy",
+      "Lymph Node Excision",
+      "Lymphatic Metastasis",
+      "Melanoma",
+      "Neoplasm Staging",
+      "Skin Neoplasms"
+    ],
+    "doi": "",
+    "topic": "cancer"
+  }
+]

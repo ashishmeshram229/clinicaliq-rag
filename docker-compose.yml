@@ -5,15 +5,20 @@ services:
     image: qdrant/qdrant:v1.9.2
     container_name: rag-qdrant
     ports:
-      - "6333:6333" # REST
-      - "6334:6334" # gRPC
+      - "6333:6333"
+      - "6334:6334"
     volumes:
       - qdrant_storage:/qdrant/storage
     restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:6333/healthz || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
 
   server:
     build:
-      context: ./packages/server
+      context: ./packages/api
     container_name: rag-server
     ports:
       - "8080:8080"
@@ -23,8 +28,33 @@ services:
       - QDRANT_URL=http://qdrant:6333
       - EMBEDDING_PROVIDER=transformer
       - RERANK_PROVIDER=transformer
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - LLM_MODEL=${LLM_MODEL:-claude-sonnet-4-6}
+      - LLM_EXPAND_MODEL=${LLM_EXPAND_MODEL:-claude-haiku-4-5-20251001}
+      - RATE_LIMIT_MAX=60
+      - LOG_LEVEL=info
     depends_on:
-      - qdrant
+      qdrant:
+        condition: service_healthy
+    volumes:
+      - ./packages/server/data:/app/data:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8080/api/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  web:
+    build:
+      context: ./packages/web
+      dockerfile: Dockerfile
+    container_name: rag-web
+    ports:
+      - "3000:80"
+    depends_on:
+      server:
+        condition: service_healthy
     restart: unless-stopped
 
 volumes:

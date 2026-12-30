@@ -31,6 +31,7 @@ export function buildCitations(query: string, chunks: ScoredChunk[]): Citation[]
       snippet: truncateSnippet(chunk.text),
       score: chunk.score,
       grounded,
+      metadata: chunk.metadata,
     };
   });
 }

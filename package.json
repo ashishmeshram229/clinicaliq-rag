@@ -12,7 +12,11 @@
     "dev:server": "npm run dev --workspace=packages/server",
     "dev:web": "npm run dev --workspace=packages/web",
     "eval": "npm run eval --workspace=packages/server",
-    "test": "npm run test --workspace=packages/server"
+    "test": "npm run test --workspace=packages/server",
+    "fetch:pubmed": "tsx scripts/fetch-pubmed.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.6"
   },
   "engines": {
     "node": ">=18"
